@@ -1,0 +1,10 @@
+$ java --enable-preview -Xss256m -Xmx2g -Dsemantics.pool.size=2 -Dlongrule.reverse=true -Dqalm.greedy=true -cp '/Users/andrei/Documents/Courses MPhil/Quantum Architecture/UQA_project/QSymb/SymbolicOptimizer/target/SymbolicOptimizer-1.0-SNAPSHOT-jar-with-dependencies.jar' Optimizer -b /var/folders/yw/ygvrbg7n2tdfvf3x09vg3wx80000gn/T/inputs_g7nvoj90/ising_10.qasm -r '/Users/andrei/Documents/Courses MPhil/Quantum Architecture/UQA_project/benchmarks/precomputed/nam/rules_nam_q3_5.txt' -lr '/Users/andrei/Documents/Courses MPhil/Quantum Architecture/UQA_project/benchmarks/precomputed/nam/rules_nam_q3_5_reversed.txt' -sr '/Users/andrei/Documents/Courses MPhil/Quantum Architecture/UQA_project/benchmarks/precomputed/nam/anchored_nam_q3.txt' -m QALM -opt TWO_Q -t 300 -symb true -g nam -ilp false -minsymb 5 -maxsymb 20 -o '/Users/andrei/Documents/Courses MPhil/Quantum Architecture/UQA_project/results/nam_20261208_215931_456157/qsymb/ising_10' -q
+
+Original Gate Size: 920
+Original 2q: 90
+Final Gate Size: 900
+Final 2q: 90
+Symbolic rules applied: 0
+Symb stats: attempts=0 skipGates=0 noMatch=0 basisCalls=0 basisPass=0 basisMs=0 qiskitCalls=0 qiskitPass=0 qiskitMs=0 applied=0
+
+[runner] exit=0, wall=301.115s

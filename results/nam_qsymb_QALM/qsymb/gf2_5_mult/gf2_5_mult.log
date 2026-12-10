@@ -1,0 +1,37 @@
+$ java --enable-preview -Xss256m -Xmx2g -Dsemantics.pool.size=2 -Dlongrule.reverse=true -Dqalm.greedy=true -cp '/Users/andrei/Documents/Courses MPhil/Quantum Architecture/UQA_project/QSymb/SymbolicOptimizer/target/SymbolicOptimizer-1.0-SNAPSHOT-jar-with-dependencies.jar' Optimizer -b /var/folders/yw/ygvrbg7n2tdfvf3x09vg3wx80000gn/T/inputs_g7nvoj90/gf2_5_mult.qasm -r '/Users/andrei/Documents/Courses MPhil/Quantum Architecture/UQA_project/benchmarks/precomputed/nam/rules_nam_q3_5.txt' -lr '/Users/andrei/Documents/Courses MPhil/Quantum Architecture/UQA_project/benchmarks/precomputed/nam/rules_nam_q3_5_reversed.txt' -sr '/Users/andrei/Documents/Courses MPhil/Quantum Architecture/UQA_project/benchmarks/precomputed/nam/anchored_nam_q3.txt' -m QALM -opt TWO_Q -t 300 -symb true -g nam -ilp false -minsymb 5 -maxsymb 20 -o '/Users/andrei/Documents/Courses MPhil/Quantum Architecture/UQA_project/results/nam_20261208_215931_456157/qsymb/gf2_5_mult' -q
+
+[SYMBRULE applied] matrix idx=71 (Cons (SYMB 2) (Cons (RZ q0 theta2) c)) -> (Cons (RZ q0 theta2) (Cons (SYMB 2) c))
+[SYMBRULE applied] matrix idx=71 (Cons (SYMB 2) (Cons (RZ q0 theta2) c)) -> (Cons (RZ q0 theta2) (Cons (SYMB 2) c))
+[SYMBRULE applied] matrix idx=282 (Cons (RZ q0 theta2) (Cons (SYMB 2) (Cons (RZ q0 theta1) c))) -> (Cons (RZ q0 theta2) (Cons (RZ q0 theta1) (Cons (SYMB 2) c)))
+[SYMBRULE applied] matrix idx=304 (Cons (RZ q0 theta1) (Cons (SYMB 2) (Cons (RZ q0 theta2) c))) -> (Cons (RZ q0 theta1) (Cons (RZ q0 theta2) (Cons (SYMB 2) c)))
+[SYMBRULE applied] matrix idx=304 (Cons (RZ q0 theta1) (Cons (SYMB 2) (Cons (RZ q0 theta2) c))) -> (Cons (RZ q0 theta1) (Cons (RZ q0 theta2) (Cons (SYMB 2) c)))
+[SYMBRULE applied] matrix idx=64 (Cons (SYMB 2) (Cons (RZ q0 theta1) c)) -> (Cons (RZ q0 theta1) (Cons (SYMB 2) c))
+[SYMBRULE applied] matrix idx=71 (Cons (SYMB 2) (Cons (RZ q0 theta2) c)) -> (Cons (RZ q0 theta2) (Cons (SYMB 2) c))
+[SYMBRULE applied] matrix idx=304 (Cons (RZ q0 theta1) (Cons (SYMB 2) (Cons (RZ q0 theta2) c))) -> (Cons (RZ q0 theta1) (Cons (RZ q0 theta2) (Cons (SYMB 2) c)))
+[SYMBRULE applied] matrix idx=304 (Cons (RZ q0 theta1) (Cons (SYMB 2) (Cons (RZ q0 theta2) c))) -> (Cons (RZ q0 theta1) (Cons (RZ q0 theta2) (Cons (SYMB 2) c)))
+[SYMBRULE applied] matrix idx=304 (Cons (RZ q0 theta1) (Cons (SYMB 2) (Cons (RZ q0 theta2) c))) -> (Cons (RZ q0 theta1) (Cons (RZ q0 theta2) (Cons (SYMB 2) c)))
+[SYMBRULE applied] matrix idx=282 (Cons (RZ q0 theta2) (Cons (SYMB 2) (Cons (RZ q0 theta1) c))) -> (Cons (RZ q0 theta2) (Cons (RZ q0 theta1) (Cons (SYMB 2) c)))
+[SYMBRULE applied] matrix idx=304 (Cons (RZ q0 theta1) (Cons (SYMB 2) (Cons (RZ q0 theta2) c))) -> (Cons (RZ q0 theta1) (Cons (RZ q0 theta2) (Cons (SYMB 2) c)))
+[SYMBRULE applied] matrix idx=304 (Cons (RZ q0 theta1) (Cons (SYMB 2) (Cons (RZ q0 theta2) c))) -> (Cons (RZ q0 theta1) (Cons (RZ q0 theta2) (Cons (SYMB 2) c)))
+[SYMBRULE applied] matrix idx=71 (Cons (SYMB 2) (Cons (RZ q0 theta2) c)) -> (Cons (RZ q0 theta2) (Cons (SYMB 2) c))
+[SYMBRULE applied] matrix idx=64 (Cons (SYMB 2) (Cons (RZ q0 theta1) c)) -> (Cons (RZ q0 theta1) (Cons (SYMB 2) c))
+[SYMBRULE applied] matrix idx=282 (Cons (RZ q0 theta2) (Cons (SYMB 2) (Cons (RZ q0 theta1) c))) -> (Cons (RZ q0 theta2) (Cons (RZ q0 theta1) (Cons (SYMB 2) c)))
+[SYMBRULE applied] matrix idx=64 (Cons (SYMB 2) (Cons (RZ q0 theta1) c)) -> (Cons (RZ q0 theta1) (Cons (SYMB 2) c))
+[SYMBRULE applied] matrix idx=71 (Cons (SYMB 2) (Cons (RZ q0 theta2) c)) -> (Cons (RZ q0 theta2) (Cons (SYMB 2) c))
+[SYMBRULE applied] matrix idx=27 (Cons (SYMB 2) (Cons (CX q0 q1) (Cons (RZ q1 theta2) c))) -> (Cons (CX q0 q1) (Cons (RZ q1 theta2) (Cons (SYMB 2) c)))
+[SYMBRULE applied] matrix idx=304 (Cons (RZ q0 theta1) (Cons (SYMB 2) (Cons (RZ q0 theta2) c))) -> (Cons (RZ q0 theta1) (Cons (RZ q0 theta2) (Cons (SYMB 2) c)))
+[SYMBRULE applied] matrix idx=282 (Cons (RZ q0 theta2) (Cons (SYMB 2) (Cons (RZ q0 theta1) c))) -> (Cons (RZ q0 theta2) (Cons (RZ q0 theta1) (Cons (SYMB 2) c)))
+[SYMBRULE applied] matrix idx=23 (Cons (SYMB 2) (Cons (CX q0 q1) (Cons (RZ q1 theta1) c))) -> (Cons (CX q0 q1) (Cons (RZ q1 theta1) (Cons (SYMB 2) c)))
+[SYMBRULE applied] matrix idx=304 (Cons (RZ q0 theta1) (Cons (SYMB 2) (Cons (RZ q0 theta2) c))) -> (Cons (RZ q0 theta1) (Cons (RZ q0 theta2) (Cons (SYMB 2) c)))
+[SYMBRULE applied] matrix idx=282 (Cons (RZ q0 theta2) (Cons (SYMB 2) (Cons (RZ q0 theta1) c))) -> (Cons (RZ q0 theta2) (Cons (RZ q0 theta1) (Cons (SYMB 2) c)))
+[SYMBRULE applied] matrix idx=27 (Cons (SYMB 2) (Cons (CX q0 q1) (Cons (RZ q1 theta2) c))) -> (Cons (CX q0 q1) (Cons (RZ q1 theta2) (Cons (SYMB 2) c)))
+[SYMBRULE applied] matrix idx=282 (Cons (RZ q0 theta2) (Cons (SYMB 2) (Cons (RZ q0 theta1) c))) -> (Cons (RZ q0 theta2) (Cons (RZ q0 theta1) (Cons (SYMB 2) c)))
+[SYMBRULE applied] matrix idx=23 (Cons (SYMB 2) (Cons (CX q0 q1) (Cons (RZ q1 theta1) c))) -> (Cons (CX q0 q1) (Cons (RZ q1 theta1) (Cons (SYMB 2) c)))
+Original Gate Size: 447
+Original 2q: 154
+Final Gate Size: 338
+Final 2q: 153
+Symbolic rules applied: 27
+Symb stats: attempts=1956 skipGates=774 noMatch=1155 basisCalls=8437 basisPass=27 basisMs=31855 qiskitCalls=27 qiskitPass=27 qiskitMs=8766 applied=27
+
+[runner] exit=0, wall=301.190s

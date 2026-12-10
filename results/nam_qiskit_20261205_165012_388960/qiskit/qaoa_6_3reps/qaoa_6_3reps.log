@@ -1,0 +1,8 @@
+$ /Users/andrei/anaconda3/envs/QuantumC/bin/python '/Users/andrei/Documents/Courses MPhil/Quantum Architecture/UQA_project/benchmarks/run_optimizers.py' --_worker qiskit /var/folders/yw/ygvrbg7n2tdfvf3x09vg3wx80000gn/T/inputs_4toiq5hs/qaoa_6_3reps.qasm '/Users/andrei/Documents/Courses MPhil/Quantum Architecture/UQA_project/results/nam_qiskit_20261205_165012_388960/qiskit/qaoa_6_3reps/qaoa_6_3reps_optimized.qasm' '{"gateset": "nam", "seed": 0, "qiskit_level": 3, "tket_level": 2}'
+
+[qiskit] loading /var/folders/yw/ygvrbg7n2tdfvf3x09vg3wx80000gn/T/inputs_4toiq5hs/qaoa_6_3reps.qasm
+[qiskit] running preset pass manager
+[qiskit] optimization finished; writing /Users/andrei/Documents/Courses MPhil/Quantum Architecture/UQA_project/results/nam_qiskit_20261205_165012_388960/qiskit/qaoa_6_3reps/qaoa_6_3reps_optimized.qasm
+{"tool_time_s": 0.0015018749982118607}
+
+[runner] exit=0, wall=1.069s

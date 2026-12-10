@@ -1,0 +1,2 @@
+circuit,tool,gateset,status,qubits,orig_gates,orig_2q,orig_t,opt_gates,opt_2q,opt_t,gates_reduction,gates_reduction_pct,2q_reduction,2q_reduction_pct,t_reduction,t_reduction_pct,budget_s,wall_s,tool_s,exit_code,note,source_qasm,mode
+barenco_tof_3,qsymb,nam,ok,5,76,24,0,76,24,0,0,0.0,0,0.0,0,,300.0,300.80,,0,,/Users/andrei/Documents/Courses MPhil/Quantum Architecture/UQA_project/benchpress/benchpress/qasm/feynman/barenco_tof_3.qasm,QALM

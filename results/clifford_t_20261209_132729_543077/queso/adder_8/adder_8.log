@@ -1,0 +1,14 @@
+$ java --enable-preview -Xss256m -Xmx4g -cp '/Users/andrei/Documents/Courses MPhil/Quantum Architecture/UQA_project/guoq/target/GUOQ-1.0-jar-with-dependencies.jar' qoptimizer.Optimizer -g CLIFFORDT -opt FT --seed 0 -out '/Users/andrei/Documents/Courses MPhil/Quantum Architecture/UQA_project/results/clifford_t_20261209_132729_543077/queso/adder_8' --rules-dir '/Users/andrei/Documents/Courses MPhil/Quantum Architecture/UQA_project/guoq/rules' -search BEAM -temp 0 -q 8000 -resynth NONE /var/folders/yw/ygvrbg7n2tdfvf3x09vg3wx80000gn/T/inputs_ol5quj47/adder_8.qasm
+
+Exception in thread "main" java.lang.RuntimeException: Unsupported optObj: FT
+	at qoptimizer.circuit.OptCircuitComparator.compare(OptCircuitComparator.java:31)
+	at qoptimizer.circuit.OptCircuitComparator.compare(OptCircuitComparator.java:7)
+	at java.base/java.util.PriorityQueue.siftUpUsingComparator(PriorityQueue.java:660)
+	at java.base/java.util.PriorityQueue.siftUp(PriorityQueue.java:637)
+	at java.base/java.util.PriorityQueue.offer(PriorityQueue.java:330)
+	at java.base/java.util.PriorityQueue.add(PriorityQueue.java:311)
+	at qoptimizer.Optimizer.optimizeBeam(Optimizer.java:1894)
+	at qoptimizer.Optimizer.optimizeOne(Optimizer.java:2229)
+	at qoptimizer.Optimizer.main(Optimizer.java:2472)
+
+[runner] exit=1, wall=3.652s

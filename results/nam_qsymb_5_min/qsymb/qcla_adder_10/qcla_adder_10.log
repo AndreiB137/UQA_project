@@ -1,0 +1,22 @@
+$ java --enable-preview -Xss256m -Xmx2g -Dsemantics.pool.size=2 -Dlongrule.reverse=true -cp '/Users/andrei/Documents/Courses MPhil/Quantum Architecture/UQA_project/QSymb/SymbolicOptimizer/target/SymbolicOptimizer-1.0-SNAPSHOT-jar-with-dependencies.jar' Optimizer -b /var/folders/yw/ygvrbg7n2tdfvf3x09vg3wx80000gn/T/inputs_a3ewfr8l/qcla_adder_10.qasm -r '/Users/andrei/Documents/Courses MPhil/Quantum Architecture/UQA_project/benchmarks/precomputed/nam/rules_nam_q3_5.txt' -lr '/Users/andrei/Documents/Courses MPhil/Quantum Architecture/UQA_project/benchmarks/precomputed/nam/rules_nam_q3_5_reversed.txt' -sr '/Users/andrei/Documents/Courses MPhil/Quantum Architecture/UQA_project/benchmarks/precomputed/nam/anchored_nam_q3.txt' -m SA -opt TWO_Q -t 300 -symb true -g nam -ilp true -minsymb 5 -maxsymb 20 -o '/Users/andrei/Documents/Courses MPhil/Quantum Architecture/UQA_project/results/nam_20261208_184616_403973/qsymb/qcla_adder_10' -q
+
+[ILP] skipped: 657 gates exceeds ILP_MAX_GATES=300
+[SYMBRULE applied] matrix idx=71 (Cons (SYMB 2) (Cons (RZ q0 theta2) c)) -> (Cons (RZ q0 theta2) (Cons (SYMB 2) c))
+[SYMBRULE applied] matrix idx=71 (Cons (SYMB 2) (Cons (RZ q0 theta2) c)) -> (Cons (RZ q0 theta2) (Cons (SYMB 2) c))
+[SYMBRULE applied] matrix idx=180 (Cons (CX q2 q1) (Cons (CX q2 q0) (Cons (SYMB 2) (Cons (CX q0 q1) c)))) -> (Cons (CX q2 q1) (Cons (CX q2 q0) (Cons (CX q0 q1) (Cons (SYMB 2) c)))...
+line 1:0 token recognition error at: '['
+line 1:6 token recognition error at: ']'
+line 1:1 mismatched input 'ERROR' expecting '('
+line 1:12 token recognition error at: ':'
+line 1:18 token recognition error at: ':'
+[ILP] skipped: 626 gates exceeds ILP_MAX_GATES=300
+[SYMBRULE applied] matrix idx=282 (Cons (RZ q0 theta2) (Cons (SYMB 2) (Cons (RZ q0 theta1) c))) -> (Cons (RZ q0 theta2) (Cons (RZ q0 theta1) (Cons (SYMB 2) c)))
+[SYMBRULE applied] matrix idx=304 (Cons (RZ q0 theta1) (Cons (SYMB 2) (Cons (RZ q0 theta2) c))) -> (Cons (RZ q0 theta1) (Cons (RZ q0 theta2) (Cons (SYMB 2) c)))
+Original Gate Size: 657
+Original 2q: 233
+Final Gate Size: 570
+Final 2q: 226
+Symbolic rules applied: 5
+Symb stats: attempts=158 skipGates=58 noMatch=95 basisCalls=1415 basisPass=5 basisMs=8333 qiskitCalls=5 qiskitPass=5 qiskitMs=2393 applied=5
+
+[runner] exit=0, wall=301.479s

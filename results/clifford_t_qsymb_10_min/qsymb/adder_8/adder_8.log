@@ -1,0 +1,26 @@
+$ java --enable-preview -Xss256m -Xmx5g -Dsemantics.pool.size=2 -Dlongrule.reverse=true -Dqalm.greedy=true -cp '/Users/andrei/Documents/Courses MPhil/Quantum Architecture/UQA_project/QSymb/SymbolicOptimizer/target/SymbolicOptimizer-1.0-SNAPSHOT-jar-with-dependencies.jar' Optimizer -b /var/folders/yw/ygvrbg7n2tdfvf3x09vg3wx80000gn/T/inputs_t3f3crmb/adder_8.qasm -r '/Users/andrei/Documents/Courses MPhil/Quantum Architecture/UQA_project/benchmarks/precomputed/clifford_t/rules_clifford_t_q3_5.txt' -lr '/Users/andrei/Documents/Courses MPhil/Quantum Architecture/UQA_project/benchmarks/precomputed/clifford_t/rules_clifford_t_q3_5_reversed.txt' -sr '/Users/andrei/Documents/Courses MPhil/Quantum Architecture/UQA_project/benchmarks/precomputed/clifford_t/anchored_clifford_t_q3.txt' -m SA -opt T -t 600 -symb true -g clifford_t -ilp true -minsymb 5 -maxsymb 20 -o '/Users/andrei/Documents/Courses MPhil/Quantum Architecture/UQA_project/results/clifford_t_20261210_123144_870846/qsymb/adder_8' -q
+
+[ILP] skipped: 1128 gates exceeds ILP_MAX_GATES=300
+[SYMBRULE applied] matrix idx=107 (Cons (SYMB 2) (Cons (T q0) c)) -> (Cons (T q0) (Cons (SYMB 2) c))
+line 1:0 token recognition error at: '['
+line 1:6 token recognition error at: ']'
+line 1:1 mismatched input 'ERROR' expecting '('
+line 1:12 token recognition error at: ':'
+line 1:18 token recognition error at: ':'
+[ILP] skipped: 946 gates exceeds ILP_MAX_GATES=300
+line 1:0 token recognition error at: '['
+line 1:6 token recognition error at: ']'
+line 1:1 mismatched input 'ERROR' expecting '('
+line 1:12 token recognition error at: ':'
+line 1:18 token recognition error at: ':'
+[SYMBRULE applied] matrix idx=107 (Cons (SYMB 2) (Cons (T q0) c)) -> (Cons (T q0) (Cons (SYMB 2) c))
+[SYMBRULE applied] matrix idx=525 (Cons (TDG q1) (Cons (SYMB 2) (Cons (T q0) c))) -> (Cons (TDG q1) (Cons (T q1) (Cons (SYMB 2) c)))
+[ILP] skipped: 912 gates exceeds ILP_MAX_GATES=300
+Original Gate Size: 1128
+Original 2q: 409
+Final Gate Size: 900
+Final 2q: 399
+Symbolic rules applied: 3
+Symb stats: attempts=1198 skipGates=433 noMatch=762 basisCalls=3898 basisPass=3 basisMs=16141 qiskitCalls=3 qiskitPass=3 qiskitMs=2242 applied=3
+
+[runner] exit=0, wall=602.193s

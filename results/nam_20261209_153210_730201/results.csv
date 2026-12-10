@@ -1,0 +1,2 @@
+circuit,tool,gateset,status,qubits,orig_gates,orig_2q,orig_t,opt_gates,opt_2q,opt_t,gates_reduction,gates_reduction_pct,2q_reduction,2q_reduction_pct,t_reduction,t_reduction_pct,budget_s,wall_s,tool_s,exit_code,note,source_qasm,mode
+ising_13,qsymb,nam,ok,13,1205,120,0,1163,120,0,42,3.5,0,0.0,0,,3600.0,3600.97,,0,,/Users/andrei/Documents/Courses MPhil/Quantum Architecture/UQA_project/guoq/benchmarks/nam_rz/ising_model_13.qasm,SA

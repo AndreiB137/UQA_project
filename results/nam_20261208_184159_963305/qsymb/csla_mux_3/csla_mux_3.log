@@ -1,0 +1,7 @@
+$ java --enable-preview -Xss256m -Xmx2g -Dsemantics.pool.size=2 -Dlongrule.reverse=true -cp '/Users/andrei/Documents/Courses MPhil/Quantum Architecture/UQA_project/QSymb/SymbolicOptimizer/target/SymbolicOptimizer-1.0-SNAPSHOT-jar-with-dependencies.jar' Optimizer -b /var/folders/yw/ygvrbg7n2tdfvf3x09vg3wx80000gn/T/inputs_xorpqdwq/csla_mux_3.qasm -r '/Users/andrei/Documents/Courses MPhil/Quantum Architecture/UQA_project/benchmarks/precomputed/nam/rules_nam_q3_5.txt' -lr '/Users/andrei/Documents/Courses MPhil/Quantum Architecture/UQA_project/benchmarks/precomputed/nam/rules_nam_q3_5_reversed.txt' -sr '/Users/andrei/Documents/Courses MPhil/Quantum Architecture/UQA_project/benchmarks/precomputed/nam/anchored_nam_q3.txt' -m SA -opt TWO_Q -t 30 -symb true -g nam -ilp true -minsymb 5 -maxsymb 20 -o '/Users/andrei/Documents/Courses MPhil/Quantum Architecture/UQA_project/results/nam_20261208_184159_963305/qsymb/csla_mux_3' -q
+
+ILP compaction: 210 gates, 191 moved
+[SYMBRULE applied] matrix idx=71 (Cons (SYMB 2) (Cons (RZ q0 theta2) c)) -> (Cons (RZ q0 theta2) (Cons (SYMB 2) c))
+[SYMBRULE applied] matrix idx=71 (Cons (SYMB 2) (Cons (RZ q0 theta2) c)) -> (Cons (RZ q0 theta2) (Cons (SYMB 2) c))
+
+[runner] exit=-9, wall=20.796s

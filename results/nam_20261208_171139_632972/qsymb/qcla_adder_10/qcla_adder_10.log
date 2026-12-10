@@ -1,0 +1,46 @@
+$ java --enable-preview -Xss256m -Xmx2g -Dsemantics.pool.size=4 -Dlongrule.reverse=true -cp '/Users/andrei/Documents/Courses MPhil/Quantum Architecture/UQA_project/QSymb/SymbolicOptimizer/target/SymbolicOptimizer-1.0-SNAPSHOT-jar-with-dependencies.jar' Optimizer -b /var/folders/yw/ygvrbg7n2tdfvf3x09vg3wx80000gn/T/inputs_5zfb2tf_/qcla_adder_10.qasm -r '/Users/andrei/Documents/Courses MPhil/Quantum Architecture/UQA_project/benchmarks/precomputed/nam/rules_nam_q3_5.txt' -lr '/Users/andrei/Documents/Courses MPhil/Quantum Architecture/UQA_project/benchmarks/precomputed/nam/rules_nam_q3_5_reversed.txt' -sr '/Users/andrei/Documents/Courses MPhil/Quantum Architecture/UQA_project/benchmarks/precomputed/nam/anchored_nam_q3.txt' -m SA -opt TWO_Q -t 300 -symb true -g nam -ilp true -minsymb 5 -maxsymb 20 -o '/Users/andrei/Documents/Courses MPhil/Quantum Architecture/UQA_project/results/nam_20261208_171139_632972/qsymb/qcla_adder_10' -q
+
+[ILP] skipped: 657 gates exceeds ILP_MAX_GATES=300
+Progress 2q: 231 (total 629) at 3.4s
+[SYMBRULE applied] matrix idx=71 (Cons (SYMB 2) (Cons (RZ q0 theta2) c)) -> (Cons (RZ q0 theta2) (Cons (SYMB 2) c))
+[SYMBRULE applied] matrix idx=71 (Cons (SYMB 2) (Cons (RZ q0 theta2) c)) -> (Cons (RZ q0 theta2) (Cons (SYMB 2) c))
+[SYMBRULE applied] matrix idx=180 (Cons (CX q2 q1) (Cons (CX q2 q0) (Cons (SYMB 2) (Cons (CX q0 q1) c)))) -> (Cons (CX q2 q1) (Cons (CX q2 q0) (Cons (CX q0 q1) (Cons (SYMB 2) c)))...
+line 1:0 token recognition error at: '['
+line 1:6 token recognition error at: ']'
+line 1:1 mismatched input 'ERROR' expecting '('
+line 1:12 token recognition error at: ':'
+line 1:18 token recognition error at: ':'
+Progress 2q: 230 (total 628) at 172.2s
+[ILP] skipped: 628 gates exceeds ILP_MAX_GATES=300
+[SYMBRULE applied] matrix idx=282 (Cons (RZ q0 theta2) (Cons (SYMB 2) (Cons (RZ q0 theta1) c))) -> (Cons (RZ q0 theta2) (Cons (RZ q0 theta1) (Cons (SYMB 2) c)))
+line 1:0 token recognition error at: '['
+line 1:6 token recognition error at: ']'
+line 1:1 mismatched input 'ERROR' expecting '('
+line 1:12 token recognition error at: ':'
+line 1:18 token recognition error at: ':'
+Progress 2q: 229 (total 627) at 244.6s
+[SYMBRULE applied] matrix idx=23 (Cons (SYMB 2) (Cons (CX q0 q1) (Cons (RZ q1 theta1) c))) -> (Cons (CX q0 q1) (Cons (RZ q1 theta1) (Cons (SYMB 2) c)))
+Progress 2q: 223 (total 587) at 254.4s
+Progress 2q: 222 (total 586) at 265.3s
+[SYMBRULE applied] matrix idx=304 (Cons (RZ q0 theta1) (Cons (SYMB 2) (Cons (RZ q0 theta2) c))) -> (Cons (RZ q0 theta1) (Cons (RZ q0 theta2) (Cons (SYMB 2) c)))
+line 1:0 token recognition error at: '['
+line 1:6 token recognition error at: ']'
+line 1:1 mismatched input 'ERROR' expecting '('
+line 1:12 token recognition error at: ':'
+line 1:18 token recognition error at: ':'
+Progress 2q: 220 (total 584) at 270.4s
+[SYMBRULE applied] matrix idx=304 (Cons (RZ q0 theta1) (Cons (SYMB 2) (Cons (RZ q0 theta2) c))) -> (Cons (RZ q0 theta1) (Cons (RZ q0 theta2) (Cons (SYMB 2) c)))
+Progress 2q: 217 (total 561) at 273.5s
+Progress 2q: 214 (total 574) at 276.2s
+Progress 2q: 213 (total 571) at 279.1s
+Progress 2q: 212 (total 570) at 282.0s
+[ILP] skipped: 570 gates exceeds ILP_MAX_GATES=300
+[SYMBRULE applied] matrix idx=64 (Cons (SYMB 2) (Cons (RZ q0 theta1) c)) -> (Cons (RZ q0 theta1) (Cons (SYMB 2) c))
+[SYMBRULE applied] matrix idx=180 (Cons (CX q2 q1) (Cons (CX q2 q0) (Cons (SYMB 2) (Cons (CX q0 q1) c)))) -> (Cons (CX q2 q1) (Cons (CX q2 q0) (Cons (CX q0 q1) (Cons (SYMB 2) c)))...
+[SYMBRULE applied] matrix idx=71 (Cons (SYMB 2) (Cons (RZ q0 theta2) c)) -> (Cons (RZ q0 theta2) (Cons (SYMB 2) c))
+Original Gate Size: 657
+Original 2q: 233
+Final Gate Size: 570
+Final 2q: 212
+Symbolic rules applied: 10
+Symb stats: attempts=303 skipGates=112 noMatch=181 basisCalls=2468 basisPass=10 basisMs=13841 qiskitCalls=10 qiskitPass=10 qiskitMs=4536 applied=10

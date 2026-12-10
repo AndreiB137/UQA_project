@@ -1,0 +1,8 @@
+$ /Users/andrei/anaconda3/envs/QuantumC/bin/python '/Users/andrei/Documents/Courses MPhil/Quantum Architecture/UQA_project/benchmarks/run_optimizers.py' --_worker qiskit /var/folders/yw/ygvrbg7n2tdfvf3x09vg3wx80000gn/T/inputs_zz_iod3r/adder_8.qasm '/Users/andrei/Documents/Courses MPhil/Quantum Architecture/UQA_project/results/clifford_t_20261209_121910_322576/qiskit/adder_8/adder_8_optimized.qasm' '{"gateset": "clifford_t", "seed": 0, "qiskit_level": 3, "tket_level": 2}'
+
+[qiskit] loading /var/folders/yw/ygvrbg7n2tdfvf3x09vg3wx80000gn/T/inputs_zz_iod3r/adder_8.qasm
+[qiskit] running preset pass manager
+[qiskit] optimization finished; writing /Users/andrei/Documents/Courses MPhil/Quantum Architecture/UQA_project/results/clifford_t_20261209_121910_322576/qiskit/adder_8/adder_8_optimized.qasm
+{"tool_time_s": 0.005946415942162275}
+
+[runner] exit=0, wall=1.154s

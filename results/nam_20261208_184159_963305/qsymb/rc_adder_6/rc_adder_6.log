@@ -1,0 +1,6 @@
+$ java --enable-preview -Xss256m -Xmx2g -Dsemantics.pool.size=2 -Dlongrule.reverse=true -cp '/Users/andrei/Documents/Courses MPhil/Quantum Architecture/UQA_project/QSymb/SymbolicOptimizer/target/SymbolicOptimizer-1.0-SNAPSHOT-jar-with-dependencies.jar' Optimizer -b /var/folders/yw/ygvrbg7n2tdfvf3x09vg3wx80000gn/T/inputs_xorpqdwq/rc_adder_6.qasm -r '/Users/andrei/Documents/Courses MPhil/Quantum Architecture/UQA_project/benchmarks/precomputed/nam/rules_nam_q3_5.txt' -lr '/Users/andrei/Documents/Courses MPhil/Quantum Architecture/UQA_project/benchmarks/precomputed/nam/rules_nam_q3_5_reversed.txt' -sr '/Users/andrei/Documents/Courses MPhil/Quantum Architecture/UQA_project/benchmarks/precomputed/nam/anchored_nam_q3.txt' -m SA -opt TWO_Q -t 30 -symb true -g nam -ilp true -minsymb 5 -maxsymb 20 -o '/Users/andrei/Documents/Courses MPhil/Quantum Architecture/UQA_project/results/nam_20261208_184159_963305/qsymb/rc_adder_6' -q
+
+ILP compaction: 244 gates, 234 moved
+[SYMBRULE applied] matrix idx=288 (Cons (RZ q1 theta2) (Cons (SYMB 2) (Cons (RZ q0 theta1) c))) -> (Cons (RZ q1 theta2) (Cons (RZ q1 theta1) (Cons (SYMB 2) c)))
+
+[runner] exit=-9, wall=20.829s

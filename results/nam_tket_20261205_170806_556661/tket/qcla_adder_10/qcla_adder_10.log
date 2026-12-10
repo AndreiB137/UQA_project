@@ -1,0 +1,8 @@
+$ /Users/andrei/anaconda3/envs/QuantumC/bin/python '/Users/andrei/Documents/Courses MPhil/Quantum Architecture/UQA_project/benchmarks/run_optimizers.py' --_worker tket /var/folders/yw/ygvrbg7n2tdfvf3x09vg3wx80000gn/T/inputs_8yuebtgj/qcla_adder_10.qasm '/Users/andrei/Documents/Courses MPhil/Quantum Architecture/UQA_project/results/nam_tket_20261205_170806_556661/tket/qcla_adder_10/qcla_adder_10_optimized.qasm' '{"gateset": "nam", "seed": 0, "qiskit_level": 3, "tket_level": 2}'
+
+[tket] loading /var/folders/yw/ygvrbg7n2tdfvf3x09vg3wx80000gn/T/inputs_8yuebtgj/qcla_adder_10.qasm
+[tket] running optimization pass sequence
+[tket] optimization finished; writing /Users/andrei/Documents/Courses MPhil/Quantum Architecture/UQA_project/results/nam_tket_20261205_170806_556661/tket/qcla_adder_10/qcla_adder_10_optimized.qasm
+{"tool_time_s": 2.9777020416222513}
+
+[runner] exit=0, wall=4.988s

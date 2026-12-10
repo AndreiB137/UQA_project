@@ -1,0 +1,17 @@
+$ java --enable-preview -Xss256m -Xmx2g -Dsemantics.pool.size=2 -Dlongrule.reverse=true -Dqalm.greedy=true -cp '/Users/andrei/Documents/Courses MPhil/Quantum Architecture/UQA_project/QSymb/SymbolicOptimizer/target/SymbolicOptimizer-1.0-SNAPSHOT-jar-with-dependencies.jar' Optimizer -b /var/folders/yw/ygvrbg7n2tdfvf3x09vg3wx80000gn/T/inputs_x8n35quv/qaoa_10_3reps.qasm -r '/Users/andrei/Documents/Courses MPhil/Quantum Architecture/UQA_project/benchmarks/precomputed/nam/rules_nam_q3_5.txt' -lr '/Users/andrei/Documents/Courses MPhil/Quantum Architecture/UQA_project/benchmarks/precomputed/nam/rules_nam_q3_5_reversed.txt' -sr '/Users/andrei/Documents/Courses MPhil/Quantum Architecture/UQA_project/benchmarks/precomputed/nam/anchored_nam_q3.txt' -m QALM -opt TWO_Q -t 300 -symb true -g nam -ilp false -minsymb 5 -maxsymb 20 -o '/Users/andrei/Documents/Courses MPhil/Quantum Architecture/UQA_project/results/nam_20261210_120317_450638/qsymb/qaoa_10_3reps' -q
+
+[SYMBRULE applied] matrix idx=23 (Cons (SYMB 2) (Cons (CX q0 q1) (Cons (RZ q1 theta1) c))) -> (Cons (CX q0 q1) (Cons (RZ q1 theta1) (Cons (SYMB 2) c)))
+[SYMBRULE applied] matrix idx=71 (Cons (SYMB 2) (Cons (RZ q0 theta2) c)) -> (Cons (RZ q0 theta2) (Cons (SYMB 2) c))
+[SYMBRULE applied] matrix idx=38 (Cons (SYMB 2) (Cons (CX q0 q1) c)) -> (Cons (CX q0 q1) (Cons (SYMB 2) c))
+[SYMBRULE applied] matrix idx=71 (Cons (SYMB 2) (Cons (RZ q0 theta2) c)) -> (Cons (RZ q0 theta2) (Cons (SYMB 2) c))
+[SYMBRULE applied] matrix idx=45 (Cons (SYMB 2) (Cons (H q0) (Cons (CX q1 q0) c))) -> (Cons (H q0) (Cons (CX q1 q0) (Cons (SYMB 2) c)))
+[SYMBRULE applied] matrix idx=282 (Cons (RZ q0 theta2) (Cons (SYMB 2) (Cons (RZ q0 theta1) c))) -> (Cons (RZ q0 theta2) (Cons (RZ q0 theta1) (Cons (SYMB 2) c)))
+[SYMBRULE applied] matrix idx=304 (Cons (RZ q0 theta1) (Cons (SYMB 2) (Cons (RZ q0 theta2) c))) -> (Cons (RZ q0 theta1) (Cons (RZ q0 theta2) (Cons (SYMB 2) c)))
+Original Gate Size: 314
+Original 2q: 96
+Final Gate Size: 296
+Final 2q: 89
+Symbolic rules applied: 7
+Symb stats: attempts=160 skipGates=59 noMatch=94 basisCalls=417 basisPass=7 basisMs=4374 qiskitCalls=7 qiskitPass=7 qiskitMs=5082 applied=7
+
+[runner] exit=0, wall=302.900s

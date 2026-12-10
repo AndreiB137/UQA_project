@@ -1,0 +1,4 @@
+$ java --enable-preview -Xss256m -Xmx4g -cp '/Users/andrei/Documents/Courses MPhil/Quantum Architecture/UQA_project/guoq/target/GUOQ-1.0-jar-with-dependencies.jar' qoptimizer.Optimizer -g CLIFFORDT -opt T --seed 0 -out '/Users/andrei/Documents/Courses MPhil/Quantum Architecture/UQA_project/results/clifford_t_20261209_133003_636671/queso/adder_8' --rules-dir '/Users/andrei/Documents/Courses MPhil/Quantum Architecture/UQA_project/guoq/rules' -search BEAM -temp 0 -q 8000 -resynth NONE /var/folders/yw/ygvrbg7n2tdfvf3x09vg3wx80000gn/T/inputs_vezskz5x/adder_8.qasm
+
+
+[runner] deadline reached; exit=-9, wall=600.178s

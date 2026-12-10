@@ -1,0 +1,214 @@
+$ java --enable-preview -Xss256m -Xmx2g -Dsemantics.pool.size=2 -Dlongrule.reverse=true -Dqalm.greedy=true -cp '/Users/andrei/Documents/Courses MPhil/Quantum Architecture/UQA_project/QSymb/SymbolicOptimizer/target/SymbolicOptimizer-1.0-SNAPSHOT-jar-with-dependencies.jar' Optimizer -b /var/folders/yw/ygvrbg7n2tdfvf3x09vg3wx80000gn/T/inputs_78_wkkk0/mod5_4.qasm -r '/Users/andrei/Documents/Courses MPhil/Quantum Architecture/UQA_project/benchmarks/precomputed/nam/rules_nam_q3_5.txt' -lr '/Users/andrei/Documents/Courses MPhil/Quantum Architecture/UQA_project/benchmarks/precomputed/nam/rules_nam_q3_5_reversed.txt' -sr '/Users/andrei/Documents/Courses MPhil/Quantum Architecture/UQA_project/benchmarks/precomputed/nam/anchored_nam_q3.txt' -m QALM -opt TWO_Q -t 300 -symb true -g nam -ilp false -minsymb 5 -maxsymb 20 -o '/Users/andrei/Documents/Courses MPhil/Quantum Architecture/UQA_project/results/nam_20261208_202636_454137/qsymb/mod5_4' ''
+
+20:26:38.548 [main] INFO Optimizer -- Benchmark: /var/folders/yw/ygvrbg7n2tdfvf3x09vg3wx80000gn/T/inputs_78_wkkk0/mod5_4.qasm
+20:26:38.812 [main] INFO QALMOptimizer -- QALM: 359 valid long rules
+20:26:38.820 [main] DEBUG EnumeratorPrune -- 
+(datatype Op
+  (EXP :cost 0) (SQRT :cost 0) (MINUS :cost 0) (COS :cost 0) (SIN :cost 0) (NOT :cost 0) (PLUS :cost 0) (SUBTRACT :cost 0) (MULT :cost 0) (DIV :cost 0) (POWER :cost 0) (XOR :cost 0) (AND :cost 0) (OR :cost 0))
+
+(datatype Expr
+  (Bool bool :cost 0) (Real f64 :cost 0) (Symbol String :cost 0) (Var String :cost 0) (Fun String Expr :cost 0) (UnOp Op Expr :cost 0) (BinOp Op Expr Expr :cost 0))
+
+(datatype Qubit (Q String :cost 0))
+(datatype Gate
+(X Qubit :cost 3)
+(CX Qubit Qubit :cost 1000)
+(RZ Qubit Expr :cost 3)
+(H Qubit :cost 3)
+(S Qubit :cost 3)
+(SDG Qubit :cost 3)
+(T Qubit :cost 100000)
+(TDG Qubit :cost 100000)
+(SYMB i64 :cost 3)
+(U1 Qubit Expr :cost 3)
+(U2 Qubit Expr Expr :cost 3)
+(U3 Qubit Expr Expr Expr :cost 3)
+(RX Qubit Expr :cost 3)
+(CZ Qubit Qubit :cost 10)
+(RY Qubit Expr :cost 3)
+(RXX Qubit Qubit Expr :cost 10)
+(GPI Qubit Expr :cost 3)
+(GPI2 Qubit Expr :cost 3)
+(VZ Qubit Expr :cost 3)
+(MS Qubit Qubit Expr Expr :cost 10)
+(SX Qubit :cost 3))
+
+(datatype Circuit (Nil :cost 0) (Cons Gate Circuit :cost 0))
+
+(datatype Value (B bool :cost 0) (R f64 :cost 0))
+
+(datatype Permutation (PermNil :cost 0) (PermCons i64 Permutation :cost 0))
+
+(datatype ConstrainedCircuit (CCircuit Circuit Permutation :cost 0))
+
+(function fingerprint (ConstrainedCircuit) i64 :merge new)
+
+(function size (Circuit) i64 :merge (min old new))
+(ruleset mergefinger)
+(ruleset sizeanalysis)
+(ruleset noteqfinger)
+(ruleset opt)
+(ruleset opt1)
+(ruleset opt2)
+(ruleset merge)
+(rule
+ ((= x (Nil)))
+ ((set (size x) 0))
+:ruleset sizeanalysis)(rule
+ ((= x (Cons y z))
+  (= s (size z))
+ )
+ (
+  (set (size x) (+ 1 s))
+ )
+:ruleset sizeanalysis)
+(relation notSameButEqfinger (ConstrainedCircuit ConstrainedCircuit))
+(rule 
+( (= x (CCircuit cx p))
+ (= y (CCircuit cy p))
+ (!= x y)
+ (= (fingerprint x) (fingerprint y))
+)
+( (notSameButEqfinger x y)
+)
+:ruleset noteqfinger)
+(relation bad (ConstrainedCircuit ConstrainedCircuit))
+(relation done (String))
+(done "Done")
+(ruleset list-ruleset)
+(constructor list-append (Circuit Circuit) Circuit)
+(rewrite (list-append (Nil) list) list :ruleset list-ruleset)
+(rewrite (list-append (Cons head tail) list) (Cons head (list-append tail list)) :ruleset list-ruleset)
+(ruleset const)
+(rewrite (BinOp (PLUS) (Real x) (Real y)) (Real (+ x y)) :ruleset const)
+(rewrite (BinOp (SUBTRACT) (Real x) (Real y)) (Real (- x y)) :ruleset const)
+(rewrite (BinOp (DIV) (Real x) (Real y)) (Real (/ x y)) :ruleset const)
+(rewrite (BinOp (MULT) (Real x) (Real y)) (Real (* x y)) :ruleset const)
+(rewrite (Symbol "pi") (Real 3.141592653589793238) :ruleset const)
+(rewrite (UnOp (MINUS) (Real x)) (Real (- 0.0 x)) :ruleset const)
+(rule ((= e (Real x)) (< x 0.0))
+      ((union e (UnOp (MINUS) (Real (- 0.0 x)))))
+      :ruleset const)
+(rewrite (UnOp (MINUS) (Real y)) (Real (- 0.0 y)) :ruleset const)
+(rewrite (UnOp (MINUS) (UnOp (MINUS) y)) y :ruleset const)
+(rewrite (BinOp (PLUS) x (UnOp (MINUS) x)) (Real 0.0) :ruleset const)
+(rewrite (BinOp (PLUS) (UnOp (MINUS) x) x) (Real 0.0) :ruleset const)
+(rule ((= e (Real x)) (>= x 6.283185307179586)) ((union e (Real (% (+ (% x 6.283185307179586) 6.283185307179586) 6.283185307179586)))) :ruleset const)
+(rule ((= e (Real x)) (< x 0.0)) ((union e (Real (% (+ (% x 6.283185307179586) 6.283185307179586) 6.283185307179586)))) :ruleset const)
+(ruleset wire)
+
+20:26:38.855 [main] DEBUG EnumeratorPrune -- done,"""Done""","(done ""Done"")"
+
+20:26:38.999 [main] INFO QALMOptimizer -- [QALM] Egglog setup complete: concrete inputs=194, commutative inputs=15, depth ceiling=5
+20:26:38.999 [main] INFO QALMOptimizer -- [QALM] Starting pass k=1, depth=1
+20:26:39.021 [main] DEBUG QALMOptimizer -- [QALM] Exploit start: depth=1 window=[0, 79) total=79
+20:26:39.021 [main] DEBUG QALMOptimizer -- [QALM] Starting egglog stage const/merge at depth 1
+20:26:39.052 [main] DEBUG QALMOptimizer -- [QALM] const/merge: extract c_0
+20:26:39.063 [main] DEBUG QALMOptimizer -- [QALM] Starting egglog stage opt1 at depth 1
+20:26:39.120 [main] DEBUG QALMOptimizer -- [QALM] opt1: extract c_1
+20:26:39.124 [main] INFO QALMOptimizer -- [QALM] Starting pass k=2, depth=2
+20:26:39.127 [main] DEBUG QALMOptimizer -- [QALM] k=2 iteration=0 branch=1/3 depth=2 expired=false
+20:26:39.130 [main] INFO QALMOptimizer -- [LONGRULE idx=103] h q0;cx q1, q0;h q0;rz(theta1) q0; | rz(theta1) q0;h q0;cx q1, q0;h q0; when q0 != q1
+20:26:39.134 [main] INFO QALMOptimizer -- [LONGRULE idx=245] cx q0, q1;h q0;h q1; | h q0;h q1;cx q1, q0; when q0 != q1
+20:26:39.136 [main] DEBUG QALMOptimizer -- [QALM] Exploit start: depth=2 window=[0, 65) total=65
+20:26:39.136 [main] DEBUG QALMOptimizer -- [QALM] Starting egglog stage const/merge at depth 2
+20:26:39.139 [main] DEBUG QALMOptimizer -- [QALM] const/merge: extract c_2
+20:26:39.141 [main] DEBUG QALMOptimizer -- [QALM] Starting egglog stage opt1 at depth 2
+20:26:39.204 [main] DEBUG QALMOptimizer -- [QALM] opt1: extract c_3
+20:26:39.210 [main] DEBUG QALMOptimizer -- [QALM] k=2 iteration=0 branch=2/3 depth=3 expired=false
+20:26:39.212 [main] INFO QALMOptimizer -- [LONGRULE idx=339] cx q0, q1;cx q2, q0; | cx q2, q0;cx q0, q1;cx q2, q1; when q0 != q1, q0 != q2, q1 != q2
+20:26:39.214 [main] INFO QALMOptimizer -- [LONGRULE idx=41] rz(theta1) q0;cx q0, q1; | cx q0, q1;rz(theta1) q0; when q0 != q1
+20:26:39.215 [main] DEBUG QALMOptimizer -- [QALM] Exploit start: depth=3 window=[0, 64) total=64
+20:26:39.215 [main] DEBUG QALMOptimizer -- [QALM] Starting egglog stage const/merge at depth 3
+20:26:39.219 [main] DEBUG QALMOptimizer -- [QALM] const/merge: extract c_4
+20:26:39.221 [main] DEBUG QALMOptimizer -- [QALM] Starting egglog stage opt1 at depth 3
+20:26:39.310 [main] DEBUG QALMOptimizer -- [QALM] opt1: extract c_5
+20:26:39.314 [main] DEBUG QALMOptimizer -- [QALM] k=2 iteration=0 branch=3/3 depth=4 expired=false
+20:26:39.316 [main] INFO QALMOptimizer -- [LONGRULE idx=129] cx q0, q2;cx q0, q1; | cx q0, q1;cx q0, q2; when q0 != q1, q0 != q2, q1 != q2
+20:26:39.316 [main] INFO QALMOptimizer -- [LONGRULE idx=298] h q1;cx q1, q0;h q0; | h q0;cx q0, q1;h q1; when q0 != q1
+20:26:39.317 [main] DEBUG QALMOptimizer -- [QALM] Exploit start: depth=4 window=[0, 65) total=65
+20:26:39.318 [main] DEBUG QALMOptimizer -- [QALM] Starting egglog stage const/merge at depth 4
+20:26:39.321 [main] DEBUG QALMOptimizer -- [QALM] const/merge: extract c_6
+20:26:39.322 [main] DEBUG QALMOptimizer -- [QALM] Starting egglog stage opt1 at depth 4
+20:26:39.450 [main] DEBUG QALMOptimizer -- [QALM] opt1: extract c_7
+20:26:39.454 [main] DEBUG QALMOptimizer -- [QALM] k=2 iteration=1 branch=1/3 depth=5 expired=false
+20:26:39.455 [main] INFO QALMOptimizer -- [LONGRULE idx=33] h q1;cx q0, q1;h q1; | h q0;cx q1, q0;h q0; when q0 != q1
+20:26:39.461 [main] INFO QALMOptimizer -- [LONGRULE idx=340] cx q2, q0;cx q0, q1;cx q2, q1; | cx q0, q1;cx q2, q0; when q0 != q1, q0 != q2, q1 != q2
+20:26:39.461 [main] DEBUG QALMOptimizer -- [QALM] Exploit start: depth=5 window=[0, 63) total=63
+20:26:39.461 [main] DEBUG QALMOptimizer -- [QALM] Starting egglog stage const/merge at depth 5
+20:26:39.464 [main] DEBUG QALMOptimizer -- [QALM] const/merge: extract c_8
+20:26:39.465 [main] DEBUG QALMOptimizer -- [QALM] Starting egglog stage opt1 at depth 5
+20:26:39.804 [main] DEBUG QALMOptimizer -- [QALM] opt1: extract c_9
+20:26:39.812 [main] DEBUG QALMOptimizer -- [QALM] k=2 iteration=1 branch=2/3 depth=5 expired=false
+20:26:39.812 [main] INFO QALMOptimizer -- [LONGRULE idx=33] h q1;cx q0, q1;h q1; | h q0;cx q1, q0;h q0; when q0 != q1
+20:26:39.813 [main] INFO QALMOptimizer -- [LONGRULE idx=72] cx q1, q2;cx q0, q1;cx q1, q2; | cx q0, q1;cx q0, q2; when q0 != q1, q0 != q2, q1 != q2
+20:26:39.814 [main] DEBUG QALMOptimizer -- [QALM] Exploit start: depth=5 window=[0, 63) total=63
+20:26:39.814 [main] DEBUG QALMOptimizer -- [QALM] Starting egglog stage const/merge at depth 5
+20:26:39.817 [main] DEBUG QALMOptimizer -- [QALM] const/merge: extract c_10
+20:26:39.818 [main] DEBUG QALMOptimizer -- [QALM] Starting egglog stage opt1 at depth 5
+20:26:40.013 [main] DEBUG QALMOptimizer -- [QALM] opt1: extract c_11
+20:26:40.018 [main] DEBUG QALMOptimizer -- [QALM] k=2 iteration=1 branch=3/3 depth=5 expired=false
+20:26:40.020 [main] INFO QALMOptimizer -- [LONGRULE idx=340] cx q2, q0;cx q0, q1;cx q2, q1; | cx q0, q1;cx q2, q0; when q0 != q1, q0 != q2, q1 != q2
+20:26:40.021 [main] INFO QALMOptimizer -- [LONGRULE idx=145] cx q2, q0;cx q0, q1;cx q2, q0; | cx q0, q1;cx q2, q1; when q0 != q1, q0 != q2, q1 != q2
+20:26:40.022 [main] DEBUG QALMOptimizer -- [QALM] Exploit start: depth=5 window=[0, 64) total=64
+20:26:40.022 [main] DEBUG QALMOptimizer -- [QALM] Starting egglog stage const/merge at depth 5
+20:26:40.024 [main] DEBUG QALMOptimizer -- [QALM] const/merge: extract c_12
+20:26:40.025 [main] DEBUG QALMOptimizer -- [QALM] Starting egglog stage opt1 at depth 5
+20:26:40.214 [main] DEBUG QALMOptimizer -- [QALM] opt1: extract c_13
+20:26:40.220 [main] DEBUG QALMOptimizer -- [QALM] k=2 iteration=2 branch=1/3 depth=5 expired=false
+20:26:40.224 [main] INFO QALMOptimizer -- [LONGRULE idx=129] cx q0, q2;cx q0, q1; | cx q0, q1;cx q0, q2; when q0 != q1, q0 != q2, q1 != q2
+20:26:40.224 [main] INFO QALMOptimizer -- [LONGRULE idx=87] cx q2, q1;cx q2, q0;cx q0, q1; | cx q0, q1;cx q2, q0; when q0 != q1, q0 != q2, q1 != q2
+20:26:40.225 [main] DEBUG QALMOptimizer -- [QALM] Exploit start: depth=5 window=[0, 63) total=63
+20:26:40.226 [main] DEBUG QALMOptimizer -- [QALM] Starting egglog stage const/merge at depth 5
+20:26:40.233 [main] DEBUG QALMOptimizer -- [QALM] const/merge: extract c_14
+20:26:40.235 [main] DEBUG QALMOptimizer -- [QALM] Starting egglog stage opt1 at depth 5
+20:26:40.523 [main] DEBUG QALMOptimizer -- [QALM] opt1: extract c_15
+20:26:40.533 [main] DEBUG QALMOptimizer -- [QALM] k=2 iteration=2 branch=2/3 depth=5 expired=false
+20:26:40.534 [main] INFO QALMOptimizer -- [LONGRULE idx=340] cx q2, q0;cx q0, q1;cx q2, q1; | cx q0, q1;cx q2, q0; when q0 != q1, q0 != q2, q1 != q2
+20:26:40.535 [main] INFO QALMOptimizer -- [LONGRULE idx=339] cx q0, q1;cx q2, q0; | cx q2, q0;cx q0, q1;cx q2, q1; when q0 != q1, q0 != q2, q1 != q2
+20:26:40.536 [main] DEBUG QALMOptimizer -- [QALM] Exploit start: depth=5 window=[0, 62) total=62
+20:26:40.536 [main] DEBUG QALMOptimizer -- [QALM] Starting egglog stage const/merge at depth 5
+20:26:40.542 [main] DEBUG QALMOptimizer -- [QALM] const/merge: extract c_16
+20:26:40.543 [main] DEBUG QALMOptimizer -- [QALM] Starting egglog stage opt1 at depth 5
+20:26:40.716 [main] DEBUG QALMOptimizer -- [QALM] opt1: extract c_17
+20:26:40.720 [main] DEBUG QALMOptimizer -- [QALM] k=2 iteration=2 branch=3/3 depth=5 expired=false
+20:26:40.722 [main] INFO QALMOptimizer -- [LONGRULE idx=129] cx q0, q2;cx q0, q1; | cx q0, q1;cx q0, q2; when q0 != q1, q0 != q2, q1 != q2
+20:26:40.723 [main] INFO QALMOptimizer -- [LONGRULE idx=103] h q0;cx q1, q0;h q0;rz(theta1) q0; | rz(theta1) q0;h q0;cx q1, q0;h q0; when q0 != q1
+20:26:40.723 [main] DEBUG QALMOptimizer -- [QALM] Exploit start: depth=5 window=[0, 62) total=62
+20:26:40.723 [main] DEBUG QALMOptimizer -- [QALM] Starting egglog stage const/merge at depth 5
+20:26:40.726 [main] DEBUG QALMOptimizer -- [QALM] const/merge: extract c_18
+20:26:40.727 [main] DEBUG QALMOptimizer -- [QALM] Starting egglog stage opt1 at depth 5
+20:26:40.988 [main] DEBUG QALMOptimizer -- [QALM] opt1: extract c_19
+20:26:40.992 [main] DEBUG QALMOptimizer -- [QALM] k=2 iteration=3 branch=1/3 depth=5 expired=false
+20:26:40.994 [main] INFO QALMOptimizer -- [LONGRULE idx=103] h q0;cx q1, q0;h q0;rz(theta1) q0; | rz(theta1) q0;h q0;cx q1, q0;h q0; when q0 != q1
+20:26:40.995 [main] INFO QALMOptimizer -- [LONGRULE idx=32] h q0;cx q1, q0;h q0; | h q1;cx q0, q1;h q1; when q0 != q1
+20:26:40.996 [main] DEBUG QALMOptimizer -- [QALM] Exploit start: depth=5 window=[0, 62) total=62
+20:26:40.996 [main] DEBUG QALMOptimizer -- [QALM] Starting egglog stage const/merge at depth 5
+20:26:40.998 [main] DEBUG QALMOptimizer -- [QALM] const/merge: extract c_20
+20:26:40.999 [main] DEBUG QALMOptimizer -- [QALM] Starting egglog stage opt1 at depth 5
+20:26:41.187 [main] DEBUG QALMOptimizer -- [QALM] opt1: extract c_21
+20:26:41.191 [main] DEBUG QALMOptimizer -- [QALM] k=2 iteration=3 branch=2/3 depth=5 expired=false
+20:26:41.191 [main] INFO QALMOptimizer -- [LONGRULE idx=40] cx q0, q1;rz(theta1) q0; | rz(theta1) q0;cx q0, q1; when q0 != q1
+20:26:41.192 [main] INFO QALMOptimizer -- [LONGRULE idx=104] rz(theta1) q0;h q0;cx q1, q0;h q0; | h q0;cx q1, q0;h q0;rz(theta1) q0; when q0 != q1
+20:26:41.192 [main] DEBUG QALMOptimizer -- [QALM] Exploit start: depth=5 window=[0, 62) total=62
+20:26:41.193 [main] DEBUG QALMOptimizer -- [QALM] Starting egglog stage const/merge at depth 5
+20:26:41.195 [main] DEBUG QALMOptimizer -- [QALM] const/merge: extract c_22
+20:26:41.196 [main] DEBUG QALMOptimizer -- [QALM] Starting egglog stage opt1 at depth 5
+20:26:41.448 [main] DEBUG QALMOptimizer -- [QALM] opt1: extract c_23
+20:26:41.452 [main] DEBUG QALMOptimizer -- [QALM] k=2 iteration=3 branch=3/3 depth=5 expired=false
+20:26:41.454 [main] INFO QALMOptimizer -- [LONGRULE idx=40] cx q0, q1;rz(theta1) q0; | rz(theta1) q0;cx q0, q1; when q0 != q1
+20:26:41.454 [main] INFO QALMOptimizer -- [LONGRULE idx=103] h q0;cx q1, q0;h q0;rz(theta1) q0; | rz(theta1) q0;h q0;cx q1, q0;h q0; when q0 != q1
+20:26:41.454 [main] DEBUG QALMOptimizer -- [QALM] Exploit start: depth=5 window=[0, 62) total=62
+20:26:41.454 [main] DEBUG QALMOptimizer -- [QALM] Starting egglog stage const/merge at depth 5
+20:26:41.457 [main] DEBUG QALMOptimizer -- [QALM] const/merge: extract c_24
+20:26:41.458 [main] DEBUG QALMOptimizer -- [QALM] Starting egglog stage opt1 at depth 5
+20:26:41.738 [main] DEBUG QALMOptimizer -- [QALM] opt1: extract c_25
+20:26:41.742 [main] DEBUG QALMOptimizer -- [QALM] k=2 iteration=4 branch=1/3 depth=5 expired=false
+20:26:41.744 [main] INFO QALMOptimizer -- [LONGRULE idx=70] cx q2, q1;cx q0, q2;cx q2, q1; | cx q0, q1;cx q0, q2; when q0 != q1, q0 != q2, q1 != q2
+20:26:41.746 [main] INFO QALMOptimizer -- [LONGRULE idx=32] h q0;cx q1, q0;h q0; | h q1;cx q0, q1;h q1; when q0 != q1
+20:26:41.747 [main] DEBUG QALMOptimizer -- [QALM] Exploit start: depth=5 window=[0, 63) total=63
+20:26:41.747 [main] DEBUG QALMOptimizer -- [QALM] Starting egglog stage const/merge at depth 5
+20:26:41.749 [main] DEBUG QALMOptimizer -- [QALM] const/merge: extract c_26
+20:26:41.750 [main] DEBUG QALMOptimizer -- [QALM] Starting egglog stage opt1 at depth 5
+
+[runner] exit=-9, wall=3.479s

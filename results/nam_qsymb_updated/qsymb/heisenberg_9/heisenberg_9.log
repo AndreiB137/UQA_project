@@ -1,0 +1,41 @@
+$ java --enable-preview -Xss256m -Xmx2g -Dsemantics.pool.size=2 -Dlongrule.reverse=true -Dqalm.greedy=true -cp '/Users/andrei/Documents/Courses MPhil/Quantum Architecture/UQA_project/QSymb/SymbolicOptimizer/target/SymbolicOptimizer-1.0-SNAPSHOT-jar-with-dependencies.jar' Optimizer -b /var/folders/yw/ygvrbg7n2tdfvf3x09vg3wx80000gn/T/inputs_94ap4zrg/heisenberg_9.qasm -r '/Users/andrei/Documents/Courses MPhil/Quantum Architecture/UQA_project/benchmarks/precomputed/nam/rules_nam_q3_5.txt' -lr '/Users/andrei/Documents/Courses MPhil/Quantum Architecture/UQA_project/benchmarks/precomputed/nam/rules_nam_q3_5_reversed.txt' -sr '/Users/andrei/Documents/Courses MPhil/Quantum Architecture/UQA_project/benchmarks/precomputed/nam/anchored_nam_q3.txt' -m SA -opt TWO_Q -t 300 -symb true -g nam -ilp true -minsymb 5 -maxsymb 20 -o '/Users/andrei/Documents/Courses MPhil/Quantum Architecture/UQA_project/results/nam_20261210_113544_847193/qsymb/heisenberg_9' -q
+
+[ILP] skipped: 1281 gates exceeds ILP_MAX_GATES=300
+[SYMBRULE applied] matrix idx=246 (Cons (H q0) (Cons (SYMB 2) (Cons (H q0) c))) -> (Cons (H q0) (Cons (H q0) (Cons (SYMB 2) c)))
+line 1:0 token recognition error at: '['
+line 1:6 token recognition error at: ']'
+line 1:1 mismatched input 'ERROR' expecting '('
+line 1:12 token recognition error at: ':'
+line 1:18 token recognition error at: ':'
+[SYMBRULE applied] matrix idx=335 (Cons (H q0) (Cons (RZ q0 (Real -1.5707963267948966)) (Cons (SYMB 2) (Cons (RZ q0 (Real -1.5707963267948966)) c)))) -> (Cons (H q0) (Cons (RZ q0 ...
+[ILP] skipped: 1095 gates exceeds ILP_MAX_GATES=300
+[SYMBRULE applied] matrix idx=282 (Cons (RZ q0 theta2) (Cons (SYMB 2) (Cons (RZ q0 theta1) c))) -> (Cons (RZ q0 theta2) (Cons (RZ q0 theta1) (Cons (SYMB 2) c)))
+[SYMBRULE applied] matrix idx=304 (Cons (RZ q0 theta1) (Cons (SYMB 2) (Cons (RZ q0 theta2) c))) -> (Cons (RZ q0 theta1) (Cons (RZ q0 theta2) (Cons (SYMB 2) c)))
+[SYMBRULE applied] matrix idx=304 (Cons (RZ q0 theta1) (Cons (SYMB 2) (Cons (RZ q0 theta2) c))) -> (Cons (RZ q0 theta1) (Cons (RZ q0 theta2) (Cons (SYMB 2) c)))
+[SYMBRULE applied] matrix idx=288 (Cons (RZ q1 theta2) (Cons (SYMB 2) (Cons (RZ q0 theta1) c))) -> (Cons (RZ q1 theta2) (Cons (RZ q1 theta1) (Cons (SYMB 2) c)))
+[ILP] skipped: 764 gates exceeds ILP_MAX_GATES=300
+[SYMBRULE applied] matrix idx=244 (Cons (RZ q0 (Real -1.5707963267948966)) (Cons (RZ q0 (Real -1.5707963267948966)) (Cons (SYMB 2) (Cons (H q0) c)))) -> (Cons (RZ q0 (Real -1.5707...
+[SYMBRULE applied] matrix idx=333 (Cons (H q0) (Cons (RZ q0 (Real -1.5707963267948966)) (Cons (SYMB 2) (Cons (RZ q0 (Real -1.5707963267948966)) c)))) -> (Cons (H q0) (Cons (RZ q0 ...
+[SYMBRULE applied] matrix idx=303 (Cons (H q0) (Cons (RZ q0 (Real -1.5707963267948966)) (Cons (SYMB 2) (Cons (RZ q0 (Real -1.5707963267948966)) c)))) -> (Cons (H q0) (Cons (RZ q0 ...
+[SYMBRULE applied] matrix idx=335 (Cons (H q0) (Cons (RZ q0 (Real -1.5707963267948966)) (Cons (SYMB 2) (Cons (RZ q0 (Real -1.5707963267948966)) c)))) -> (Cons (H q0) (Cons (RZ q0 ...
+[ILP] skipped: 486 gates exceeds ILP_MAX_GATES=300
+[SYMBRULE applied] matrix idx=246 (Cons (H q0) (Cons (SYMB 2) (Cons (H q0) c))) -> (Cons (H q0) (Cons (H q0) (Cons (SYMB 2) c)))
+[SYMBRULE applied] matrix idx=288 (Cons (RZ q1 theta2) (Cons (SYMB 2) (Cons (RZ q0 theta1) c))) -> (Cons (RZ q1 theta2) (Cons (RZ q1 theta1) (Cons (SYMB 2) c)))
+[SYMBRULE applied] matrix idx=310 (Cons (RZ q1 theta1) (Cons (SYMB 2) (Cons (RZ q0 theta2) c))) -> (Cons (RZ q1 theta1) (Cons (RZ q1 theta2) (Cons (SYMB 2) c)))
+[ILP] skipped: 372 gates exceeds ILP_MAX_GATES=300
+[SYMBRULE applied] matrix idx=310 (Cons (RZ q1 theta1) (Cons (SYMB 2) (Cons (RZ q0 theta2) c))) -> (Cons (RZ q1 theta1) (Cons (RZ q1 theta2) (Cons (SYMB 2) c)))
+[SYMBRULE applied] matrix idx=1 (Cons (CX q0 q1) (Cons (X q1) (Cons (SYMB 2) c))) -> (Cons (SYMB 2) (Cons (CX q1 q0) c))
+[SYMBRULE applied] matrix idx=193 (Cons (CX q1 q0) (Cons (SYMB 2) (Cons (CX q0 q1) c))) -> (Cons (CX q1 q0) (Cons (CX q1 q0) (Cons (SYMB 2) c)))
+[ILP] skipped: 348 gates exceeds ILP_MAX_GATES=300
+[SYMBRULE applied] matrix idx=304 (Cons (RZ q0 theta1) (Cons (SYMB 2) (Cons (RZ q0 theta2) c))) -> (Cons (RZ q0 theta1) (Cons (RZ q0 theta2) (Cons (SYMB 2) c)))
+[SYMBRULE applied] matrix idx=304 (Cons (RZ q0 theta1) (Cons (SYMB 2) (Cons (RZ q0 theta2) c))) -> (Cons (RZ q0 theta1) (Cons (RZ q0 theta2) (Cons (SYMB 2) c)))
+[SYMBRULE applied] matrix idx=304 (Cons (RZ q0 theta1) (Cons (SYMB 2) (Cons (RZ q0 theta2) c))) -> (Cons (RZ q0 theta1) (Cons (RZ q0 theta2) (Cons (SYMB 2) c)))
+Original Gate Size: 1281
+Original 2q: 144
+Final Gate Size: 328
+Final 2q: 76
+Symbolic rules applied: 19
+Symb stats: attempts=642 skipGates=40 noMatch=582 basisCalls=4501 basisPass=19 basisMs=58500 qiskitCalls=19 qiskitPass=19 qiskitMs=21266 applied=19
+java.io.IOException: semantics.py server #0 closed unexpectedly
+
+[runner] exit=0, wall=303.174s

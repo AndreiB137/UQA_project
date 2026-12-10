@@ -1,0 +1,4 @@
+$ java --enable-preview -Xss256m -Xmx2g -cp '/Users/andrei/Documents/Courses MPhil/Quantum Architecture/UQA_project/guoq/target/GUOQ-1.0-jar-with-dependencies.jar' qoptimizer.Optimizer -g NAM -opt TWO_Q --seed 0 -out '/Users/andrei/Documents/Courses MPhil/Quantum Architecture/UQA_project/results/nam_20261205_223729_271957/guoq/mod5_4' --rules-dir '/Users/andrei/Documents/Courses MPhil/Quantum Architecture/UQA_project/guoq/rules' -resynth BQSKIT /var/folders/yw/ygvrbg7n2tdfvf3x09vg3wx80000gn/T/inputs_a96ef2i3/mod5_4.qasm
+
+
+[runner] deadline reached; exit=-9, wall=15.066s

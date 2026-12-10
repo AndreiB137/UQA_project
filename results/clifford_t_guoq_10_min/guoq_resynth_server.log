@@ -1,0 +1,3742 @@
+$ /Users/andrei/anaconda3/envs/QuantumC/bin/python '/Users/andrei/Documents/Courses MPhil/Quantum Architecture/UQA_project/guoq/resynth.py'
+
+Input file: data/input/circ_968427.txt
+Output folder: data/output/circ_968427/
+Format: txt
+Gate set: data/gates/CliffordT
+Composite gate folder: data/gates/composite_gates
+Number of threads: 8
+Number of circuits to find: 100
+Number of ancillas: 0
+Number of dirty qubits: 0
+Optimal t-count: -1
+Optimal t-depth: -1
+Optimal gate count: -1
+Cost required: -1
+Time allowed: 100
+Start temp base: 0.1
+Epsilon: 1e-10
+Beta: 0.05
+Min factor: 2.5
+Max factor: 3.5
+Pcomp: 0.2
+Pid: 0.3
+Enable permutations: 1
+Do resynth: 1
+Simple cost: 0
+N norm: 80
+Iterations factor: 40
+Update gate scheme: 1
+Save times: 0
+Expand composite: 0
+Qubit independent: 1
+Save all circuits: 0
+Save any circuit: 1
+Times file: data/times.csv
+Optimization number: 12
+Optimize depth: 1
+Inverse independent: 0
+Depth gates: t tdg 
+data/output/circ_968427/ 2.65166 1
+Gates: 47 -> 28
+T-count: 20 -> 8
+T-depth: 10 -> 5
+data/output/circ_968427/ 0.178875 2
+Gates: 81 -> 58
+T-count: 18 -> 8
+T-depth: 10 -> 5
+data/output/circ_968427/ 0.233366 3
+Gates: 60 -> 35
+T-count: 24 -> 8
+T-depth: 12 -> 5
+data/output/circ_968427/ 8.86289 4
+Gates: 47 -> 27
+T-count: 16 -> 10
+T-depth: 10 -> 5
+data/output/circ_968427/ 0.148623 5
+Gates: 47 -> 37
+T-count: 12 -> 8
+T-depth: 9 -> 3
+data/output/circ_968427/ 6.9556 6
+Gates: 55 -> 28
+T-count: 18 -> 8
+T-depth: 12 -> 4
+data/output/circ_968427/ 3.04615 7
+Gates: 69 -> 44
+T-count: 26 -> 10
+T-depth: 14 -> 7
+data/output/circ_968427/ 0.247346 8
+Gates: 64 -> 48
+T-count: 16 -> 8
+T-depth: 11 -> 4
+data/output/circ_968427/ 0.735131 9
+Gates: 71 -> 30
+T-count: 18 -> 8
+T-depth: 13 -> 3
+data/output/circ_968427/ 0.41232 10
+Gates: 58 -> 45
+T-count: 10 -> 8
+T-depth: 7 -> 5
+data/output/circ_968427/ 1.67631 11
+Gates: 64 -> 41
+T-count: 14 -> 8
+T-depth: 10 -> 5
+data/output/circ_968427/ 0.301773 12
+Gates: 41 -> 28
+T-count: 14 -> 8
+T-depth: 7 -> 3
+data/output/circ_968427/ 0.383617 13
+Gates: 54 -> 30
+T-count: 20 -> 8
+T-depth: 11 -> 6
+data/output/circ_968427/ 0.218386 14
+Gates: 65 -> 40
+T-count: 20 -> 8
+T-depth: 13 -> 4
+data/output/circ_968427/ 2.43363 15
+Gates: 63 -> 33
+T-count: 20 -> 8
+T-depth: 12 -> 6
+data/output/circ_968427/ 0.840233 16
+Gates: 65 -> 51
+T-count: 20 -> 12
+T-depth: 12 -> 6
+data/output/circ_968427/ 0.296327 17
+Gates: 52 -> 20
+T-count: 20 -> 8
+T-depth: 11 -> 4
+data/output/circ_968427/ 6.1276 18
+Gates: 43 -> 21
+T-count: 20 -> 8
+T-depth: 12 -> 5
+data/output/circ_968427/ 2.13588 19
+Gates: 47 -> 39
+T-count: 14 -> 8
+T-depth: 9 -> 4
+data/output/circ_968427/ 3.91804 20
+Gates: 43 -> 26
+T-count: 20 -> 8
+T-depth: 11 -> 5
+data/output/circ_968427/ 0.430444 21
+Gates: 47 -> 30
+T-count: 16 -> 8
+T-depth: 9 -> 4
+data/output/circ_968427/ 24.7118 22
+Gates: 51 -> 32
+T-count: 22 -> 8
+T-depth: 13 -> 5
+data/output/circ_968427/ 5.34232 23
+Gates: 45 -> 29
+T-count: 14 -> 8
+T-depth: 8 -> 5
+data/output/circ_968427/ 0.596025 24
+Gates: 51 -> 39
+T-count: 8 -> 8
+T-depth: 6 -> 5
+data/output/circ_968427/ 1.60788 25
+Gates: 43 -> 20
+T-count: 16 -> 8
+T-depth: 10 -> 5
+data/output/circ_968427/ 1.05749 26
+Gates: 45 -> 30
+T-count: 12 -> 8
+T-depth: 7 -> 4
+data/output/circ_968427/ 0.336977 27
+Gates: 46 -> 31
+T-count: 14 -> 8
+T-depth: 8 -> 5
+data/output/circ_968427/ 11.0887 28
+Gates: 47 -> 32
+T-count: 18 -> 8
+T-depth: 11 -> 4
+data/output/circ_968427/ 0.928439 29
+Gates: 45 -> 33
+T-count: 12 -> 8
+T-depth: 8 -> 4
+data/output/circ_968427/ 1.58502 30
+Gates: 40 -> 27
+T-count: 12 -> 8
+T-depth: 9 -> 5
+data/output/circ_968427/ 6.17011 31
+Gates: 44 -> 36
+T-count: 14 -> 8
+T-depth: 8 -> 5
+data/output/circ_968427/ 0.806971 32
+Gates: 46 -> 28
+T-count: 16 -> 8
+T-depth: 9 -> 5
+{'circuit': 'OPENQASM 2.0;\ninclude "qelib1.inc";\nqreg q[3];\nt q[1];\nh q[0];\nh q[1];\nh q[0];\nh q[1];\nh q[0];\nh q[1];\ncx q[1],q[0];\ntdg q[0];\ncx q[2],q[0];\nt q[0];\ncx q[1],q[0];\ntdg q[0];\nt q[1];\ncx q[2],q[0];\ncx q[2],q[1];\nt q[0];\nt q[2];\ntdg q[1];\nh q[0];\ncx q[2],q[1];\nh q[0];\nh q[2];\nh q[1];\nh q[0];\nh q[2];\nh q[1];\nh q[0];\nh q[2];\nh q[1];\n', 'original_size': 30, 'original_t_size': 8, 'original_2q_size': 6, 'synthetiq_command': ['/Users/andrei/Documents/Courses MPhil/Quantum Architecture/UQA_project/guoq/lib/synthetiq/bin/main', 'circ_968427.txt', '-c', '100', '-eps', '1e-10', '-h', '8'], 'resynth_size': 28, 'resynth_t_size': 8, 'resynth_2q_size': 10, 'resynthesized_circuit': 'OPENQASM 2.0;\ninclude "qelib1.inc";\nqreg q[3];\ntdg q[1];\ns q[1];\nh q[0];\nt q[2];\nh q[1];\nt q[0];\ncx q[0],q[2];\ncx q[0],q[1];\ncx q[1],q[0];\nt q[0];\ntdg q[2];\ncx q[2],q[0];\nsdg q[2];\ntdg q[1];\ncx q[1],q[2];\ncx q[0],q[1];\nh q[1];\nsdg q[1];\nt q[0];\nh q[1];\ntdg q[2];\ncx q[2],q[0];\nsdg q[1];\ncx q[0],q[1];\nh q[2];\ncx q[1],q[2];\ncx q[2],q[1];\ns q[0];', 'time': 100.21118497848511}
+127.0.0.1 - - [09/Dec/2026 13:15:57] "POST /synthetiq HTTP/1.1" 200 -
+Input file: data/input/circ_545843.txt
+Output folder: data/output/circ_545843/
+Format: txt
+Gate set: data/gates/CliffordT
+Composite gate folder: data/gates/composite_gates
+Number of threads: 8
+Number of circuits to find: 100
+Number of ancillas: 0
+Number of dirty qubits: 0
+Optimal t-count: -1
+Optimal t-depth: -1
+Optimal gate count: -1
+Cost required: -1
+Time allowed: 100
+Start temp base: 0.1
+Epsilon: 1e-10
+Beta: 0.05
+Min factor: 2.5
+Max factor: 3.5
+Pcomp: 0.2
+Pid: 0.3
+Enable permutations: 1
+Do resynth: 1
+Simple cost: 0
+N norm: 80
+Iterations factor: 40
+Update gate scheme: 1
+Save times: 0
+Expand composite: 0
+Qubit independent: 1
+Save all circuits: 0
+Save any circuit: 1
+Times file: data/times.csv
+Optimization number: 12
+Optimize depth: 1
+Inverse independent: 0
+Depth gates: t tdg 
+data/output/circ_545843/ 0.01337 1
+Gates: 25 -> 13
+T-count: 11 -> 3
+T-depth: 8 -> 1
+data/output/circ_545843/ 0.006802 2
+Gates: 20 -> 12
+T-count: 9 -> 3
+T-depth: 6 -> 2
+data/output/circ_545843/ 0.001235 3
+Gates: 30 -> 17
+T-count: 11 -> 3
+T-depth: 8 -> 2
+data/output/circ_545843/ 0.080461 4
+Gates: 46 -> 37
+T-count: 9 -> 7
+T-depth: 6 -> 5
+data/output/circ_545843/ 0.006415 5
+Gates: 28 -> 6
+T-count: 9 -> 3
+T-depth: 5 -> 2
+data/output/circ_545843/ 0.012866 6
+Gates: 45 -> 29
+T-count: 11 -> 5
+T-depth: 8 -> 4
+data/output/circ_545843/ 0.016238 7
+Gates: 54 -> 26
+T-count: 17 -> 5
+T-depth: 10 -> 4
+data/output/circ_545843/ 0.024429 8
+Gates: 10 -> 6
+T-count: 5 -> 3
+T-depth: 3 -> 2
+data/output/circ_545843/ 0.008761 9
+Gates: 14 -> 7
+T-count: 5 -> 3
+T-depth: 3 -> 1
+data/output/circ_545843/ 0.022337 10
+Gates: 14 -> 11
+T-count: 3 -> 3
+T-depth: 2 -> 2
+data/output/circ_545843/ 0.013078 11
+Gates: 15 -> 12
+T-count: 3 -> 3
+T-depth: 3 -> 2
+data/output/circ_545843/ 0.036012 12
+Gates: 10 -> 6
+T-count: 5 -> 3
+T-depth: 4 -> 2
+data/output/circ_545843/ 0.000203 13
+Gates: 16 -> 6
+T-count: 7 -> 3
+T-depth: 5 -> 2
+data/output/circ_545843/ 0.021268 14
+Gates: 14 -> 6
+T-count: 5 -> 3
+T-depth: 4 -> 2
+data/output/circ_545843/ 0.013223 15
+Gates: 15 -> 11
+T-count: 5 -> 3
+T-depth: 4 -> 2
+data/output/circ_545843/ 0.000286 16
+Gates: 73 -> 39
+T-count: 31 -> 7
+T-depth: 20 -> 4
+data/output/circ_545843/ 0.000473 17
+Gates: 13 -> 6
+T-count: 5 -> 3
+T-depth: 4 -> 2
+data/output/circ_545843/ 0.044165 18
+Gates: 14 -> 10
+T-count: 7 -> 3
+T-depth: 4 -> 2
+data/output/circ_545843/ 0.020043 19
+Gates: 13 -> 7
+T-count: 5 -> 3
+T-depth: 4 -> 1
+data/output/circ_545843/ 0.000997 20
+Gates: 10 -> 7
+T-count: 3 -> 3
+T-depth: 2 -> 1
+data/output/circ_545843/ 0.058646 21
+Gates: 12 -> 6
+T-count: 7 -> 3
+T-depth: 5 -> 2
+data/output/circ_545843/ 0.027612 22
+Gates: 11 -> 6
+T-count: 5 -> 3
+T-depth: 3 -> 2
+data/output/circ_545843/ 0.009046 23
+Gates: 15 -> 11
+T-count: 5 -> 3
+T-depth: 4 -> 3
+data/output/circ_545843/ 0.007871 24
+Gates: 16 -> 9
+T-count: 5 -> 3
+T-depth: 3 -> 2
+data/output/circ_545843/ 0.001784 25
+Gates: 14 -> 7
+T-count: 5 -> 3
+T-depth: 3 -> 1
+data/output/circ_545843/ 0.036774 26
+Gates: 11 -> 8
+T-count: 5 -> 3
+T-depth: 3 -> 2
+data/output/circ_545843/ 0.17567 27
+Gates: 14 -> 6
+T-count: 3 -> 3
+T-depth: 2 -> 2
+data/output/circ_545843/ 0.03078 28
+Gates: 12 -> 6
+T-count: 5 -> 3
+T-depth: 3 -> 2
+data/output/circ_545843/ 0.018607 29
+Gates: 11 -> 6
+T-count: 5 -> 3
+T-depth: 3 -> 2
+data/output/circ_545843/ 0.007062 30
+Gates: 9 -> 7
+T-count: 5 -> 3
+T-depth: 4 -> 1
+data/output/circ_545843/ 0.021108 31
+Gates: 11 -> 7
+T-count: 5 -> 3
+T-depth: 4 -> 1
+data/output/circ_545843/ 0.002293 32
+Gates: 13 -> 7
+T-count: 5 -> 3
+T-depth: 3 -> 1
+data/output/circ_545843/ 0.030338 33
+Gates: 13 -> 10
+T-count: 7 -> 3
+T-depth: 6 -> 2
+data/output/circ_545843/ 0.009152 34
+Gates: 14 -> 7
+T-count: 5 -> 3
+T-depth: 4 -> 1
+data/output/circ_545843/ 0.012511 35
+Gates: 15 -> 12
+T-count: 7 -> 5
+T-depth: 4 -> 3
+data/output/circ_545843/ 0.009955 36
+Gates: 14 -> 10
+T-count: 5 -> 3
+T-depth: 3 -> 1
+data/output/circ_545843/ 0.024573 37
+Gates: 13 -> 8
+T-count: 5 -> 3
+T-depth: 3 -> 2
+data/output/circ_545843/ 0.008657 38
+Gates: 12 -> 6
+T-count: 5 -> 3
+T-depth: 4 -> 2
+data/output/circ_545843/ 0.015418 39
+Gates: 14 -> 6
+T-count: 5 -> 3
+T-depth: 3 -> 2
+data/output/circ_545843/ 0.028696 40
+Gates: 14 -> 11
+T-count: 3 -> 3
+T-depth: 2 -> 1
+data/output/circ_545843/ 0.012024 41
+Gates: 11 -> 6
+T-count: 3 -> 3
+T-depth: 2 -> 2
+data/output/circ_545843/ 0.008862 42
+Gates: 16 -> 10
+T-count: 7 -> 5
+T-depth: 4 -> 3
+data/output/circ_545843/ 0.005236 43
+Gates: 18 -> 8
+T-count: 7 -> 3
+T-depth: 4 -> 2
+data/output/circ_545843/ 0.052132 44
+Gates: 12 -> 6
+T-count: 3 -> 3
+T-depth: 2 -> 2
+data/output/circ_545843/ 0.036863 45
+Gates: 14 -> 6
+T-count: 5 -> 3
+T-depth: 3 -> 2
+data/output/circ_545843/ 0.010986 46
+Gates: 12 -> 7
+T-count: 5 -> 3
+T-depth: 3 -> 1
+data/output/circ_545843/ 0.057046 47
+Gates: 18 -> 14
+T-count: 9 -> 5
+T-depth: 6 -> 3
+data/output/circ_545843/ 0.060625 48
+Gates: 15 -> 9
+T-count: 3 -> 3
+T-depth: 2 -> 2
+data/output/circ_545843/ 0.016428 49
+Gates: 12 -> 12
+T-count: 3 -> 3
+T-depth: 2 -> 2
+data/output/circ_545843/ 0.027563 50
+Gates: 17 -> 6
+T-count: 7 -> 3
+T-depth: 5 -> 2
+data/output/circ_545843/ 0.00745 51
+Gates: 13 -> 6
+T-count: 5 -> 3
+T-depth: 4 -> 2
+data/output/circ_545843/ 0.004168 52
+Gates: 13 -> 7
+T-count: 3 -> 3
+T-depth: 2 -> 1
+data/output/circ_545843/ 0.002247 53
+Gates: 15 -> 10
+T-count: 5 -> 3
+T-depth: 4 -> 2
+data/output/circ_545843/ 0.004547 54
+Gates: 14 -> 7
+T-count: 7 -> 3
+T-depth: 5 -> 1
+data/output/circ_545843/ 0.033177 55
+Gates: 18 -> 15
+T-count: 7 -> 3
+T-depth: 5 -> 2
+data/output/circ_545843/ 0.003561 56
+Gates: 13 -> 12
+T-count: 5 -> 3
+T-depth: 3 -> 2
+data/output/circ_545843/ 0.052106 57
+Gates: 13 -> 10
+T-count: 3 -> 3
+T-depth: 2 -> 2
+data/output/circ_545843/ 0.00148 58
+Gates: 16 -> 7
+T-count: 5 -> 3
+T-depth: 4 -> 1
+data/output/circ_545843/ 0.006878 59
+Gates: 11 -> 6
+T-count: 3 -> 3
+T-depth: 2 -> 2
+data/output/circ_545843/ 0.033783 60
+Gates: 12 -> 7
+T-count: 7 -> 3
+T-depth: 6 -> 1
+data/output/circ_545843/ 0.021121 61
+Gates: 15 -> 11
+T-count: 7 -> 3
+T-depth: 4 -> 2
+data/output/circ_545843/ 0.016891 62
+Gates: 15 -> 6
+T-count: 5 -> 3
+T-depth: 3 -> 2
+data/output/circ_545843/ 0.00219 63
+Gates: 10 -> 7
+T-count: 3 -> 3
+T-depth: 2 -> 1
+data/output/circ_545843/ 0.044219 64
+Gates: 14 -> 7
+T-count: 5 -> 3
+T-depth: 3 -> 1
+data/output/circ_545843/ 0.034847 65
+Gates: 15 -> 13
+T-count: 5 -> 3
+T-depth: 3 -> 2
+data/output/circ_545843/ 0.016091 66
+Gates: 13 -> 8
+T-count: 7 -> 3
+T-depth: 4 -> 2
+data/output/circ_545843/ 0.000231 67
+Gates: 11 -> 6
+T-count: 3 -> 3
+T-depth: 2 -> 2
+data/output/circ_545843/ 0.041442 68
+Gates: 14 -> 6
+T-count: 7 -> 3
+T-depth: 5 -> 2
+data/output/circ_545843/ 0.009847 69
+Gates: 15 -> 10
+T-count: 5 -> 3
+T-depth: 3 -> 2
+data/output/circ_545843/ 0.030767 70
+Gates: 14 -> 6
+T-count: 7 -> 3
+T-depth: 3 -> 2
+data/output/circ_545843/ 0.02047 71
+Gates: 13 -> 8
+T-count: 5 -> 3
+T-depth: 3 -> 2
+data/output/circ_545843/ 0.024366 72
+Gates: 11 -> 6
+T-count: 5 -> 3
+T-depth: 3 -> 2
+data/output/circ_545843/ 0.005345 73
+Gates: 13 -> 7
+T-count: 3 -> 3
+T-depth: 1 -> 1
+data/output/circ_545843/ 0.020225 74
+Gates: 11 -> 6
+T-count: 5 -> 3
+T-depth: 3 -> 2
+data/output/circ_545843/ 0.002989 75
+Gates: 11 -> 6
+T-count: 5 -> 3
+T-depth: 3 -> 2
+data/output/circ_545843/ 0.006259 76
+Gates: 13 -> 6
+T-count: 5 -> 3
+T-depth: 3 -> 2
+data/output/circ_545843/ 0.002126 77
+Gates: 13 -> 7
+T-count: 3 -> 3
+T-depth: 3 -> 1
+data/output/circ_545843/ 0.052204 78
+Gates: 17 -> 16
+T-count: 5 -> 5
+T-depth: 4 -> 3
+data/output/circ_545843/ 0.008755 79
+Gates: 14 -> 7
+T-count: 7 -> 3
+T-depth: 4 -> 1
+data/output/circ_545843/ 0.002107 80
+Gates: 8 -> 6
+T-count: 3 -> 3
+T-depth: 2 -> 2
+data/output/circ_545843/ 0.030554 81
+Gates: 16 -> 10
+T-count: 5 -> 3
+T-depth: 3 -> 2
+data/output/circ_545843/ 0.106865 82
+Gates: 13 -> 6
+T-count: 5 -> 3
+T-depth: 3 -> 2
+data/output/circ_545843/ 0.016821 83
+Gates: 13 -> 6
+T-count: 5 -> 3
+T-depth: 4 -> 2
+data/output/circ_545843/ 0.007139 84
+Gates: 11 -> 7
+T-count: 3 -> 3
+T-depth: 2 -> 1
+data/output/circ_545843/ 0.005428 85
+Gates: 14 -> 10
+T-count: 5 -> 3
+T-depth: 4 -> 2
+data/output/circ_545843/ 0.033857 86
+Gates: 10 -> 6
+T-count: 5 -> 3
+T-depth: 3 -> 2
+data/output/circ_545843/ 0.022285 87
+Gates: 10 -> 6
+T-count: 5 -> 3
+T-depth: 4 -> 2
+data/output/circ_545843/ 0.005263 88
+Gates: 14 -> 6
+T-count: 7 -> 3
+T-depth: 3 -> 2
+data/output/circ_545843/ 0.049338 89
+Gates: 15 -> 6
+T-count: 5 -> 3
+T-depth: 3 -> 2
+data/output/circ_545843/ 0.016963 90
+Gates: 10 -> 7
+T-count: 3 -> 3
+T-depth: 2 -> 1
+data/output/circ_545843/ 0.002994 91
+Gates: 16 -> 6
+T-count: 9 -> 3
+T-depth: 5 -> 2
+data/output/circ_545843/ 0.019718 92
+Gates: 13 -> 10
+T-count: 5 -> 3
+T-depth: 3 -> 2
+data/output/circ_545843/ 0.027622 93
+Gates: 15 -> 10
+T-count: 5 -> 3
+T-depth: 3 -> 2
+data/output/circ_545843/ 0.002018 94
+Gates: 9 -> 6
+T-count: 3 -> 3
+T-depth: 2 -> 2
+data/output/circ_545843/ 0.019942 95
+Gates: 14 -> 6
+T-count: 5 -> 3
+T-depth: 3 -> 2
+data/output/circ_545843/ 0.037067 96
+Gates: 14 -> 7
+T-count: 7 -> 3
+T-depth: 4 -> 1
+data/output/circ_545843/ 0.021681 97
+Gates: 14 -> 6
+T-count: 7 -> 3
+T-depth: 4 -> 2
+data/output/circ_545843/ 0.001218 98
+Gates: 12 -> 7
+T-count: 5 -> 3
+T-depth: 4 -> 1
+data/output/circ_545843/ 0.022525 99
+Gates: 12 -> 8
+T-count: 5 -> 3
+T-depth: 3 -> 2
+data/output/circ_545843/ 0.043902 100
+Gates: 16 -> 6
+T-count: 7 -> 3
+T-depth: 4 -> 2
+{'circuit': 'OPENQASM 2.0;\ninclude "qelib1.inc";\nqreg q[3];\ncx q[0],q[1];\nt q[1];\ncx q[2],q[1];\ncx q[1],q[0];\ntdg q[2];\ntdg q[0];\n', 'original_size': 6, 'original_t_size': 3, 'original_2q_size': 3, 'synthetiq_command': ['/Users/andrei/Documents/Courses MPhil/Quantum Architecture/UQA_project/guoq/lib/synthetiq/bin/main', 'circ_545843.txt', '-c', '100', '-eps', '1e-10', '-h', '8'], 'resynth_size': 7, 'resynth_t_size': 3, 'resynth_2q_size': 4, 'resynthesized_circuit': 'OPENQASM 2.0;\ninclude "qelib1.inc";\nqreg q[3];\ncx q[0],q[1];\ncx q[1],q[0];\nt q[1];\ncx q[2],q[0];\ntdg q[2];\ncx q[2],q[1];\ntdg q[0];', 'time': 2.2456328868865967}
+127.0.0.1 - - [09/Dec/2026 13:15:59] "POST /synthetiq HTTP/1.1" 200 -
+Input file: data/input/circ_183490.txt
+Output folder: data/output/circ_183490/
+Format: txt
+Gate set: data/gates/CliffordT
+Composite gate folder: data/gates/composite_gates
+Number of threads: 8
+Number of circuits to find: 100
+Number of ancillas: 0
+Number of dirty qubits: 0
+Optimal t-count: -1
+Optimal t-depth: -1
+Optimal gate count: -1
+Cost required: -1
+Time allowed: 100
+Start temp base: 0.1
+Epsilon: 1e-10
+Beta: 0.05
+Min factor: 2.5
+Max factor: 3.5
+Pcomp: 0.2
+Pid: 0.3
+Enable permutations: 1
+Do resynth: 1
+Simple cost: 0
+N norm: 80
+Iterations factor: 40
+Update gate scheme: 1
+Save times: 0
+Expand composite: 0
+Qubit independent: 1
+Save all circuits: 0
+Save any circuit: 1
+Times file: data/times.csv
+Optimization number: 12
+Optimize depth: 1
+Inverse independent: 0
+Depth gates: t tdg 
+data/output/circ_183490/ 0.130138 1
+Gates: 57 -> 17
+T-count: 15 -> 3
+T-depth: 12 -> 1
+data/output/circ_183490/ 0.201473 2
+Gates: 25 -> 7
+T-count: 11 -> 3
+T-depth: 6 -> 2
+data/output/circ_183490/ 0.000541 3
+Gates: 31 -> 21
+T-count: 9 -> 3
+T-depth: 6 -> 1
+data/output/circ_183490/ 0.000626 4
+Gates: 24 -> 8
+T-count: 7 -> 3
+T-depth: 4 -> 2
+data/output/circ_183490/ 0.032379 5
+Gates: 11 -> 7
+T-count: 3 -> 3
+T-depth: 2 -> 2
+data/output/circ_183490/ 0.006023 6
+Gates: 20 -> 7
+T-count: 7 -> 3
+T-depth: 4 -> 2
+data/output/circ_183490/ 0.010721 7
+Gates: 12 -> 7
+T-count: 3 -> 3
+T-depth: 2 -> 2
+data/output/circ_183490/ 0.003843 8
+Gates: 12 -> 7
+T-count: 5 -> 3
+T-depth: 3 -> 2
+data/output/circ_183490/ 0.018064 9
+Gates: 10 -> 8
+T-count: 5 -> 3
+T-depth: 3 -> 2
+data/output/circ_183490/ 0.014761 10
+Gates: 39 -> 24
+T-count: 11 -> 3
+T-depth: 8 -> 2
+data/output/circ_183490/ 0.029371 11
+Gates: 17 -> 13
+T-count: 5 -> 3
+T-depth: 3 -> 2
+data/output/circ_183490/ 0.018236 12
+Gates: 11 -> 7
+T-count: 3 -> 3
+T-depth: 2 -> 2
+data/output/circ_183490/ 0.019826 13
+Gates: 16 -> 9
+T-count: 3 -> 3
+T-depth: 2 -> 2
+data/output/circ_183490/ 0.007095 14
+Gates: 12 -> 8
+T-count: 3 -> 3
+T-depth: 2 -> 2
+data/output/circ_183490/ 0.014769 15
+Gates: 16 -> 12
+T-count: 5 -> 3
+T-depth: 3 -> 2
+data/output/circ_183490/ 0.004414 16
+Gates: 17 -> 9
+T-count: 9 -> 3
+T-depth: 6 -> 2
+data/output/circ_183490/ 0.009795 17
+Gates: 15 -> 11
+T-count: 7 -> 3
+T-depth: 4 -> 2
+data/output/circ_183490/ 0.007418 18
+Gates: 14 -> 7
+T-count: 7 -> 3
+T-depth: 4 -> 2
+data/output/circ_183490/ 0.123258 19
+Gates: 13 -> 7
+T-count: 3 -> 3
+T-depth: 2 -> 2
+data/output/circ_183490/ 0.036445 20
+Gates: 15 -> 9
+T-count: 5 -> 3
+T-depth: 3 -> 2
+data/output/circ_183490/ 0.058627 21
+Gates: 16 -> 10
+T-count: 7 -> 3
+T-depth: 5 -> 2
+data/output/circ_183490/ 0.065186 22
+Gates: 17 -> 13
+T-count: 5 -> 3
+T-depth: 3 -> 2
+data/output/circ_183490/ 0.020703 23
+Gates: 14 -> 7
+T-count: 5 -> 3
+T-depth: 3 -> 2
+data/output/circ_183490/ 0.004984 24
+Gates: 16 -> 7
+T-count: 7 -> 3
+T-depth: 4 -> 2
+data/output/circ_183490/ 0.008611 25
+Gates: 14 -> 7
+T-count: 7 -> 3
+T-depth: 4 -> 2
+data/output/circ_183490/ 0.027381 26
+Gates: 15 -> 7
+T-count: 7 -> 3
+T-depth: 5 -> 2
+data/output/circ_183490/ 0.024047 27
+Gates: 12 -> 7
+T-count: 5 -> 3
+T-depth: 3 -> 2
+data/output/circ_183490/ 0.0061 28
+Gates: 15 -> 7
+T-count: 3 -> 3
+T-depth: 3 -> 2
+data/output/circ_183490/ 0.007537 29
+Gates: 14 -> 7
+T-count: 5 -> 3
+T-depth: 3 -> 2
+data/output/circ_183490/ 0.044125 30
+Gates: 16 -> 9
+T-count: 3 -> 3
+T-depth: 1 -> 1
+data/output/circ_183490/ 0.2136 31
+Gates: 16 -> 7
+T-count: 9 -> 3
+T-depth: 5 -> 2
+data/output/circ_183490/ 0.032546 32
+Gates: 14 -> 7
+T-count: 7 -> 3
+T-depth: 5 -> 2
+data/output/circ_183490/ 0.021367 33
+Gates: 16 -> 7
+T-count: 7 -> 3
+T-depth: 5 -> 2
+data/output/circ_183490/ 0.151545 34
+Gates: 14 -> 7
+T-count: 5 -> 3
+T-depth: 4 -> 2
+data/output/circ_183490/ 0.030504 35
+Gates: 14 -> 7
+T-count: 3 -> 3
+T-depth: 2 -> 2
+data/output/circ_183490/ 0.060289 36
+Gates: 15 -> 7
+T-count: 3 -> 3
+T-depth: 2 -> 2
+data/output/circ_183490/ 0.023863 37
+Gates: 12 -> 7
+T-count: 5 -> 3
+T-depth: 4 -> 2
+data/output/circ_183490/ 0.054313 38
+Gates: 18 -> 8
+T-count: 7 -> 3
+T-depth: 5 -> 2
+data/output/circ_183490/ 0.031436 39
+Gates: 15 -> 7
+T-count: 5 -> 3
+T-depth: 4 -> 2
+data/output/circ_183490/ 0.046562 40
+Gates: 18 -> 8
+T-count: 7 -> 3
+T-depth: 4 -> 2
+data/output/circ_183490/ 0.099763 41
+Gates: 15 -> 7
+T-count: 3 -> 3
+T-depth: 2 -> 2
+data/output/circ_183490/ 0.019235 42
+Gates: 12 -> 8
+T-count: 5 -> 3
+T-depth: 3 -> 2
+data/output/circ_183490/ 0.003031 43
+Gates: 13 -> 7
+T-count: 5 -> 3
+T-depth: 4 -> 2
+data/output/circ_183490/ 0.02371 44
+Gates: 13 -> 10
+T-count: 3 -> 3
+T-depth: 1 -> 1
+data/output/circ_183490/ 0.000319 45
+Gates: 11 -> 9
+T-count: 3 -> 3
+T-depth: 2 -> 2
+data/output/circ_183490/ 0.089355 46
+Gates: 13 -> 7
+T-count: 3 -> 3
+T-depth: 2 -> 2
+data/output/circ_183490/ 0.007127 47
+Gates: 11 -> 7
+T-count: 5 -> 3
+T-depth: 3 -> 2
+data/output/circ_183490/ 0.008686 48
+Gates: 12 -> 10
+T-count: 3 -> 3
+T-depth: 2 -> 2
+data/output/circ_183490/ 0.033842 49
+Gates: 13 -> 7
+T-count: 5 -> 3
+T-depth: 2 -> 2
+data/output/circ_183490/ 0.036489 50
+Gates: 15 -> 7
+T-count: 3 -> 3
+T-depth: 2 -> 2
+data/output/circ_183490/ 0.016497 51
+Gates: 15 -> 7
+T-count: 7 -> 3
+T-depth: 4 -> 2
+data/output/circ_183490/ 0.003866 52
+Gates: 13 -> 7
+T-count: 3 -> 3
+T-depth: 2 -> 2
+data/output/circ_183490/ 0.009951 53
+Gates: 15 -> 7
+T-count: 9 -> 3
+T-depth: 5 -> 2
+data/output/circ_183490/ 0.018868 54
+Gates: 13 -> 8
+T-count: 5 -> 3
+T-depth: 4 -> 2
+data/output/circ_183490/ 0.001899 55
+Gates: 20 -> 13
+T-count: 5 -> 3
+T-depth: 4 -> 2
+data/output/circ_183490/ 0.013029 56
+Gates: 14 -> 7
+T-count: 7 -> 3
+T-depth: 5 -> 2
+data/output/circ_183490/ 0.028245 57
+Gates: 14 -> 8
+T-count: 5 -> 3
+T-depth: 3 -> 2
+data/output/circ_183490/ 0.00606 58
+Gates: 17 -> 12
+T-count: 5 -> 3
+T-depth: 2 -> 2
+data/output/circ_183490/ 0.001687 59
+Gates: 17 -> 13
+T-count: 7 -> 3
+T-depth: 4 -> 2
+data/output/circ_183490/ 0.004662 60
+Gates: 15 -> 11
+T-count: 5 -> 3
+T-depth: 3 -> 2
+data/output/circ_183490/ 0.008863 61
+Gates: 12 -> 7
+T-count: 5 -> 3
+T-depth: 3 -> 2
+data/output/circ_183490/ 0.033203 62
+Gates: 11 -> 7
+T-count: 5 -> 3
+T-depth: 4 -> 2
+data/output/circ_183490/ 0.008142 63
+Gates: 19 -> 7
+T-count: 5 -> 3
+T-depth: 3 -> 2
+data/output/circ_183490/ 0.040223 64
+Gates: 14 -> 12
+T-count: 5 -> 3
+T-depth: 4 -> 2
+data/output/circ_183490/ 0.006077 65
+Gates: 14 -> 7
+T-count: 3 -> 3
+T-depth: 3 -> 2
+data/output/circ_183490/ 0.05771 66
+Gates: 15 -> 9
+T-count: 3 -> 3
+T-depth: 2 -> 1
+data/output/circ_183490/ 0.01307 67
+Gates: 9 -> 7
+T-count: 3 -> 3
+T-depth: 2 -> 2
+data/output/circ_183490/ 0.065054 68
+Gates: 11 -> 7
+T-count: 3 -> 3
+T-depth: 3 -> 2
+data/output/circ_183490/ 0.032121 69
+Gates: 8 -> 7
+T-count: 3 -> 3
+T-depth: 2 -> 2
+data/output/circ_183490/ 0.014224 70
+Gates: 14 -> 7
+T-count: 5 -> 3
+T-depth: 3 -> 2
+data/output/circ_183490/ 0.006573 71
+Gates: 13 -> 7
+T-count: 5 -> 3
+T-depth: 3 -> 2
+data/output/circ_183490/ 0.001 72
+Gates: 19 -> 11
+T-count: 7 -> 3
+T-depth: 4 -> 2
+data/output/circ_183490/ 0.01742 73
+Gates: 17 -> 10
+T-count: 7 -> 3
+T-depth: 5 -> 1
+data/output/circ_183490/ 0.040134 74
+Gates: 19 -> 15
+T-count: 7 -> 3
+T-depth: 5 -> 2
+data/output/circ_183490/ 0.006604 75
+Gates: 13 -> 11
+T-count: 3 -> 3
+T-depth: 2 -> 2
+data/output/circ_183490/ 0.023107 76
+Gates: 17 -> 17
+T-count: 3 -> 3
+T-depth: 2 -> 2
+data/output/circ_183490/ 0.037074 77
+Gates: 11 -> 7
+T-count: 3 -> 3
+T-depth: 2 -> 2
+data/output/circ_183490/ 0.009381 78
+Gates: 17 -> 13
+T-count: 3 -> 3
+T-depth: 2 -> 2
+data/output/circ_183490/ 0.002664 79
+Gates: 16 -> 10
+T-count: 7 -> 3
+T-depth: 4 -> 2
+data/output/circ_183490/ 0.001841 80
+Gates: 14 -> 7
+T-count: 7 -> 3
+T-depth: 5 -> 2
+data/output/circ_183490/ 0.007579 81
+Gates: 15 -> 9
+T-count: 5 -> 3
+T-depth: 4 -> 2
+data/output/circ_183490/ 0.032822 82
+Gates: 15 -> 7
+T-count: 5 -> 3
+T-depth: 4 -> 2
+data/output/circ_183490/ 0.009312 83
+Gates: 16 -> 7
+T-count: 5 -> 3
+T-depth: 3 -> 2
+data/output/circ_183490/ 0.004779 84
+Gates: 14 -> 9
+T-count: 3 -> 3
+T-depth: 2 -> 2
+data/output/circ_183490/ 0.023622 85
+Gates: 13 -> 10
+T-count: 5 -> 3
+T-depth: 3 -> 2
+data/output/circ_183490/ 0.019418 86
+Gates: 18 -> 10
+T-count: 5 -> 3
+T-depth: 3 -> 2
+data/output/circ_183490/ 0.000223 87
+Gates: 19 -> 7
+T-count: 7 -> 3
+T-depth: 5 -> 2
+data/output/circ_183490/ 0.002819 88
+Gates: 13 -> 7
+T-count: 7 -> 3
+T-depth: 4 -> 2
+data/output/circ_183490/ 0.008236 89
+Gates: 16 -> 7
+T-count: 5 -> 3
+T-depth: 3 -> 2
+data/output/circ_183490/ 0.014978 90
+Gates: 8 -> 7
+T-count: 3 -> 3
+T-depth: 2 -> 2
+data/output/circ_183490/ 0.002899 91
+Gates: 16 -> 9
+T-count: 7 -> 3
+T-depth: 5 -> 2
+data/output/circ_183490/ 0.002159 92
+Gates: 17 -> 9
+T-count: 5 -> 3
+T-depth: 3 -> 1
+data/output/circ_183490/ 0.0305 93
+Gates: 16 -> 7
+T-count: 7 -> 3
+T-depth: 4 -> 2
+data/output/circ_183490/ 0.03219 94
+Gates: 21 -> 10
+T-count: 11 -> 3
+T-depth: 7 -> 2
+data/output/circ_183490/ 0.01454 95
+Gates: 14 -> 8
+T-count: 3 -> 3
+T-depth: 2 -> 2
+data/output/circ_183490/ 0.012987 96
+Gates: 14 -> 11
+T-count: 5 -> 3
+T-depth: 4 -> 2
+data/output/circ_183490/ 0.019885 97
+Gates: 17 -> 14
+T-count: 7 -> 3
+T-depth: 4 -> 2
+data/output/circ_183490/ 0.007504 98
+Gates: 16 -> 7
+T-count: 3 -> 3
+T-depth: 2 -> 2
+data/output/circ_183490/ 0.041459 99
+Gates: 11 -> 9
+T-count: 3 -> 3
+T-depth: 2 -> 1
+data/output/circ_183490/ 0.02866 100
+Gates: 15 -> 7
+T-count: 3 -> 3
+T-depth: 2 -> 2
+data/output/circ_183490/ 0.002813 101
+Gates: 13 -> 7
+T-count: 5 -> 3
+T-depth: 3 -> 2
+{'circuit': 'OPENQASM 2.0;\ninclude "qelib1.inc";\nqreg q[3];\ntdg q[1];\nt q[2];\ncx q[0],q[1];\nt q[1];\nh q[0];\nh q[1];\ncx q[0],q[2];\n', 'original_size': 7, 'original_t_size': 3, 'original_2q_size': 2, 'synthetiq_command': ['/Users/andrei/Documents/Courses MPhil/Quantum Architecture/UQA_project/guoq/lib/synthetiq/bin/main', 'circ_183490.txt', '-c', '100', '-eps', '1e-10', '-h', '8'], 'resynth_size': 9, 'resynth_t_size': 3, 'resynth_2q_size': 4, 'resynthesized_circuit': 'OPENQASM 2.0;\ninclude "qelib1.inc";\nqreg q[3];\ncx q[1],q[0];\ntdg q[1];\nt q[2];\nh q[1];\nt q[0];\ncx q[1],q[2];\nh q[0];\ncx q[0],q[1];\ncx q[1],q[0];', 'time': 2.9034910202026367}
+127.0.0.1 - - [09/Dec/2026 13:16:02] "POST /synthetiq HTTP/1.1" 200 -
+Input file: data/input/circ_243937.txt
+Output folder: data/output/circ_243937/
+Format: txt
+Gate set: data/gates/CliffordT
+Composite gate folder: data/gates/composite_gates
+Number of threads: 8
+Number of circuits to find: 100
+Number of ancillas: 0
+Number of dirty qubits: 0
+Optimal t-count: -1
+Optimal t-depth: -1
+Optimal gate count: -1
+Cost required: -1
+Time allowed: 100
+Start temp base: 0.1
+Epsilon: 1e-10
+Beta: 0.05
+Min factor: 2.5
+Max factor: 3.5
+Pcomp: 0.2
+Pid: 0.3
+Enable permutations: 1
+Do resynth: 1
+Simple cost: 0
+N norm: 80
+Iterations factor: 40
+Update gate scheme: 1
+Save times: 0
+Expand composite: 0
+Qubit independent: 1
+Save all circuits: 0
+Save any circuit: 1
+Times file: data/times.csv
+Optimization number: 12
+Optimize depth: 1
+Inverse independent: 0
+Depth gates: t tdg 
+data/output/circ_243937/ 0.774829 1
+Gates: 70 -> 30
+T-count: 27 -> 7
+T-depth: 16 -> 4
+data/output/circ_243937/ 2.23437 2
+Gates: 64 -> 34
+T-count: 21 -> 9
+T-depth: 15 -> 5
+data/output/circ_243937/ 0.635003 3
+Gates: 76 -> 40
+T-count: 23 -> 7
+T-depth: 14 -> 5
+data/output/circ_243937/ 0.923206 4
+Gates: 39 -> 24
+T-count: 15 -> 7
+T-depth: 9 -> 5
+data/output/circ_243937/ 0.350379 5
+Gates: 49 -> 30
+T-count: 17 -> 7
+T-depth: 11 -> 5
+data/output/circ_243937/ 1.29538 6
+Gates: 51 -> 34
+T-count: 9 -> 7
+T-depth: 7 -> 5
+data/output/circ_243937/ 0.819813 7
+Gates: 53 -> 35
+T-count: 19 -> 9
+T-depth: 13 -> 5
+data/output/circ_243937/ 0.072205 8
+Gates: 51 -> 31
+T-count: 11 -> 7
+T-depth: 5 -> 3
+data/output/circ_243937/ 1.28126 9
+Gates: 52 -> 36
+T-count: 15 -> 9
+T-depth: 10 -> 6
+data/output/circ_243937/ 0.722651 10
+Gates: 49 -> 32
+T-count: 13 -> 9
+T-depth: 7 -> 5
+data/output/circ_243937/ 0.145409 11
+Gates: 51 -> 31
+T-count: 13 -> 7
+T-depth: 7 -> 4
+data/output/circ_243937/ 1.23202 12
+Gates: 61 -> 41
+T-count: 11 -> 7
+T-depth: 7 -> 4
+data/output/circ_243937/ 1.65418 13
+Gates: 44 -> 29
+T-count: 15 -> 7
+T-depth: 11 -> 5
+data/output/circ_243937/ 1.53981 14
+Gates: 58 -> 32
+T-count: 17 -> 7
+T-depth: 10 -> 3
+data/output/circ_243937/ 1.83553 15
+Gates: 61 -> 48
+T-count: 15 -> 7
+T-depth: 10 -> 4
+data/output/circ_243937/ 0.06231 16
+Gates: 46 -> 32
+T-count: 13 -> 7
+T-depth: 8 -> 4
+data/output/circ_243937/ 2.17811 17
+Gates: 45 -> 30
+T-count: 9 -> 7
+T-depth: 7 -> 5
+data/output/circ_243937/ 0.141222 18
+Gates: 57 -> 29
+T-count: 19 -> 9
+T-depth: 11 -> 6
+data/output/circ_243937/ 3.81209 19
+Gates: 52 -> 38
+T-count: 19 -> 7
+T-depth: 10 -> 5
+data/output/circ_243937/ 0.863104 20
+Gates: 51 -> 41
+T-count: 15 -> 9
+T-depth: 10 -> 6
+data/output/circ_243937/ 0.200016 21
+Gates: 50 -> 30
+T-count: 17 -> 7
+T-depth: 10 -> 4
+data/output/circ_243937/ 0.380012 22
+Gates: 54 -> 33
+T-count: 15 -> 7
+T-depth: 10 -> 4
+data/output/circ_243937/ 4.58463 23
+Gates: 48 -> 33
+T-count: 13 -> 7
+T-depth: 8 -> 4
+data/output/circ_243937/ 0.079573 24
+Gates: 56 -> 38
+T-count: 13 -> 7
+T-depth: 10 -> 5
+data/output/circ_243937/ 0.396753 25
+Gates: 66 -> 44
+T-count: 19 -> 9
+T-depth: 14 -> 6
+data/output/circ_243937/ 0.016409 26
+Gates: 51 -> 31
+T-count: 17 -> 9
+T-depth: 9 -> 5
+data/output/circ_243937/ 2.69423 27
+Gates: 49 -> 37
+T-count: 11 -> 9
+T-depth: 7 -> 6
+data/output/circ_243937/ 1.48852 28
+Gates: 57 -> 36
+T-count: 17 -> 7
+T-depth: 9 -> 4
+data/output/circ_243937/ 1.32199 29
+Gates: 42 -> 29
+T-count: 11 -> 7
+T-depth: 9 -> 4
+data/output/circ_243937/ 1.15698 30
+Gates: 63 -> 42
+T-count: 15 -> 9
+T-depth: 9 -> 5
+data/output/circ_243937/ 0.287807 31
+Gates: 49 -> 23
+T-count: 19 -> 7
+T-depth: 13 -> 5
+data/output/circ_243937/ 0.453815 32
+Gates: 46 -> 32
+T-count: 13 -> 9
+T-depth: 8 -> 6
+data/output/circ_243937/ 1.37543 33
+Gates: 54 -> 33
+T-count: 19 -> 7
+T-depth: 13 -> 4
+data/output/circ_243937/ 1.57896 34
+Gates: 50 -> 25
+T-count: 17 -> 7
+T-depth: 11 -> 4
+data/output/circ_243937/ 0.693985 35
+Gates: 60 -> 31
+T-count: 21 -> 7
+T-depth: 14 -> 4
+data/output/circ_243937/ 3.59321 36
+Gates: 55 -> 40
+T-count: 17 -> 9
+T-depth: 10 -> 6
+data/output/circ_243937/ 0.918327 37
+Gates: 64 -> 35
+T-count: 23 -> 7
+T-depth: 14 -> 4
+data/output/circ_243937/ 3.39842 38
+Gates: 44 -> 32
+T-count: 15 -> 7
+T-depth: 10 -> 5
+data/output/circ_243937/ 1.09884 39
+Gates: 41 -> 27
+T-count: 15 -> 7
+T-depth: 12 -> 5
+data/output/circ_243937/ 5.30448 40
+Gates: 53 -> 23
+T-count: 15 -> 7
+T-depth: 10 -> 4
+data/output/circ_243937/ 0.869558 41
+Gates: 50 -> 36
+T-count: 15 -> 7
+T-depth: 7 -> 5
+data/output/circ_243937/ 1.36368 42
+Gates: 58 -> 44
+T-count: 19 -> 11
+T-depth: 12 -> 6
+data/output/circ_243937/ 2.10425 43
+Gates: 60 -> 31
+T-count: 21 -> 7
+T-depth: 11 -> 5
+data/output/circ_243937/ 0.188822 44
+Gates: 55 -> 37
+T-count: 19 -> 9
+T-depth: 10 -> 5
+data/output/circ_243937/ 1.07652 45
+Gates: 55 -> 35
+T-count: 19 -> 9
+T-depth: 11 -> 6
+data/output/circ_243937/ 1.02164 46
+Gates: 62 -> 38
+T-count: 19 -> 7
+T-depth: 13 -> 4
+data/output/circ_243937/ 3.81586 47
+Gates: 52 -> 32
+T-count: 23 -> 7
+T-depth: 12 -> 4
+data/output/circ_243937/ 4.56736 48
+Gates: 53 -> 33
+T-count: 13 -> 9
+T-depth: 7 -> 5
+data/output/circ_243937/ 0.508112 49
+Gates: 46 -> 32
+T-count: 11 -> 9
+T-depth: 8 -> 4
+data/output/circ_243937/ 2.11931 50
+Gates: 54 -> 38
+T-count: 11 -> 7
+T-depth: 9 -> 4
+data/output/circ_243937/ 4.11653 51
+Gates: 43 -> 34
+T-count: 13 -> 9
+T-depth: 7 -> 6
+data/output/circ_243937/ 2.60931 52
+Gates: 63 -> 29
+T-count: 27 -> 7
+T-depth: 17 -> 4
+data/output/circ_243937/ 0.529853 53
+Gates: 42 -> 30
+T-count: 11 -> 7
+T-depth: 7 -> 5
+data/output/circ_243937/ 1.28315 54
+Gates: 55 -> 44
+T-count: 21 -> 11
+T-depth: 15 -> 6
+data/output/circ_243937/ 0.734 55
+Gates: 45 -> 29
+T-count: 13 -> 7
+T-depth: 10 -> 4
+data/output/circ_243937/ 2.7535 56
+Gates: 53 -> 31
+T-count: 15 -> 7
+T-depth: 8 -> 5
+data/output/circ_243937/ 1.51732 57
+Gates: 59 -> 35
+T-count: 17 -> 9
+T-depth: 13 -> 7
+data/output/circ_243937/ 1.66065 58
+Gates: 50 -> 30
+T-count: 21 -> 7
+T-depth: 14 -> 5
+data/output/circ_243937/ 1.5345 59
+Gates: 36 -> 28
+T-count: 13 -> 7
+T-depth: 7 -> 3
+data/output/circ_243937/ 0.759505 60
+Gates: 53 -> 33
+T-count: 25 -> 11
+T-depth: 12 -> 5
+data/output/circ_243937/ 2.32107 61
+Gates: 41 -> 26
+T-count: 11 -> 7
+T-depth: 8 -> 4
+data/output/circ_243937/ 2.24029 62
+Gates: 50 -> 30
+T-count: 19 -> 7
+T-depth: 8 -> 5
+data/output/circ_243937/ 2.91024 63
+Gates: 58 -> 37
+T-count: 13 -> 7
+T-depth: 10 -> 3
+data/output/circ_243937/ 3.0766 64
+Gates: 56 -> 26
+T-count: 15 -> 7
+T-depth: 8 -> 5
+data/output/circ_243937/ 0.429718 65
+Gates: 47 -> 28
+T-count: 17 -> 7
+T-depth: 11 -> 3
+{'circuit': 'OPENQASM 2.0;\ninclude "qelib1.inc";\nqreg q[3];\ncx q[0],q[2];\nt q[1];\nt q[2];\nt q[0];\nh q[1];\ncx q[0],q[1];\ntdg q[1];\ncx q[2],q[1];\nt q[1];\ncx q[0],q[1];\ntdg q[1];\ncx q[2],q[1];\nx q[2];\nt q[1];\nh q[1];\n', 'original_size': 15, 'original_t_size': 7, 'original_2q_size': 5, 'synthetiq_command': ['/Users/andrei/Documents/Courses MPhil/Quantum Architecture/UQA_project/guoq/lib/synthetiq/bin/main', 'circ_243937.txt', '-c', '100', '-eps', '1e-10', '-h', '8'], 'resynth_size': 28, 'resynth_t_size': 7, 'resynth_2q_size': 9, 'resynthesized_circuit': 'OPENQASM 2.0;\ninclude "qelib1.inc";\nqreg q[3];\ns q[2];\ncx q[0],q[2];\nt q[2];\ntdg q[0];\nsdg q[0];\nh q[2];\nh q[0];\ncx q[2],q[0];\ns q[2];\nt q[1];\ncx q[1],q[2];\ns q[1];\nh q[1];\ncx q[1],q[2];\ns q[1];\nh q[0];\ncx q[0],q[1];\nh q[1];\ncx q[0],q[1];\ntdg q[2];\nt q[1];\ncx q[0],q[2];\ncx q[0],q[1];\nt q[2];\nt q[1];\ncx q[1],q[2];\ns q[0];\nh q[1];', 'time': 100.2341661453247}
+127.0.0.1 - - [09/Dec/2026 13:17:43] "POST /synthetiq HTTP/1.1" 200 -
+Input file: data/input/circ_45317.txt
+Output folder: data/output/circ_45317/
+Format: txt
+Gate set: data/gates/CliffordT
+Composite gate folder: data/gates/composite_gates
+Number of threads: 8
+Number of circuits to find: 100
+Number of ancillas: 0
+Number of dirty qubits: 0
+Optimal t-count: -1
+Optimal t-depth: -1
+Optimal gate count: -1
+Cost required: -1
+Time allowed: 100
+Start temp base: 0.1
+Epsilon: 1e-10
+Beta: 0.05
+Min factor: 2.5
+Max factor: 3.5
+Pcomp: 0.2
+Pid: 0.3
+Enable permutations: 1
+Do resynth: 1
+Simple cost: 0
+N norm: 80
+Iterations factor: 40
+Update gate scheme: 1
+Save times: 0
+Expand composite: 0
+Qubit independent: 1
+Save all circuits: 0
+Save any circuit: 1
+Times file: data/times.csv
+Optimization number: 12
+Optimize depth: 1
+Inverse independent: 0
+Depth gates: t tdg 
+data/output/circ_45317/ 0.235113 1
+Gates: 55 -> 29
+T-count: 15 -> 5
+T-depth: 11 -> 4
+data/output/circ_45317/ 0.268964 2
+Gates: 58 -> 29
+T-count: 17 -> 9
+T-depth: 11 -> 4
+data/output/circ_45317/ 0.094297 3
+Gates: 64 -> 48
+T-count: 17 -> 11
+T-depth: 10 -> 6
+data/output/circ_45317/ 0.202677 4
+Gates: 44 -> 20
+T-count: 13 -> 5
+T-depth: 10 -> 3
+data/output/circ_45317/ 0.046151 5
+Gates: 62 -> 35
+T-count: 21 -> 9
+T-depth: 11 -> 4
+data/output/circ_45317/ 0.358838 6
+Gates: 40 -> 26
+T-count: 11 -> 5
+T-depth: 7 -> 4
+data/output/circ_45317/ 0.348202 7
+Gates: 40 -> 27
+T-count: 15 -> 5
+T-depth: 8 -> 3
+data/output/circ_45317/ 0.186746 8
+Gates: 41 -> 23
+T-count: 13 -> 5
+T-depth: 8 -> 3
+data/output/circ_45317/ 0.157875 9
+Gates: 43 -> 35
+T-count: 13 -> 11
+T-depth: 8 -> 5
+data/output/circ_45317/ 0.31749 10
+Gates: 35 -> 18
+T-count: 19 -> 5
+T-depth: 10 -> 4
+data/output/circ_45317/ 0.649992 11
+Gates: 36 -> 21
+T-count: 13 -> 5
+T-depth: 9 -> 3
+data/output/circ_45317/ 0.125251 12
+Gates: 36 -> 27
+T-count: 7 -> 5
+T-depth: 6 -> 4
+data/output/circ_45317/ 0.191955 13
+Gates: 41 -> 24
+T-count: 17 -> 7
+T-depth: 9 -> 3
+data/output/circ_45317/ 0.230617 14
+Gates: 35 -> 14
+T-count: 9 -> 5
+T-depth: 5 -> 4
+data/output/circ_45317/ 0.090332 15
+Gates: 27 -> 21
+T-count: 9 -> 7
+T-depth: 6 -> 4
+data/output/circ_45317/ 0.877504 16
+Gates: 28 -> 19
+T-count: 9 -> 7
+T-depth: 7 -> 5
+data/output/circ_45317/ 0.416599 17
+Gates: 32 -> 22
+T-count: 9 -> 5
+T-depth: 7 -> 3
+data/output/circ_45317/ 0.147593 18
+Gates: 36 -> 30
+T-count: 11 -> 9
+T-depth: 7 -> 5
+data/output/circ_45317/ 0.170978 19
+Gates: 24 -> 16
+T-count: 9 -> 5
+T-depth: 7 -> 3
+data/output/circ_45317/ 0.100416 20
+Gates: 32 -> 18
+T-count: 13 -> 5
+T-depth: 8 -> 3
+data/output/circ_45317/ 0.413589 21
+Gates: 32 -> 16
+T-count: 11 -> 5
+T-depth: 8 -> 3
+data/output/circ_45317/ 1.36132 22
+Gates: 30 -> 19
+T-count: 9 -> 5
+T-depth: 8 -> 3
+data/output/circ_45317/ 0.556269 23
+Gates: 34 -> 25
+T-count: 13 -> 5
+T-depth: 9 -> 4
+data/output/circ_45317/ 0.871041 24
+Gates: 34 -> 24
+T-count: 13 -> 7
+T-depth: 10 -> 4
+data/output/circ_45317/ 0.166358 25
+Gates: 31 -> 18
+T-count: 13 -> 5
+T-depth: 8 -> 3
+data/output/circ_45317/ 0.441436 26
+Gates: 35 -> 21
+T-count: 17 -> 5
+T-depth: 10 -> 3
+data/output/circ_45317/ 0.761717 27
+Gates: 27 -> 15
+T-count: 9 -> 5
+T-depth: 7 -> 3
+data/output/circ_45317/ 0.424491 28
+Gates: 30 -> 18
+T-count: 13 -> 5
+T-depth: 8 -> 3
+data/output/circ_45317/ 0.738165 29
+Gates: 33 -> 21
+T-count: 13 -> 7
+T-depth: 8 -> 5
+data/output/circ_45317/ 0.434966 30
+Gates: 25 -> 17
+T-count: 7 -> 5
+T-depth: 6 -> 3
+data/output/circ_45317/ 0.072506 31
+Gates: 33 -> 19
+T-count: 5 -> 5
+T-depth: 4 -> 3
+data/output/circ_45317/ 1.95499 32
+Gates: 28 -> 21
+T-count: 9 -> 5
+T-depth: 5 -> 4
+data/output/circ_45317/ 0.195393 33
+Gates: 32 -> 20
+T-count: 13 -> 5
+T-depth: 9 -> 3
+data/output/circ_45317/ 1.31089 34
+Gates: 31 -> 16
+T-count: 13 -> 5
+T-depth: 8 -> 3
+data/output/circ_45317/ 0.285467 35
+Gates: 29 -> 21
+T-count: 9 -> 5
+T-depth: 5 -> 3
+data/output/circ_45317/ 0.910372 36
+Gates: 29 -> 15
+T-count: 9 -> 5
+T-depth: 6 -> 4
+data/output/circ_45317/ 0.535682 37
+Gates: 23 -> 15
+T-count: 7 -> 5
+T-depth: 4 -> 3
+data/output/circ_45317/ 0.006541 38
+Gates: 39 -> 19
+T-count: 11 -> 7
+T-depth: 6 -> 5
+data/output/circ_45317/ 0.216784 39
+Gates: 35 -> 21
+T-count: 9 -> 5
+T-depth: 6 -> 3
+data/output/circ_45317/ 1.21948 40
+Gates: 31 -> 23
+T-count: 9 -> 5
+T-depth: 5 -> 2
+data/output/circ_45317/ 0.037167 41
+Gates: 27 -> 19
+T-count: 13 -> 5
+T-depth: 7 -> 2
+data/output/circ_45317/ 0.197016 42
+Gates: 28 -> 20
+T-count: 11 -> 5
+T-depth: 6 -> 3
+data/output/circ_45317/ 0.781287 43
+Gates: 33 -> 22
+T-count: 11 -> 5
+T-depth: 10 -> 3
+data/output/circ_45317/ 0.232574 44
+Gates: 32 -> 23
+T-count: 11 -> 7
+T-depth: 7 -> 4
+data/output/circ_45317/ 0.08812 45
+Gates: 33 -> 17
+T-count: 13 -> 5
+T-depth: 7 -> 4
+data/output/circ_45317/ 0.256366 46
+Gates: 37 -> 23
+T-count: 7 -> 7
+T-depth: 4 -> 4
+data/output/circ_45317/ 1.68798 47
+Gates: 31 -> 27
+T-count: 9 -> 5
+T-depth: 5 -> 4
+data/output/circ_45317/ 0.03778 48
+Gates: 30 -> 19
+T-count: 9 -> 7
+T-depth: 5 -> 4
+data/output/circ_45317/ 0.679651 49
+Gates: 35 -> 22
+T-count: 13 -> 5
+T-depth: 9 -> 3
+data/output/circ_45317/ 2.04685 50
+Gates: 28 -> 18
+T-count: 7 -> 5
+T-depth: 5 -> 3
+data/output/circ_45317/ 0.355768 51
+Gates: 37 -> 26
+T-count: 11 -> 9
+T-depth: 7 -> 5
+data/output/circ_45317/ 0.846973 52
+Gates: 37 -> 24
+T-count: 13 -> 7
+T-depth: 6 -> 4
+data/output/circ_45317/ 1.20929 53
+Gates: 34 -> 22
+T-count: 13 -> 5
+T-depth: 9 -> 4
+data/output/circ_45317/ 0.1787 54
+Gates: 26 -> 21
+T-count: 7 -> 5
+T-depth: 4 -> 4
+data/output/circ_45317/ 0.208501 55
+Gates: 40 -> 23
+T-count: 15 -> 7
+T-depth: 11 -> 4
+data/output/circ_45317/ 0.152555 56
+Gates: 31 -> 24
+T-count: 7 -> 5
+T-depth: 5 -> 4
+data/output/circ_45317/ 0.080911 57
+Gates: 34 -> 22
+T-count: 11 -> 7
+T-depth: 9 -> 4
+data/output/circ_45317/ 0.001011 58
+Gates: 31 -> 20
+T-count: 11 -> 5
+T-depth: 7 -> 5
+data/output/circ_45317/ 0.13696 59
+Gates: 34 -> 20
+T-count: 13 -> 5
+T-depth: 9 -> 3
+data/output/circ_45317/ 0.194501 60
+Gates: 32 -> 22
+T-count: 9 -> 7
+T-depth: 6 -> 3
+data/output/circ_45317/ 0.636907 61
+Gates: 37 -> 28
+T-count: 11 -> 9
+T-depth: 7 -> 5
+data/output/circ_45317/ 0.468184 62
+Gates: 30 -> 21
+T-count: 9 -> 5
+T-depth: 7 -> 3
+data/output/circ_45317/ 0.043091 63
+Gates: 29 -> 19
+T-count: 11 -> 7
+T-depth: 9 -> 3
+data/output/circ_45317/ 0.557958 64
+Gates: 26 -> 20
+T-count: 9 -> 5
+T-depth: 6 -> 3
+data/output/circ_45317/ 0.916789 65
+Gates: 34 -> 21
+T-count: 13 -> 5
+T-depth: 9 -> 4
+data/output/circ_45317/ 0.683617 66
+Gates: 38 -> 22
+T-count: 11 -> 7
+T-depth: 7 -> 4
+data/output/circ_45317/ 0.474252 67
+Gates: 25 -> 21
+T-count: 9 -> 5
+T-depth: 6 -> 2
+data/output/circ_45317/ 0.261075 68
+Gates: 34 -> 22
+T-count: 9 -> 5
+T-depth: 6 -> 4
+data/output/circ_45317/ 0.029976 69
+Gates: 36 -> 20
+T-count: 11 -> 5
+T-depth: 8 -> 5
+data/output/circ_45317/ 0.885595 70
+Gates: 30 -> 13
+T-count: 9 -> 5
+T-depth: 6 -> 3
+data/output/circ_45317/ 0.474472 71
+Gates: 30 -> 20
+T-count: 7 -> 5
+T-depth: 3 -> 3
+data/output/circ_45317/ 2.64409 72
+Gates: 28 -> 15
+T-count: 9 -> 5
+T-depth: 5 -> 3
+data/output/circ_45317/ 1.34799 73
+Gates: 32 -> 27
+T-count: 9 -> 9
+T-depth: 5 -> 5
+data/output/circ_45317/ 0.554474 74
+Gates: 29 -> 19
+T-count: 9 -> 5
+T-depth: 6 -> 4
+data/output/circ_45317/ 0.967156 75
+Gates: 25 -> 14
+T-count: 7 -> 5
+T-depth: 5 -> 4
+data/output/circ_45317/ 0.04437 76
+Gates: 35 -> 14
+T-count: 11 -> 5
+T-depth: 8 -> 4
+data/output/circ_45317/ 0.020365 77
+Gates: 34 -> 19
+T-count: 11 -> 7
+T-depth: 7 -> 3
+data/output/circ_45317/ 2.13069 78
+Gates: 31 -> 15
+T-count: 11 -> 5
+T-depth: 7 -> 3
+data/output/circ_45317/ 4.23407 79
+Gates: 29 -> 24
+T-count: 9 -> 5
+T-depth: 6 -> 3
+data/output/circ_45317/ 0.174878 80
+Gates: 31 -> 23
+T-count: 11 -> 5
+T-depth: 8 -> 3
+data/output/circ_45317/ 0.791736 81
+Gates: 31 -> 23
+T-count: 7 -> 5
+T-depth: 5 -> 3
+data/output/circ_45317/ 0.036683 82
+Gates: 36 -> 17
+T-count: 11 -> 5
+T-depth: 7 -> 3
+data/output/circ_45317/ 5.42913 83
+Gates: 27 -> 19
+T-count: 11 -> 5
+T-depth: 7 -> 3
+data/output/circ_45317/ 0.408896 84
+Gates: 28 -> 20
+T-count: 7 -> 5
+T-depth: 4 -> 4
+data/output/circ_45317/ 0.101877 85
+Gates: 28 -> 18
+T-count: 9 -> 5
+T-depth: 6 -> 2
+data/output/circ_45317/ 0.108448 86
+Gates: 27 -> 15
+T-count: 11 -> 5
+T-depth: 7 -> 3
+data/output/circ_45317/ 0.381846 87
+Gates: 33 -> 18
+T-count: 9 -> 5
+T-depth: 5 -> 4
+data/output/circ_45317/ 1.80203 88
+Gates: 28 -> 18
+T-count: 7 -> 5
+T-depth: 5 -> 3
+data/output/circ_45317/ 0.464295 89
+Gates: 30 -> 18
+T-count: 7 -> 5
+T-depth: 4 -> 4
+data/output/circ_45317/ 0.400655 90
+Gates: 29 -> 23
+T-count: 7 -> 5
+T-depth: 5 -> 3
+data/output/circ_45317/ 0.821782 91
+Gates: 36 -> 27
+T-count: 11 -> 7
+T-depth: 8 -> 5
+data/output/circ_45317/ 0.930891 92
+Gates: 26 -> 26
+T-count: 7 -> 7
+T-depth: 5 -> 5
+data/output/circ_45317/ 1.25463 93
+Gates: 36 -> 26
+T-count: 11 -> 7
+T-depth: 6 -> 3
+data/output/circ_45317/ 0.580908 94
+Gates: 30 -> 22
+T-count: 9 -> 5
+T-depth: 6 -> 4
+data/output/circ_45317/ 0.040246 95
+Gates: 30 -> 19
+T-count: 11 -> 5
+T-depth: 7 -> 3
+data/output/circ_45317/ 0.012942 96
+Gates: 27 -> 18
+T-count: 9 -> 7
+T-depth: 7 -> 3
+data/output/circ_45317/ 1.40756 97
+Gates: 26 -> 13
+T-count: 9 -> 5
+T-depth: 7 -> 4
+data/output/circ_45317/ 0.734479 98
+Gates: 29 -> 17
+T-count: 11 -> 5
+T-depth: 8 -> 4
+data/output/circ_45317/ 1.89525 99
+Gates: 26 -> 19
+T-count: 11 -> 5
+T-depth: 7 -> 2
+data/output/circ_45317/ 2.33007 100
+Gates: 27 -> 20
+T-count: 7 -> 5
+T-depth: 5 -> 3
+{'circuit': 'OPENQASM 2.0;\ninclude "qelib1.inc";\nqreg q[3];\nt q[0];\nh q[2];\ncx q[2],q[0];\ncx q[1],q[2];\ntdg q[0];\ntdg q[2];\ncx q[1],q[0];\ncx q[1],q[2];\nt q[0];\ncx q[2],q[0];\nt q[2];\nh q[2];\n', 'original_size': 12, 'original_t_size': 5, 'original_2q_size': 5, 'synthetiq_command': ['/Users/andrei/Documents/Courses MPhil/Quantum Architecture/UQA_project/guoq/lib/synthetiq/bin/main', 'circ_45317.txt', '-c', '100', '-eps', '1e-10', '-h', '8'], 'resynth_size': 18, 'resynth_t_size': 5, 'resynth_2q_size': 7, 'resynthesized_circuit': 'OPENQASM 2.0;\ninclude "qelib1.inc";\nqreg q[3];\nsdg q[1];\nh q[2];\ncx q[2],q[1];\ntdg q[0];\ns q[0];\nt q[1];\ncx q[1],q[0];\ncx q[0],q[1];\nsdg q[1];\ncx q[2],q[1];\ntdg q[0];\nt q[1];\ntdg q[2];\ncx q[2],q[0];\ncx q[2],q[1];\ncx q[0],q[1];\ns q[0];\nh q[2];', 'time': 65.12368583679199}
+127.0.0.1 - - [09/Dec/2026 13:21:32] "POST /synthetiq HTTP/1.1" 200 -
+Input file: data/input/circ_932154.txt
+Output folder: data/output/circ_932154/
+Format: txt
+Gate set: data/gates/CliffordT
+Composite gate folder: data/gates/composite_gates
+Number of threads: 8
+Number of circuits to find: 100
+Number of ancillas: 0
+Number of dirty qubits: 0
+Optimal t-count: -1
+Optimal t-depth: -1
+Optimal gate count: -1
+Cost required: -1
+Time allowed: 100
+Start temp base: 0.1
+Epsilon: 1e-10
+Beta: 0.05
+Min factor: 2.5
+Max factor: 3.5
+Pcomp: 0.2
+Pid: 0.3
+Enable permutations: 1
+Do resynth: 1
+Simple cost: 0
+N norm: 80
+Iterations factor: 40
+Update gate scheme: 1
+Save times: 0
+Expand composite: 0
+Qubit independent: 1
+Save all circuits: 0
+Save any circuit: 1
+Times file: data/times.csv
+Optimization number: 12
+Optimize depth: 1
+Inverse independent: 0
+Depth gates: t tdg 
+data/output/circ_932154/ 0.062287 1
+Gates: 40 -> 11
+T-count: 12 -> 2
+T-depth: 8 -> 2
+data/output/circ_932154/ 0.019994 2
+Gates: 38 -> 29
+T-count: 10 -> 6
+T-depth: 8 -> 4
+data/output/circ_932154/ 0.009352 3
+Gates: 63 -> 29
+T-count: 26 -> 4
+T-depth: 15 -> 2
+data/output/circ_932154/ 0.02251 4
+Gates: 29 -> 7
+T-count: 12 -> 2
+T-depth: 8 -> 2
+data/output/circ_932154/ 0.012796 5
+Gates: 29 -> 15
+T-count: 8 -> 2
+T-depth: 6 -> 2
+data/output/circ_932154/ 0.019263 6
+Gates: 15 -> 8
+T-count: 4 -> 2
+T-depth: 2 -> 2
+data/output/circ_932154/ 0.005501 7
+Gates: 16 -> 13
+T-count: 6 -> 4
+T-depth: 4 -> 2
+data/output/circ_932154/ 0.001357 8
+Gates: 13 -> 6
+T-count: 8 -> 2
+T-depth: 6 -> 2
+data/output/circ_932154/ 0.005306 9
+Gates: 13 -> 8
+T-count: 2 -> 2
+T-depth: 2 -> 2
+data/output/circ_932154/ 0.007076 10
+Gates: 16 -> 9
+T-count: 4 -> 2
+T-depth: 3 -> 2
+data/output/circ_932154/ 0.001624 11
+Gates: 12 -> 10
+T-count: 2 -> 2
+T-depth: 2 -> 2
+data/output/circ_932154/ 0.001799 12
+Gates: 8 -> 6
+T-count: 2 -> 2
+T-depth: 2 -> 2
+data/output/circ_932154/ 0.015761 13
+Gates: 8 -> 7
+T-count: 2 -> 2
+T-depth: 2 -> 2
+data/output/circ_932154/ 0.002587 14
+Gates: 12 -> 6
+T-count: 4 -> 2
+T-depth: 4 -> 2
+data/output/circ_932154/ 0.000448 15
+Gates: 11 -> 6
+T-count: 6 -> 2
+T-depth: 6 -> 2
+data/output/circ_932154/ 0.000196 16
+Gates: 12 -> 12
+T-count: 2 -> 2
+T-depth: 2 -> 2
+data/output/circ_932154/ 0.003541 17
+Gates: 11 -> 11
+T-count: 2 -> 2
+T-depth: 2 -> 2
+data/output/circ_932154/ 0.005645 18
+Gates: 13 -> 13
+T-count: 2 -> 2
+T-depth: 2 -> 2
+data/output/circ_932154/ 0.008722 19
+Gates: 15 -> 12
+T-count: 4 -> 2
+T-depth: 4 -> 2
+data/output/circ_932154/ 0.010786 20
+Gates: 16 -> 14
+T-count: 4 -> 4
+T-depth: 3 -> 3
+data/output/circ_932154/ 0.024095 21
+Gates: 18 -> 6
+T-count: 6 -> 2
+T-depth: 4 -> 2
+data/output/circ_932154/ 0.00574 22
+Gates: 11 -> 10
+T-count: 4 -> 2
+T-depth: 4 -> 2
+data/output/circ_932154/ 0.041425 23
+Gates: 14 -> 10
+T-count: 6 -> 2
+T-depth: 4 -> 2
+data/output/circ_932154/ 0.009671 24
+Gates: 12 -> 10
+T-count: 2 -> 2
+T-depth: 2 -> 2
+data/output/circ_932154/ 0.003466 25
+Gates: 14 -> 10
+T-count: 6 -> 2
+T-depth: 4 -> 2
+data/output/circ_932154/ 0.000605 26
+Gates: 12 -> 6
+T-count: 6 -> 2
+T-depth: 3 -> 2
+data/output/circ_932154/ 0.00179 27
+Gates: 10 -> 6
+T-count: 4 -> 2
+T-depth: 3 -> 2
+data/output/circ_932154/ 0.001746 28
+Gates: 73 -> 39
+T-count: 26 -> 8
+T-depth: 13 -> 5
+data/output/circ_932154/ 0.003361 29
+Gates: 12 -> 6
+T-count: 4 -> 2
+T-depth: 2 -> 2
+data/output/circ_932154/ 5e-06 30
+Gates: 13 -> 11
+T-count: 6 -> 2
+T-depth: 4 -> 2
+data/output/circ_932154/ 0.006112 31
+Gates: 15 -> 6
+T-count: 6 -> 2
+T-depth: 4 -> 2
+data/output/circ_932154/ 0.00233 32
+Gates: 14 -> 7
+T-count: 4 -> 2
+T-depth: 2 -> 2
+data/output/circ_932154/ 0.008194 33
+Gates: 12 -> 6
+T-count: 4 -> 2
+T-depth: 3 -> 2
+data/output/circ_932154/ 0.006143 34
+Gates: 15 -> 11
+T-count: 4 -> 2
+T-depth: 3 -> 2
+data/output/circ_932154/ 0.018268 35
+Gates: 10 -> 8
+T-count: 4 -> 2
+T-depth: 3 -> 2
+data/output/circ_932154/ 0.003013 36
+Gates: 13 -> 6
+T-count: 4 -> 2
+T-depth: 3 -> 2
+data/output/circ_932154/ 0.000943 37
+Gates: 14 -> 6
+T-count: 6 -> 2
+T-depth: 3 -> 2
+data/output/circ_932154/ 0.010274 38
+Gates: 14 -> 12
+T-count: 2 -> 2
+T-depth: 2 -> 2
+data/output/circ_932154/ 0.003953 39
+Gates: 18 -> 9
+T-count: 8 -> 4
+T-depth: 5 -> 2
+data/output/circ_932154/ 0.02444 40
+Gates: 12 -> 8
+T-count: 2 -> 2
+T-depth: 2 -> 2
+data/output/circ_932154/ 0.00327 41
+Gates: 10 -> 8
+T-count: 2 -> 2
+T-depth: 2 -> 2
+data/output/circ_932154/ 0.009857 42
+Gates: 14 -> 12
+T-count: 4 -> 2
+T-depth: 3 -> 2
+data/output/circ_932154/ 0.004308 43
+Gates: 17 -> 7
+T-count: 6 -> 2
+T-depth: 4 -> 2
+data/output/circ_932154/ 0.005022 44
+Gates: 13 -> 8
+T-count: 8 -> 2
+T-depth: 5 -> 2
+data/output/circ_932154/ 0.005711 45
+Gates: 12 -> 6
+T-count: 2 -> 2
+T-depth: 2 -> 2
+data/output/circ_932154/ 0.002128 46
+Gates: 13 -> 6
+T-count: 4 -> 2
+T-depth: 3 -> 2
+data/output/circ_932154/ 0.008005 47
+Gates: 17 -> 6
+T-count: 6 -> 2
+T-depth: 2 -> 2
+data/output/circ_932154/ 0.001048 48
+Gates: 11 -> 6
+T-count: 2 -> 2
+T-depth: 2 -> 2
+data/output/circ_932154/ 0.006214 49
+Gates: 12 -> 6
+T-count: 2 -> 2
+T-depth: 2 -> 2
+data/output/circ_932154/ 0.003634 50
+Gates: 11 -> 10
+T-count: 2 -> 2
+T-depth: 1 -> 1
+data/output/circ_932154/ 0.008923 51
+Gates: 14 -> 14
+T-count: 4 -> 4
+T-depth: 3 -> 2
+data/output/circ_932154/ 0.016677 52
+Gates: 13 -> 10
+T-count: 4 -> 2
+T-depth: 3 -> 2
+data/output/circ_932154/ 0.001817 53
+Gates: 11 -> 9
+T-count: 2 -> 2
+T-depth: 2 -> 1
+data/output/circ_932154/ 0.00043 54
+Gates: 12 -> 6
+T-count: 2 -> 2
+T-depth: 2 -> 2
+data/output/circ_932154/ 0.006146 55
+Gates: 10 -> 8
+T-count: 4 -> 2
+T-depth: 2 -> 2
+data/output/circ_932154/ 0.004724 56
+Gates: 13 -> 11
+T-count: 2 -> 2
+T-depth: 2 -> 2
+data/output/circ_932154/ 0.00014 57
+Gates: 15 -> 6
+T-count: 4 -> 2
+T-depth: 3 -> 2
+data/output/circ_932154/ 0.012342 58
+Gates: 13 -> 12
+T-count: 4 -> 2
+T-depth: 4 -> 2
+data/output/circ_932154/ 0.001909 59
+Gates: 13 -> 8
+T-count: 2 -> 2
+T-depth: 2 -> 2
+data/output/circ_932154/ 0.007274 60
+Gates: 14 -> 6
+T-count: 4 -> 2
+T-depth: 4 -> 2
+data/output/circ_932154/ 0.005053 61
+Gates: 17 -> 14
+T-count: 4 -> 2
+T-depth: 2 -> 2
+data/output/circ_932154/ 0.024486 62
+Gates: 14 -> 11
+T-count: 4 -> 2
+T-depth: 4 -> 2
+data/output/circ_932154/ 0.00159 63
+Gates: 10 -> 6
+T-count: 4 -> 2
+T-depth: 3 -> 2
+data/output/circ_932154/ 0.010371 64
+Gates: 13 -> 13
+T-count: 2 -> 2
+T-depth: 2 -> 2
+data/output/circ_932154/ 0.030948 65
+Gates: 12 -> 6
+T-count: 6 -> 2
+T-depth: 4 -> 2
+data/output/circ_932154/ 0.010247 66
+Gates: 11 -> 6
+T-count: 4 -> 2
+T-depth: 3 -> 2
+data/output/circ_932154/ 0.011267 67
+Gates: 12 -> 7
+T-count: 4 -> 2
+T-depth: 3 -> 2
+data/output/circ_932154/ 0.007346 68
+Gates: 15 -> 6
+T-count: 4 -> 2
+T-depth: 3 -> 2
+data/output/circ_932154/ 0.034343 69
+Gates: 20 -> 8
+T-count: 8 -> 2
+T-depth: 6 -> 2
+data/output/circ_932154/ 0.03439 70
+Gates: 12 -> 6
+T-count: 2 -> 2
+T-depth: 2 -> 2
+data/output/circ_932154/ 0.003758 71
+Gates: 15 -> 11
+T-count: 2 -> 2
+T-depth: 2 -> 2
+data/output/circ_932154/ 0.030656 72
+Gates: 16 -> 9
+T-count: 6 -> 2
+T-depth: 3 -> 2
+data/output/circ_932154/ 0.006284 73
+Gates: 11 -> 7
+T-count: 4 -> 2
+T-depth: 2 -> 2
+data/output/circ_932154/ 0.003898 74
+Gates: 13 -> 10
+T-count: 2 -> 2
+T-depth: 2 -> 2
+data/output/circ_932154/ 0.025895 75
+Gates: 13 -> 6
+T-count: 2 -> 2
+T-depth: 2 -> 2
+data/output/circ_932154/ 0.004245 76
+Gates: 15 -> 9
+T-count: 4 -> 2
+T-depth: 2 -> 2
+data/output/circ_932154/ 0.00448 77
+Gates: 15 -> 9
+T-count: 6 -> 2
+T-depth: 4 -> 2
+data/output/circ_932154/ 0.004355 78
+Gates: 11 -> 7
+T-count: 2 -> 2
+T-depth: 2 -> 2
+data/output/circ_932154/ 0.005689 79
+Gates: 15 -> 9
+T-count: 6 -> 2
+T-depth: 3 -> 2
+data/output/circ_932154/ 0.005005 80
+Gates: 10 -> 8
+T-count: 4 -> 2
+T-depth: 2 -> 2
+data/output/circ_932154/ 0.067788 81
+Gates: 12 -> 10
+T-count: 4 -> 2
+T-depth: 3 -> 2
+data/output/circ_932154/ 0.028859 82
+Gates: 11 -> 6
+T-count: 2 -> 2
+T-depth: 2 -> 2
+data/output/circ_932154/ 0.016104 83
+Gates: 13 -> 8
+T-count: 4 -> 2
+T-depth: 2 -> 2
+data/output/circ_932154/ 0.016632 84
+Gates: 18 -> 12
+T-count: 4 -> 2
+T-depth: 3 -> 2
+data/output/circ_932154/ 0.011832 85
+Gates: 15 -> 11
+T-count: 6 -> 2
+T-depth: 4 -> 2
+data/output/circ_932154/ 0.034035 86
+Gates: 14 -> 8
+T-count: 4 -> 2
+T-depth: 3 -> 2
+data/output/circ_932154/ 0.005899 87
+Gates: 16 -> 9
+T-count: 6 -> 2
+T-depth: 3 -> 2
+data/output/circ_932154/ 0.009796 88
+Gates: 16 -> 12
+T-count: 6 -> 2
+T-depth: 3 -> 2
+data/output/circ_932154/ 0.013389 89
+Gates: 10 -> 6
+T-count: 2 -> 2
+T-depth: 2 -> 2
+data/output/circ_932154/ 0.027713 90
+Gates: 10 -> 6
+T-count: 2 -> 2
+T-depth: 2 -> 2
+data/output/circ_932154/ 0.0043 91
+Gates: 13 -> 7
+T-count: 4 -> 2
+T-depth: 3 -> 2
+data/output/circ_932154/ 0.004509 92
+Gates: 10 -> 6
+T-count: 2 -> 2
+T-depth: 2 -> 2
+data/output/circ_932154/ 0.011469 93
+Gates: 14 -> 6
+T-count: 6 -> 2
+T-depth: 3 -> 2
+data/output/circ_932154/ 0.006818 94
+Gates: 13 -> 12
+T-count: 4 -> 2
+T-depth: 4 -> 2
+data/output/circ_932154/ 0.020864 95
+Gates: 15 -> 6
+T-count: 4 -> 2
+T-depth: 2 -> 2
+data/output/circ_932154/ 0.00634 96
+Gates: 12 -> 10
+T-count: 2 -> 2
+T-depth: 2 -> 2
+data/output/circ_932154/ 0.004564 97
+Gates: 15 -> 6
+T-count: 6 -> 2
+T-depth: 4 -> 2
+data/output/circ_932154/ 0.029982 98
+Gates: 18 -> 13
+T-count: 4 -> 2
+T-depth: 3 -> 1
+data/output/circ_932154/ 0.001122 99
+Gates: 13 -> 11
+T-count: 2 -> 2
+T-depth: 2 -> 2
+data/output/circ_932154/ 0.005801 100
+Gates: 14 -> 11
+T-count: 2 -> 2
+T-depth: 2 -> 2
+{'circuit': 'OPENQASM 2.0;\ninclude "qelib1.inc";\nqreg q[3];\ncx q[1],q[2];\nsdg q[2];\nt q[1];\ncx q[0],q[1];\ncx q[1],q[2];\nt q[1];\n', 'original_size': 6, 'original_t_size': 2, 'original_2q_size': 3, 'synthetiq_command': ['/Users/andrei/Documents/Courses MPhil/Quantum Architecture/UQA_project/guoq/lib/synthetiq/bin/main', 'circ_932154.txt', '-c', '100', '-eps', '1e-10', '-h', '8'], 'resynth_size': 13, 'resynth_t_size': 2, 'resynth_2q_size': 5, 'resynthesized_circuit': 'OPENQASM 2.0;\ninclude "qelib1.inc";\nqreg q[3];\ncx q[0],q[1];\nsdg q[2];\ncx q[1],q[2];\ncx q[1],q[0];\nsdg q[2];\ncx q[0],q[2];\ntdg q[0];\ntdg q[1];\ncx q[1],q[0];\nsdg q[1];\nsdg q[1];\nsdg q[0];\ns q[2];', 'time': 1.390223741531372}
+127.0.0.1 - - [09/Dec/2026 13:22:11] "POST /synthetiq HTTP/1.1" 200 -
+Input file: data/input/circ_33106.txt
+Output folder: data/output/circ_33106/
+Format: txt
+Gate set: data/gates/CliffordT
+Composite gate folder: data/gates/composite_gates
+Number of threads: 8
+Number of circuits to find: 100
+Number of ancillas: 0
+Number of dirty qubits: 0
+Optimal t-count: -1
+Optimal t-depth: -1
+Optimal gate count: -1
+Cost required: -1
+Time allowed: 100
+Start temp base: 0.1
+Epsilon: 1e-10
+Beta: 0.05
+Min factor: 2.5
+Max factor: 3.5
+Pcomp: 0.2
+Pid: 0.3
+Enable permutations: 1
+Do resynth: 1
+Simple cost: 0
+N norm: 80
+Iterations factor: 40
+Update gate scheme: 1
+Save times: 0
+Expand composite: 0
+Qubit independent: 1
+Save all circuits: 0
+Save any circuit: 1
+Times file: data/times.csv
+Optimization number: 12
+Optimize depth: 1
+Inverse independent: 0
+Depth gates: t tdg 
+data/output/circ_33106/ 0.022117 1
+Gates: 25 -> 9
+T-count: 5 -> 3
+T-depth: 4 -> 2
+data/output/circ_33106/ 0.067996 2
+Gates: 41 -> 20
+T-count: 13 -> 3
+T-depth: 6 -> 2
+data/output/circ_33106/ 0.010563 3
+Gates: 50 -> 23
+T-count: 17 -> 5
+T-depth: 9 -> 3
+data/output/circ_33106/ 0.015337 4
+Gates: 22 -> 14
+T-count: 7 -> 3
+T-depth: 5 -> 2
+data/output/circ_33106/ 0.007767 5
+Gates: 23 -> 12
+T-count: 5 -> 3
+T-depth: 3 -> 2
+data/output/circ_33106/ 0.024348 6
+Gates: 59 -> 34
+T-count: 15 -> 3
+T-depth: 10 -> 2
+data/output/circ_33106/ 0.020825 7
+Gates: 23 -> 13
+T-count: 7 -> 3
+T-depth: 4 -> 2
+data/output/circ_33106/ 0.003737 8
+Gates: 15 -> 12
+T-count: 5 -> 3
+T-depth: 4 -> 1
+data/output/circ_33106/ 0.032811 9
+Gates: 19 -> 7
+T-count: 7 -> 3
+T-depth: 6 -> 2
+data/output/circ_33106/ 0.043448 10
+Gates: 15 -> 7
+T-count: 5 -> 3
+T-depth: 3 -> 2
+data/output/circ_33106/ 0.000467 11
+Gates: 16 -> 11
+T-count: 7 -> 3
+T-depth: 4 -> 2
+data/output/circ_33106/ 0.017274 12
+Gates: 14 -> 12
+T-count: 3 -> 3
+T-depth: 1 -> 2
+data/output/circ_33106/ 0.010125 13
+Gates: 16 -> 11
+T-count: 3 -> 3
+T-depth: 2 -> 2
+data/output/circ_33106/ 0.000904 14
+Gates: 11 -> 7
+T-count: 3 -> 3
+T-depth: 2 -> 2
+data/output/circ_33106/ 0.005408 15
+Gates: 18 -> 10
+T-count: 5 -> 3
+T-depth: 4 -> 1
+data/output/circ_33106/ 0.016105 16
+Gates: 16 -> 9
+T-count: 7 -> 3
+T-depth: 5 -> 2
+data/output/circ_33106/ 0.000396 17
+Gates: 11 -> 7
+T-count: 3 -> 3
+T-depth: 2 -> 2
+data/output/circ_33106/ 0.022864 18
+Gates: 13 -> 7
+T-count: 3 -> 3
+T-depth: 2 -> 2
+data/output/circ_33106/ 0.002604 19
+Gates: 11 -> 9
+T-count: 3 -> 3
+T-depth: 2 -> 2
+data/output/circ_33106/ 0.004378 20
+Gates: 14 -> 9
+T-count: 5 -> 3
+T-depth: 3 -> 2
+data/output/circ_33106/ 0.00855 21
+Gates: 13 -> 7
+T-count: 5 -> 3
+T-depth: 3 -> 2
+data/output/circ_33106/ 0.007491 22
+Gates: 10 -> 7
+T-count: 3 -> 3
+T-depth: 2 -> 2
+data/output/circ_33106/ 0.000942 23
+Gates: 17 -> 11
+T-count: 5 -> 3
+T-depth: 2 -> 2
+data/output/circ_33106/ 0.012011 24
+Gates: 14 -> 11
+T-count: 7 -> 3
+T-depth: 6 -> 2
+data/output/circ_33106/ 0.009608 25
+Gates: 21 -> 11
+T-count: 9 -> 3
+T-depth: 4 -> 2
+data/output/circ_33106/ 0.01781 26
+Gates: 14 -> 7
+T-count: 3 -> 3
+T-depth: 2 -> 2
+data/output/circ_33106/ 0.001818 27
+Gates: 17 -> 7
+T-count: 9 -> 3
+T-depth: 6 -> 2
+data/output/circ_33106/ 0.001162 28
+Gates: 14 -> 10
+T-count: 3 -> 3
+T-depth: 2 -> 2
+data/output/circ_33106/ 0.031719 29
+Gates: 15 -> 10
+T-count: 7 -> 3
+T-depth: 4 -> 2
+data/output/circ_33106/ 0.009502 30
+Gates: 15 -> 10
+T-count: 3 -> 3
+T-depth: 2 -> 1
+data/output/circ_33106/ 0.004889 31
+Gates: 13 -> 7
+T-count: 5 -> 3
+T-depth: 3 -> 2
+data/output/circ_33106/ 0.009908 32
+Gates: 12 -> 8
+T-count: 3 -> 3
+T-depth: 2 -> 2
+data/output/circ_33106/ 0.000771 33
+Gates: 13 -> 7
+T-count: 5 -> 3
+T-depth: 4 -> 2
+data/output/circ_33106/ 0.007236 34
+Gates: 16 -> 14
+T-count: 3 -> 3
+T-depth: 1 -> 1
+data/output/circ_33106/ 2.4e-05 35
+Gates: 12 -> 7
+T-count: 5 -> 3
+T-depth: 3 -> 2
+data/output/circ_33106/ 0.0037 36
+Gates: 14 -> 7
+T-count: 5 -> 3
+T-depth: 4 -> 2
+data/output/circ_33106/ 0.022605 37
+Gates: 16 -> 11
+T-count: 5 -> 3
+T-depth: 2 -> 2
+data/output/circ_33106/ 0.007627 38
+Gates: 15 -> 12
+T-count: 3 -> 3
+T-depth: 2 -> 2
+data/output/circ_33106/ 0.003052 39
+Gates: 18 -> 7
+T-count: 5 -> 3
+T-depth: 3 -> 2
+data/output/circ_33106/ 0.005577 40
+Gates: 13 -> 7
+T-count: 5 -> 3
+T-depth: 3 -> 2
+data/output/circ_33106/ 0.002572 41
+Gates: 11 -> 7
+T-count: 5 -> 3
+T-depth: 4 -> 2
+data/output/circ_33106/ 0.002258 42
+Gates: 18 -> 10
+T-count: 5 -> 3
+T-depth: 3 -> 2
+data/output/circ_33106/ 6.7e-05 43
+Gates: 15 -> 8
+T-count: 3 -> 3
+T-depth: 3 -> 2
+data/output/circ_33106/ 0.034411 44
+Gates: 12 -> 7
+T-count: 3 -> 3
+T-depth: 2 -> 2
+data/output/circ_33106/ 0.013799 45
+Gates: 12 -> 11
+T-count: 3 -> 3
+T-depth: 2 -> 2
+data/output/circ_33106/ 0.000668 46
+Gates: 10 -> 7
+T-count: 3 -> 3
+T-depth: 2 -> 2
+data/output/circ_33106/ 0.003282 47
+Gates: 16 -> 10
+T-count: 5 -> 3
+T-depth: 3 -> 2
+data/output/circ_33106/ 0.013385 48
+Gates: 14 -> 9
+T-count: 5 -> 3
+T-depth: 3 -> 2
+data/output/circ_33106/ 0.015646 49
+Gates: 14 -> 7
+T-count: 5 -> 3
+T-depth: 3 -> 2
+data/output/circ_33106/ 0.015246 50
+Gates: 11 -> 7
+T-count: 3 -> 3
+T-depth: 2 -> 2
+data/output/circ_33106/ 0.004422 51
+Gates: 13 -> 8
+T-count: 5 -> 3
+T-depth: 3 -> 2
+data/output/circ_33106/ 0.002188 52
+Gates: 12 -> 7
+T-count: 3 -> 3
+T-depth: 2 -> 2
+data/output/circ_33106/ 0.009004 53
+Gates: 14 -> 7
+T-count: 7 -> 3
+T-depth: 4 -> 2
+data/output/circ_33106/ 0.008583 54
+Gates: 16 -> 13
+T-count: 5 -> 3
+T-depth: 3 -> 2
+data/output/circ_33106/ 0.003023 55
+Gates: 18 -> 7
+T-count: 5 -> 3
+T-depth: 4 -> 2
+data/output/circ_33106/ 0.007932 56
+Gates: 16 -> 7
+T-count: 3 -> 3
+T-depth: 2 -> 2
+data/output/circ_33106/ 0.007427 57
+Gates: 12 -> 10
+T-count: 5 -> 3
+T-depth: 4 -> 2
+data/output/circ_33106/ 0.001126 58
+Gates: 13 -> 9
+T-count: 3 -> 3
+T-depth: 2 -> 2
+data/output/circ_33106/ 0.017091 59
+Gates: 18 -> 7
+T-count: 7 -> 3
+T-depth: 4 -> 2
+data/output/circ_33106/ 0.052762 60
+Gates: 15 -> 8
+T-count: 3 -> 3
+T-depth: 2 -> 2
+data/output/circ_33106/ 0.005764 61
+Gates: 13 -> 10
+T-count: 5 -> 3
+T-depth: 3 -> 2
+data/output/circ_33106/ 0.062043 62
+Gates: 17 -> 7
+T-count: 9 -> 3
+T-depth: 5 -> 2
+data/output/circ_33106/ 0.032666 63
+Gates: 13 -> 11
+T-count: 5 -> 3
+T-depth: 3 -> 2
+data/output/circ_33106/ 0.006605 64
+Gates: 14 -> 7
+T-count: 3 -> 3
+T-depth: 2 -> 2
+data/output/circ_33106/ 0.006303 65
+Gates: 15 -> 11
+T-count: 7 -> 3
+T-depth: 5 -> 2
+data/output/circ_33106/ 0.001985 66
+Gates: 12 -> 7
+T-count: 3 -> 3
+T-depth: 2 -> 2
+data/output/circ_33106/ 0.011191 67
+Gates: 17 -> 9
+T-count: 5 -> 3
+T-depth: 4 -> 2
+data/output/circ_33106/ 0.005275 68
+Gates: 15 -> 7
+T-count: 9 -> 3
+T-depth: 6 -> 2
+data/output/circ_33106/ 0.00077 69
+Gates: 15 -> 10
+T-count: 3 -> 3
+T-depth: 2 -> 2
+data/output/circ_33106/ 0.006467 70
+Gates: 15 -> 7
+T-count: 5 -> 3
+T-depth: 4 -> 2
+data/output/circ_33106/ 0.020835 71
+Gates: 15 -> 7
+T-count: 5 -> 3
+T-depth: 3 -> 2
+data/output/circ_33106/ 0.008561 72
+Gates: 15 -> 9
+T-count: 5 -> 3
+T-depth: 3 -> 2
+data/output/circ_33106/ 0.034838 73
+Gates: 18 -> 10
+T-count: 5 -> 3
+T-depth: 5 -> 2
+data/output/circ_33106/ 0.000482 74
+Gates: 16 -> 9
+T-count: 3 -> 3
+T-depth: 2 -> 2
+data/output/circ_33106/ 0.006491 75
+Gates: 12 -> 7
+T-count: 3 -> 3
+T-depth: 2 -> 2
+data/output/circ_33106/ 0.00778 76
+Gates: 12 -> 7
+T-count: 3 -> 3
+T-depth: 2 -> 2
+data/output/circ_33106/ 0.036845 77
+Gates: 12 -> 7
+T-count: 3 -> 3
+T-depth: 2 -> 2
+data/output/circ_33106/ 0.006376 78
+Gates: 16 -> 7
+T-count: 5 -> 3
+T-depth: 3 -> 2
+data/output/circ_33106/ 0.011148 79
+Gates: 16 -> 11
+T-count: 5 -> 5
+T-depth: 3 -> 3
+data/output/circ_33106/ 0.000698 80
+Gates: 11 -> 7
+T-count: 3 -> 3
+T-depth: 2 -> 2
+data/output/circ_33106/ 0.003018 81
+Gates: 14 -> 7
+T-count: 5 -> 3
+T-depth: 3 -> 2
+data/output/circ_33106/ 0.009297 82
+Gates: 17 -> 13
+T-count: 3 -> 3
+T-depth: 2 -> 2
+data/output/circ_33106/ 0.003093 83
+Gates: 16 -> 11
+T-count: 5 -> 5
+T-depth: 3 -> 3
+data/output/circ_33106/ 0.000525 84
+Gates: 19 -> 9
+T-count: 7 -> 3
+T-depth: 5 -> 2
+data/output/circ_33106/ 0.005913 85
+Gates: 12 -> 7
+T-count: 5 -> 3
+T-depth: 3 -> 2
+data/output/circ_33106/ 0.012545 86
+Gates: 19 -> 12
+T-count: 5 -> 3
+T-depth: 3 -> 2
+data/output/circ_33106/ 0.014697 87
+Gates: 15 -> 7
+T-count: 5 -> 3
+T-depth: 3 -> 2
+data/output/circ_33106/ 0.00019 88
+Gates: 17 -> 7
+T-count: 5 -> 3
+T-depth: 3 -> 2
+data/output/circ_33106/ 0.003936 89
+Gates: 16 -> 9
+T-count: 7 -> 3
+T-depth: 5 -> 2
+data/output/circ_33106/ 0.003923 90
+Gates: 15 -> 9
+T-count: 3 -> 3
+T-depth: 2 -> 2
+data/output/circ_33106/ 0.008848 91
+Gates: 13 -> 7
+T-count: 3 -> 3
+T-depth: 2 -> 2
+data/output/circ_33106/ 0.004529 92
+Gates: 15 -> 7
+T-count: 7 -> 3
+T-depth: 4 -> 2
+data/output/circ_33106/ 0.001962 93
+Gates: 13 -> 7
+T-count: 7 -> 3
+T-depth: 5 -> 2
+data/output/circ_33106/ 0.00417 94
+Gates: 20 -> 11
+T-count: 11 -> 3
+T-depth: 7 -> 2
+data/output/circ_33106/ 0.003978 95
+Gates: 10 -> 7
+T-count: 5 -> 3
+T-depth: 4 -> 2
+data/output/circ_33106/ 0.009653 96
+Gates: 13 -> 7
+T-count: 5 -> 3
+T-depth: 4 -> 2
+data/output/circ_33106/ 0.020563 97
+Gates: 19 -> 9
+T-count: 7 -> 3
+T-depth: 6 -> 2
+data/output/circ_33106/ 0.014616 98
+Gates: 15 -> 7
+T-count: 5 -> 3
+T-depth: 2 -> 2
+data/output/circ_33106/ 0.015132 99
+Gates: 16 -> 11
+T-count: 3 -> 3
+T-depth: 2 -> 2
+data/output/circ_33106/ 0.001285 100
+Gates: 15 -> 12
+T-count: 5 -> 5
+T-depth: 4 -> 3
+data/output/circ_33106/ 0.006928 101
+Gates: 18 -> 12
+T-count: 5 -> 3
+T-depth: 3 -> 2
+{'circuit': 'OPENQASM 2.0;\ninclude "qelib1.inc";\nqreg q[3];\ntdg q[1];\nh q[0];\nh q[2];\ncx q[0],q[1];\ncx q[0],q[2];\nt q[1];\ntdg q[2];\n', 'original_size': 7, 'original_t_size': 3, 'original_2q_size': 2, 'synthetiq_command': ['/Users/andrei/Documents/Courses MPhil/Quantum Architecture/UQA_project/guoq/lib/synthetiq/bin/main', 'circ_33106.txt', '-c', '100', '-eps', '1e-10', '-h', '8'], 'resynth_size': 10, 'resynth_t_size': 3, 'resynth_2q_size': 4, 'resynthesized_circuit': 'OPENQASM 2.0;\ninclude "qelib1.inc";\nqreg q[3];\nh q[2];\nh q[0];\ncx q[0],q[2];\ncx q[1],q[0];\ntdg q[0];\ntdg q[1];\ncx q[1],q[0];\ncx q[0],q[1];\ntdg q[2];\ns q[1];', 'time': 1.2162880897521973}
+127.0.0.1 - - [09/Dec/2026 13:22:13] "POST /synthetiq HTTP/1.1" 200 -
+Input file: data/input/circ_761087.txt
+Output folder: data/output/circ_761087/
+Format: txt
+Gate set: data/gates/CliffordT
+Composite gate folder: data/gates/composite_gates
+Number of threads: 8
+Number of circuits to find: 100
+Number of ancillas: 0
+Number of dirty qubits: 0
+Optimal t-count: -1
+Optimal t-depth: -1
+Optimal gate count: -1
+Cost required: -1
+Time allowed: 100
+Start temp base: 0.1
+Epsilon: 1e-10
+Beta: 0.05
+Min factor: 2.5
+Max factor: 3.5
+Pcomp: 0.2
+Pid: 0.3
+Enable permutations: 1
+Do resynth: 1
+Simple cost: 0
+N norm: 80
+Iterations factor: 40
+Update gate scheme: 1
+Save times: 0
+Expand composite: 0
+Qubit independent: 1
+Save all circuits: 0
+Save any circuit: 1
+Times file: data/times.csv
+Optimization number: 12
+Optimize depth: 1
+Inverse independent: 0
+Depth gates: t tdg 
+data/output/circ_761087/ 0.240462 1
+Gates: 83 -> 43
+T-count: 20 -> 4
+T-depth: 16 -> 3
+data/output/circ_761087/ 0.126938 2
+Gates: 24 -> 18
+T-count: 10 -> 4
+T-depth: 6 -> 3
+data/output/circ_761087/ 0.214376 3
+Gates: 24 -> 13
+T-count: 8 -> 4
+T-depth: 4 -> 3
+data/output/circ_761087/ 0.253374 4
+Gates: 27 -> 12
+T-count: 10 -> 4
+T-depth: 6 -> 2
+data/output/circ_761087/ 0.676462 5
+Gates: 26 -> 20
+T-count: 10 -> 6
+T-depth: 6 -> 3
+data/output/circ_761087/ 0.280015 6
+Gates: 29 -> 12
+T-count: 12 -> 4
+T-depth: 7 -> 2
+data/output/circ_761087/ 0.086398 7
+Gates: 27 -> 16
+T-count: 8 -> 4
+T-depth: 6 -> 3
+data/output/circ_761087/ 0.09313 8
+Gates: 35 -> 15
+T-count: 12 -> 4
+T-depth: 8 -> 2
+data/output/circ_761087/ 0.183776 9
+Gates: 25 -> 16
+T-count: 8 -> 4
+T-depth: 5 -> 2
+data/output/circ_761087/ 0.172372 10
+Gates: 24 -> 23
+T-count: 4 -> 4
+T-depth: 3 -> 2
+data/output/circ_761087/ 0.447841 11
+Gates: 31 -> 21
+T-count: 10 -> 4
+T-depth: 5 -> 2
+data/output/circ_761087/ 0.410231 12
+Gates: 32 -> 16
+T-count: 12 -> 4
+T-depth: 6 -> 2
+data/output/circ_761087/ 0.159276 13
+Gates: 28 -> 14
+T-count: 10 -> 4
+T-depth: 5 -> 2
+data/output/circ_761087/ 0.093391 14
+Gates: 27 -> 14
+T-count: 12 -> 4
+T-depth: 8 -> 2
+data/output/circ_761087/ 0.026838 15
+Gates: 26 -> 25
+T-count: 6 -> 6
+T-depth: 4 -> 4
+data/output/circ_761087/ 0.066182 16
+Gates: 30 -> 18
+T-count: 12 -> 4
+T-depth: 6 -> 3
+data/output/circ_761087/ 0.124935 17
+Gates: 30 -> 16
+T-count: 14 -> 4
+T-depth: 6 -> 2
+data/output/circ_761087/ 0.103202 18
+Gates: 29 -> 18
+T-count: 10 -> 4
+T-depth: 5 -> 3
+data/output/circ_761087/ 0.113655 19
+Gates: 35 -> 20
+T-count: 12 -> 4
+T-depth: 8 -> 2
+data/output/circ_761087/ 0.149444 20
+Gates: 24 -> 16
+T-count: 10 -> 4
+T-depth: 6 -> 2
+data/output/circ_761087/ 0.171218 21
+Gates: 24 -> 15
+T-count: 8 -> 4
+T-depth: 5 -> 2
+data/output/circ_761087/ 0.026416 22
+Gates: 26 -> 13
+T-count: 6 -> 6
+T-depth: 4 -> 3
+data/output/circ_761087/ 0.319186 23
+Gates: 34 -> 15
+T-count: 10 -> 4
+T-depth: 7 -> 2
+data/output/circ_761087/ 0.300328 24
+Gates: 29 -> 23
+T-count: 8 -> 4
+T-depth: 5 -> 3
+data/output/circ_761087/ 0.075482 25
+Gates: 22 -> 14
+T-count: 10 -> 4
+T-depth: 6 -> 2
+data/output/circ_761087/ 0.152492 26
+Gates: 27 -> 20
+T-count: 10 -> 4
+T-depth: 5 -> 3
+data/output/circ_761087/ 0.276286 27
+Gates: 23 -> 10
+T-count: 10 -> 4
+T-depth: 5 -> 2
+data/output/circ_761087/ 0.086884 28
+Gates: 19 -> 17
+T-count: 4 -> 4
+T-depth: 3 -> 2
+data/output/circ_761087/ 0.498103 29
+Gates: 29 -> 19
+T-count: 8 -> 6
+T-depth: 4 -> 3
+data/output/circ_761087/ 0.511843 30
+Gates: 30 -> 10
+T-count: 8 -> 4
+T-depth: 5 -> 2
+data/output/circ_761087/ 0.215542 31
+Gates: 20 -> 20
+T-count: 4 -> 4
+T-depth: 3 -> 2
+data/output/circ_761087/ 0.142696 32
+Gates: 22 -> 16
+T-count: 8 -> 4
+T-depth: 4 -> 2
+data/output/circ_761087/ 0.051341 33
+Gates: 22 -> 14
+T-count: 6 -> 4
+T-depth: 3 -> 2
+data/output/circ_761087/ 0.178596 34
+Gates: 16 -> 13
+T-count: 6 -> 4
+T-depth: 4 -> 2
+data/output/circ_761087/ 0.006169 35
+Gates: 26 -> 16
+T-count: 8 -> 6
+T-depth: 5 -> 4
+data/output/circ_761087/ 0.361931 36
+Gates: 21 -> 10
+T-count: 8 -> 4
+T-depth: 4 -> 2
+data/output/circ_761087/ 0.062285 37
+Gates: 21 -> 15
+T-count: 6 -> 4
+T-depth: 3 -> 2
+data/output/circ_761087/ 0.178101 38
+Gates: 24 -> 10
+T-count: 10 -> 4
+T-depth: 6 -> 2
+data/output/circ_761087/ 0.339101 39
+Gates: 25 -> 16
+T-count: 10 -> 6
+T-depth: 6 -> 4
+data/output/circ_761087/ 0.214866 40
+Gates: 26 -> 17
+T-count: 10 -> 4
+T-depth: 7 -> 3
+data/output/circ_761087/ 0.126396 41
+Gates: 23 -> 12
+T-count: 8 -> 4
+T-depth: 5 -> 4
+data/output/circ_761087/ 0.213926 42
+Gates: 26 -> 21
+T-count: 8 -> 4
+T-depth: 5 -> 3
+data/output/circ_761087/ 0.109405 43
+Gates: 20 -> 15
+T-count: 6 -> 4
+T-depth: 4 -> 2
+data/output/circ_761087/ 0.059911 44
+Gates: 20 -> 16
+T-count: 4 -> 4
+T-depth: 3 -> 3
+data/output/circ_761087/ 0.231041 45
+Gates: 21 -> 11
+T-count: 10 -> 4
+T-depth: 5 -> 2
+data/output/circ_761087/ 0.066911 46
+Gates: 20 -> 10
+T-count: 8 -> 4
+T-depth: 6 -> 2
+data/output/circ_761087/ 0.170393 47
+Gates: 19 -> 15
+T-count: 6 -> 4
+T-depth: 3 -> 3
+data/output/circ_761087/ 0.278167 48
+Gates: 22 -> 11
+T-count: 6 -> 4
+T-depth: 4 -> 2
+data/output/circ_761087/ 1.30604 49
+Gates: 27 -> 15
+T-count: 10 -> 4
+T-depth: 5 -> 2
+data/output/circ_761087/ 0.243526 50
+Gates: 20 -> 11
+T-count: 8 -> 4
+T-depth: 7 -> 3
+data/output/circ_761087/ 0.487474 51
+Gates: 20 -> 10
+T-count: 10 -> 4
+T-depth: 6 -> 2
+data/output/circ_761087/ 0.003637 52
+Gates: 24 -> 13
+T-count: 12 -> 4
+T-depth: 6 -> 2
+data/output/circ_761087/ 0.132313 53
+Gates: 22 -> 18
+T-count: 8 -> 6
+T-depth: 4 -> 4
+data/output/circ_761087/ 0.410642 54
+Gates: 19 -> 19
+T-count: 4 -> 4
+T-depth: 3 -> 3
+data/output/circ_761087/ 0.085763 55
+Gates: 27 -> 15
+T-count: 6 -> 4
+T-depth: 5 -> 2
+data/output/circ_761087/ 0.014918 56
+Gates: 18 -> 12
+T-count: 6 -> 4
+T-depth: 4 -> 3
+data/output/circ_761087/ 0.385373 57
+Gates: 20 -> 11
+T-count: 12 -> 4
+T-depth: 6 -> 2
+data/output/circ_761087/ 0.506163 58
+Gates: 21 -> 11
+T-count: 10 -> 4
+T-depth: 7 -> 3
+data/output/circ_761087/ 0.209883 59
+Gates: 18 -> 14
+T-count: 6 -> 4
+T-depth: 4 -> 2
+data/output/circ_761087/ 0.898455 60
+Gates: 26 -> 17
+T-count: 6 -> 4
+T-depth: 3 -> 2
+data/output/circ_761087/ 0.380044 61
+Gates: 24 -> 20
+T-count: 8 -> 6
+T-depth: 4 -> 3
+data/output/circ_761087/ 0.070069 62
+Gates: 23 -> 17
+T-count: 6 -> 4
+T-depth: 3 -> 3
+data/output/circ_761087/ 0.218635 63
+Gates: 24 -> 18
+T-count: 6 -> 4
+T-depth: 5 -> 3
+data/output/circ_761087/ 0.655631 64
+Gates: 21 -> 17
+T-count: 4 -> 4
+T-depth: 2 -> 2
+data/output/circ_761087/ 0.009183 65
+Gates: 21 -> 11
+T-count: 6 -> 4
+T-depth: 5 -> 3
+data/output/circ_761087/ 0.054404 66
+Gates: 24 -> 10
+T-count: 10 -> 4
+T-depth: 5 -> 2
+data/output/circ_761087/ 0.217365 67
+Gates: 21 -> 15
+T-count: 8 -> 4
+T-depth: 5 -> 2
+data/output/circ_761087/ 0.03098 68
+Gates: 19 -> 13
+T-count: 4 -> 4
+T-depth: 2 -> 3
+data/output/circ_761087/ 0.526853 69
+Gates: 19 -> 16
+T-count: 6 -> 4
+T-depth: 3 -> 3
+data/output/circ_761087/ 0.485627 70
+Gates: 26 -> 22
+T-count: 6 -> 4
+T-depth: 3 -> 3
+data/output/circ_761087/ 0.452117 71
+Gates: 27 -> 17
+T-count: 10 -> 4
+T-depth: 5 -> 2
+data/output/circ_761087/ 0.080813 72
+Gates: 20 -> 14
+T-count: 6 -> 4
+T-depth: 5 -> 3
+data/output/circ_761087/ 0.001603 73
+Gates: 19 -> 15
+T-count: 6 -> 4
+T-depth: 4 -> 2
+data/output/circ_761087/ 0.493291 74
+Gates: 28 -> 20
+T-count: 8 -> 4
+T-depth: 6 -> 3
+data/output/circ_761087/ 0.280861 75
+Gates: 20 -> 10
+T-count: 6 -> 4
+T-depth: 3 -> 2
+data/output/circ_761087/ 0.100379 76
+Gates: 21 -> 14
+T-count: 6 -> 4
+T-depth: 3 -> 2
+data/output/circ_761087/ 0.007015 77
+Gates: 17 -> 14
+T-count: 6 -> 4
+T-depth: 4 -> 3
+data/output/circ_761087/ 0.174908 78
+Gates: 27 -> 20
+T-count: 10 -> 4
+T-depth: 7 -> 2
+data/output/circ_761087/ 0.870655 79
+Gates: 31 -> 19
+T-count: 6 -> 4
+T-depth: 4 -> 2
+data/output/circ_761087/ 0.008159 80
+Gates: 16 -> 10
+T-count: 8 -> 4
+T-depth: 5 -> 2
+data/output/circ_761087/ 0.22311 81
+Gates: 25 -> 10
+T-count: 8 -> 4
+T-depth: 6 -> 2
+data/output/circ_761087/ 0.56895 82
+Gates: 27 -> 13
+T-count: 12 -> 4
+T-depth: 8 -> 2
+data/output/circ_761087/ 0.298072 83
+Gates: 22 -> 16
+T-count: 6 -> 4
+T-depth: 5 -> 3
+data/output/circ_761087/ 0.280039 84
+Gates: 23 -> 14
+T-count: 6 -> 4
+T-depth: 5 -> 3
+data/output/circ_761087/ 0.228124 85
+Gates: 24 -> 16
+T-count: 12 -> 4
+T-depth: 7 -> 3
+data/output/circ_761087/ 0.026538 86
+Gates: 18 -> 15
+T-count: 4 -> 4
+T-depth: 2 -> 2
+data/output/circ_761087/ 0.280564 87
+Gates: 27 -> 10
+T-count: 10 -> 4
+T-depth: 5 -> 2
+data/output/circ_761087/ 0.125767 88
+Gates: 19 -> 15
+T-count: 4 -> 4
+T-depth: 2 -> 2
+data/output/circ_761087/ 0.373471 89
+Gates: 27 -> 23
+T-count: 8 -> 4
+T-depth: 5 -> 3
+data/output/circ_761087/ 0.25466 90
+Gates: 22 -> 16
+T-count: 8 -> 4
+T-depth: 5 -> 3
+data/output/circ_761087/ 0.627072 91
+Gates: 21 -> 15
+T-count: 4 -> 4
+T-depth: 2 -> 2
+data/output/circ_761087/ 0.301442 92
+Gates: 29 -> 22
+T-count: 10 -> 4
+T-depth: 5 -> 3
+data/output/circ_761087/ 0.084506 93
+Gates: 22 -> 18
+T-count: 6 -> 4
+T-depth: 4 -> 2
+data/output/circ_761087/ 0.64953 94
+Gates: 23 -> 14
+T-count: 8 -> 4
+T-depth: 6 -> 2
+data/output/circ_761087/ 0.036948 95
+Gates: 19 -> 10
+T-count: 6 -> 4
+T-depth: 2 -> 2
+data/output/circ_761087/ 0.022846 96
+Gates: 25 -> 10
+T-count: 8 -> 4
+T-depth: 4 -> 2
+data/output/circ_761087/ 0.229958 97
+Gates: 25 -> 15
+T-count: 6 -> 4
+T-depth: 5 -> 2
+data/output/circ_761087/ 0.268264 98
+Gates: 16 -> 14
+T-count: 6 -> 4
+T-depth: 3 -> 2
+data/output/circ_761087/ 0.116271 99
+Gates: 18 -> 12
+T-count: 8 -> 4
+T-depth: 5 -> 2
+data/output/circ_761087/ 0.022408 100
+Gates: 26 -> 10
+T-count: 8 -> 4
+T-depth: 5 -> 2
+{'circuit': 'OPENQASM 2.0;\ninclude "qelib1.inc";\nqreg q[3];\nt q[1];\nh q[0];\ncx q[0],q[1];\nt q[0];\ntdg q[1];\ncx q[2],q[0];\ncx q[2],q[1];\ntdg q[0];\nh q[2];\nh q[0];\n', 'original_size': 10, 'original_t_size': 4, 'original_2q_size': 3, 'synthetiq_command': ['/Users/andrei/Documents/Courses MPhil/Quantum Architecture/UQA_project/guoq/lib/synthetiq/bin/main', 'circ_761087.txt', '-c', '100', '-eps', '1e-10', '-h', '8'], 'resynth_size': 10, 'resynth_t_size': 4, 'resynth_2q_size': 3, 'resynthesized_circuit': 'OPENQASM 2.0;\ninclude "qelib1.inc";\nqreg q[3];\nh q[0];\nt q[1];\nt q[0];\ncx q[0],q[1];\ntdg q[1];\ncx q[2],q[0];\ncx q[2],q[1];\ntdg q[0];\nh q[2];\nh q[0];', 'time': 24.376603841781616}
+127.0.0.1 - - [09/Dec/2026 13:22:37] "POST /synthetiq HTTP/1.1" 200 -
+Input file: data/input/circ_4394.txt
+Output folder: data/output/circ_4394/
+Format: txt
+Gate set: data/gates/CliffordT
+Composite gate folder: data/gates/composite_gates
+Number of threads: 8
+Number of circuits to find: 100
+Number of ancillas: 0
+Number of dirty qubits: 0
+Optimal t-count: -1
+Optimal t-depth: -1
+Optimal gate count: -1
+Cost required: -1
+Time allowed: 100
+Start temp base: 0.1
+Epsilon: 1e-10
+Beta: 0.05
+Min factor: 2.5
+Max factor: 3.5
+Pcomp: 0.2
+Pid: 0.3
+Enable permutations: 1
+Do resynth: 1
+Simple cost: 0
+N norm: 80
+Iterations factor: 40
+Update gate scheme: 1
+Save times: 0
+Expand composite: 0
+Qubit independent: 1
+Save all circuits: 0
+Save any circuit: 1
+Times file: data/times.csv
+Optimization number: 12
+Optimize depth: 1
+Inverse independent: 0
+Depth gates: t tdg 
+data/output/circ_4394/ 0.070679 1
+Gates: 54 -> 26
+T-count: 20 -> 6
+T-depth: 12 -> 5
+data/output/circ_4394/ 0.063018 2
+Gates: 58 -> 40
+T-count: 14 -> 6
+T-depth: 10 -> 4
+data/output/circ_4394/ 0.018059 3
+Gates: 36 -> 26
+T-count: 10 -> 6
+T-depth: 6 -> 3
+data/output/circ_4394/ 0.072238 4
+Gates: 28 -> 16
+T-count: 8 -> 4
+T-depth: 4 -> 3
+data/output/circ_4394/ 0.008039 5
+Gates: 26 -> 17
+T-count: 8 -> 6
+T-depth: 4 -> 3
+data/output/circ_4394/ 0.025242 6
+Gates: 59 -> 35
+T-count: 18 -> 10
+T-depth: 11 -> 5
+data/output/circ_4394/ 0.043921 7
+Gates: 76 -> 53
+T-count: 18 -> 8
+T-depth: 13 -> 7
+data/output/circ_4394/ 0.021909 8
+Gates: 28 -> 17
+T-count: 10 -> 4
+T-depth: 6 -> 3
+data/output/circ_4394/ 0.046641 9
+Gates: 34 -> 21
+T-count: 14 -> 6
+T-depth: 8 -> 4
+data/output/circ_4394/ 0.017127 10
+Gates: 41 -> 22
+T-count: 16 -> 6
+T-depth: 9 -> 4
+data/output/circ_4394/ 0.035372 11
+Gates: 39 -> 17
+T-count: 8 -> 4
+T-depth: 5 -> 2
+data/output/circ_4394/ 0.040112 12
+Gates: 41 -> 15
+T-count: 14 -> 4
+T-depth: 9 -> 3
+data/output/circ_4394/ 0.052242 13
+Gates: 35 -> 12
+T-count: 10 -> 4
+T-depth: 6 -> 3
+data/output/circ_4394/ 0.034052 14
+Gates: 28 -> 22
+T-count: 10 -> 6
+T-depth: 5 -> 3
+data/output/circ_4394/ 0.020793 15
+Gates: 26 -> 8
+T-count: 12 -> 4
+T-depth: 6 -> 3
+data/output/circ_4394/ 0.018517 16
+Gates: 29 -> 19
+T-count: 12 -> 6
+T-depth: 8 -> 4
+data/output/circ_4394/ 0.089335 17
+Gates: 19 -> 11
+T-count: 4 -> 4
+T-depth: 3 -> 3
+data/output/circ_4394/ 0.209512 18
+Gates: 13 -> 11
+T-count: 6 -> 6
+T-depth: 3 -> 3
+data/output/circ_4394/ 0.12325 19
+Gates: 17 -> 8
+T-count: 8 -> 4
+T-depth: 4 -> 3
+data/output/circ_4394/ 0.104469 20
+Gates: 20 -> 14
+T-count: 8 -> 4
+T-depth: 5 -> 3
+data/output/circ_4394/ 0.004038 21
+Gates: 19 -> 9
+T-count: 6 -> 4
+T-depth: 5 -> 2
+data/output/circ_4394/ 0.001594 22
+Gates: 13 -> 9
+T-count: 8 -> 4
+T-depth: 4 -> 3
+data/output/circ_4394/ 0.09448 23
+Gates: 21 -> 9
+T-count: 8 -> 4
+T-depth: 5 -> 2
+data/output/circ_4394/ 0.134155 24
+Gates: 22 -> 12
+T-count: 10 -> 4
+T-depth: 7 -> 3
+data/output/circ_4394/ 0.038833 25
+Gates: 16 -> 11
+T-count: 6 -> 4
+T-depth: 3 -> 3
+data/output/circ_4394/ 0.008232 26
+Gates: 19 -> 8
+T-count: 8 -> 4
+T-depth: 5 -> 3
+data/output/circ_4394/ 0.014179 27
+Gates: 20 -> 14
+T-count: 10 -> 6
+T-depth: 5 -> 3
+data/output/circ_4394/ 0.079617 28
+Gates: 20 -> 8
+T-count: 6 -> 4
+T-depth: 5 -> 3
+data/output/circ_4394/ 0.010882 29
+Gates: 17 -> 11
+T-count: 4 -> 4
+T-depth: 2 -> 2
+data/output/circ_4394/ 0.005193 30
+Gates: 16 -> 11
+T-count: 8 -> 4
+T-depth: 4 -> 2
+data/output/circ_4394/ 0.122577 31
+Gates: 20 -> 8
+T-count: 8 -> 4
+T-depth: 5 -> 3
+data/output/circ_4394/ 0.001834 32
+Gates: 23 -> 9
+T-count: 8 -> 4
+T-depth: 6 -> 3
+data/output/circ_4394/ 0.003695 33
+Gates: 23 -> 16
+T-count: 6 -> 4
+T-depth: 5 -> 3
+data/output/circ_4394/ 0.067854 34
+Gates: 20 -> 16
+T-count: 8 -> 6
+T-depth: 5 -> 3
+data/output/circ_4394/ 0.006448 35
+Gates: 17 -> 8
+T-count: 8 -> 4
+T-depth: 4 -> 3
+data/output/circ_4394/ 0.059772 36
+Gates: 17 -> 11
+T-count: 6 -> 4
+T-depth: 5 -> 3
+data/output/circ_4394/ 0.011573 37
+Gates: 21 -> 8
+T-count: 8 -> 4
+T-depth: 6 -> 3
+data/output/circ_4394/ 0.005133 38
+Gates: 18 -> 8
+T-count: 8 -> 4
+T-depth: 4 -> 3
+data/output/circ_4394/ 0.104818 39
+Gates: 17 -> 8
+T-count: 8 -> 4
+T-depth: 5 -> 3
+data/output/circ_4394/ 0.032752 40
+Gates: 18 -> 15
+T-count: 4 -> 4
+T-depth: 3 -> 2
+data/output/circ_4394/ 0.049574 41
+Gates: 21 -> 14
+T-count: 6 -> 4
+T-depth: 5 -> 3
+data/output/circ_4394/ 0.016556 42
+Gates: 18 -> 8
+T-count: 8 -> 4
+T-depth: 6 -> 3
+data/output/circ_4394/ 0.083022 43
+Gates: 21 -> 13
+T-count: 10 -> 4
+T-depth: 6 -> 3
+data/output/circ_4394/ 0.00555 44
+Gates: 16 -> 8
+T-count: 4 -> 4
+T-depth: 3 -> 3
+data/output/circ_4394/ 0.092101 45
+Gates: 20 -> 14
+T-count: 8 -> 4
+T-depth: 6 -> 3
+data/output/circ_4394/ 0.005733 46
+Gates: 18 -> 10
+T-count: 6 -> 4
+T-depth: 4 -> 3
+data/output/circ_4394/ 0.029336 47
+Gates: 19 -> 12
+T-count: 6 -> 4
+T-depth: 5 -> 3
+data/output/circ_4394/ 0.021319 48
+Gates: 16 -> 8
+T-count: 6 -> 4
+T-depth: 5 -> 3
+data/output/circ_4394/ 0.081215 49
+Gates: 22 -> 13
+T-count: 10 -> 4
+T-depth: 6 -> 3
+data/output/circ_4394/ 0.015846 50
+Gates: 22 -> 17
+T-count: 8 -> 6
+T-depth: 5 -> 4
+data/output/circ_4394/ 0.018779 51
+Gates: 17 -> 8
+T-count: 8 -> 4
+T-depth: 4 -> 3
+data/output/circ_4394/ 0.048477 52
+Gates: 18 -> 8
+T-count: 6 -> 4
+T-depth: 5 -> 3
+data/output/circ_4394/ 0.004146 53
+Gates: 19 -> 14
+T-count: 6 -> 6
+T-depth: 3 -> 3
+data/output/circ_4394/ 0.03349 54
+Gates: 19 -> 14
+T-count: 6 -> 4
+T-depth: 3 -> 3
+data/output/circ_4394/ 0.014026 55
+Gates: 17 -> 8
+T-count: 8 -> 4
+T-depth: 6 -> 3
+data/output/circ_4394/ 0.104046 56
+Gates: 17 -> 8
+T-count: 8 -> 4
+T-depth: 4 -> 3
+data/output/circ_4394/ 0.007871 57
+Gates: 19 -> 8
+T-count: 12 -> 4
+T-depth: 6 -> 3
+data/output/circ_4394/ 0.004417 58
+Gates: 21 -> 11
+T-count: 6 -> 4
+T-depth: 4 -> 2
+data/output/circ_4394/ 0.060823 59
+Gates: 17 -> 9
+T-count: 4 -> 4
+T-depth: 3 -> 3
+data/output/circ_4394/ 0.016396 60
+Gates: 18 -> 10
+T-count: 6 -> 4
+T-depth: 4 -> 3
+data/output/circ_4394/ 0.107422 61
+Gates: 17 -> 9
+T-count: 8 -> 4
+T-depth: 4 -> 3
+data/output/circ_4394/ 0.001367 62
+Gates: 19 -> 10
+T-count: 8 -> 4
+T-depth: 5 -> 3
+data/output/circ_4394/ 0.076736 63
+Gates: 17 -> 10
+T-count: 4 -> 4
+T-depth: 3 -> 2
+data/output/circ_4394/ 0.00179 64
+Gates: 17 -> 9
+T-count: 8 -> 4
+T-depth: 5 -> 3
+data/output/circ_4394/ 0.044837 65
+Gates: 20 -> 17
+T-count: 8 -> 4
+T-depth: 6 -> 2
+data/output/circ_4394/ 0.129505 66
+Gates: 18 -> 12
+T-count: 6 -> 4
+T-depth: 4 -> 2
+data/output/circ_4394/ 0.002043 67
+Gates: 24 -> 9
+T-count: 10 -> 4
+T-depth: 7 -> 3
+data/output/circ_4394/ 0.007306 68
+Gates: 18 -> 17
+T-count: 8 -> 6
+T-depth: 4 -> 3
+data/output/circ_4394/ 0.006549 69
+Gates: 19 -> 8
+T-count: 6 -> 4
+T-depth: 5 -> 3
+data/output/circ_4394/ 0.154158 70
+Gates: 20 -> 8
+T-count: 6 -> 4
+T-depth: 5 -> 3
+data/output/circ_4394/ 0.13037 71
+Gates: 22 -> 9
+T-count: 10 -> 4
+T-depth: 7 -> 3
+data/output/circ_4394/ 0.004534 72
+Gates: 17 -> 14
+T-count: 6 -> 4
+T-depth: 4 -> 3
+data/output/circ_4394/ 0.012024 73
+Gates: 12 -> 8
+T-count: 6 -> 4
+T-depth: 5 -> 3
+data/output/circ_4394/ 0.032778 74
+Gates: 20 -> 8
+T-count: 8 -> 4
+T-depth: 5 -> 3
+data/output/circ_4394/ 0.038466 75
+Gates: 18 -> 10
+T-count: 8 -> 4
+T-depth: 6 -> 3
+data/output/circ_4394/ 0.049955 76
+Gates: 17 -> 9
+T-count: 6 -> 4
+T-depth: 3 -> 3
+data/output/circ_4394/ 0.011309 77
+Gates: 17 -> 14
+T-count: 10 -> 6
+T-depth: 7 -> 3
+data/output/circ_4394/ 0.024127 78
+Gates: 18 -> 13
+T-count: 6 -> 4
+T-depth: 4 -> 3
+data/output/circ_4394/ 0.077056 79
+Gates: 15 -> 10
+T-count: 6 -> 4
+T-depth: 4 -> 2
+data/output/circ_4394/ 0.067716 80
+Gates: 16 -> 8
+T-count: 8 -> 4
+T-depth: 4 -> 3
+data/output/circ_4394/ 0.035335 81
+Gates: 21 -> 19
+T-count: 8 -> 6
+T-depth: 5 -> 3
+data/output/circ_4394/ 0.004086 82
+Gates: 19 -> 14
+T-count: 6 -> 4
+T-depth: 4 -> 3
+data/output/circ_4394/ 0.047881 83
+Gates: 19 -> 12
+T-count: 6 -> 4
+T-depth: 4 -> 3
+data/output/circ_4394/ 0.052005 84
+Gates: 20 -> 8
+T-count: 6 -> 4
+T-depth: 4 -> 3
+data/output/circ_4394/ 0.021386 85
+Gates: 21 -> 13
+T-count: 8 -> 4
+T-depth: 4 -> 2
+data/output/circ_4394/ 0.136785 86
+Gates: 17 -> 10
+T-count: 6 -> 4
+T-depth: 4 -> 2
+data/output/circ_4394/ 0.009844 87
+Gates: 18 -> 11
+T-count: 8 -> 6
+T-depth: 6 -> 3
+data/output/circ_4394/ 0.036427 88
+Gates: 23 -> 17
+T-count: 8 -> 6
+T-depth: 5 -> 3
+data/output/circ_4394/ 0.058537 89
+Gates: 19 -> 15
+T-count: 6 -> 6
+T-depth: 4 -> 3
+data/output/circ_4394/ 0.008316 90
+Gates: 18 -> 13
+T-count: 8 -> 4
+T-depth: 4 -> 3
+data/output/circ_4394/ 0.083123 91
+Gates: 19 -> 12
+T-count: 12 -> 4
+T-depth: 8 -> 3
+data/output/circ_4394/ 0.070713 92
+Gates: 24 -> 8
+T-count: 12 -> 4
+T-depth: 6 -> 3
+data/output/circ_4394/ 0.008073 93
+Gates: 20 -> 8
+T-count: 8 -> 4
+T-depth: 5 -> 3
+data/output/circ_4394/ 0.034186 94
+Gates: 22 -> 13
+T-count: 10 -> 4
+T-depth: 6 -> 3
+data/output/circ_4394/ 0.042445 95
+Gates: 16 -> 8
+T-count: 8 -> 4
+T-depth: 5 -> 3
+data/output/circ_4394/ 0.052255 96
+Gates: 19 -> 11
+T-count: 4 -> 4
+T-depth: 3 -> 2
+data/output/circ_4394/ 0.003279 97
+Gates: 16 -> 8
+T-count: 6 -> 4
+T-depth: 4 -> 3
+data/output/circ_4394/ 0.029217 98
+Gates: 20 -> 14
+T-count: 10 -> 4
+T-depth: 6 -> 3
+data/output/circ_4394/ 0.04022 99
+Gates: 20 -> 15
+T-count: 8 -> 4
+T-depth: 8 -> 4
+data/output/circ_4394/ 0.021565 100
+Gates: 16 -> 8
+T-count: 6 -> 4
+T-depth: 4 -> 3
+{'circuit': 'OPENQASM 2.0;\ninclude "qelib1.inc";\nqreg q[3];\ntdg q[0];\ncx q[1],q[0];\ncx q[2],q[1];\nt q[0];\ntdg q[1];\ncx q[2],q[0];\ncx q[2],q[1];\ntdg q[0];\n', 'original_size': 8, 'original_t_size': 4, 'original_2q_size': 4, 'synthetiq_command': ['/Users/andrei/Documents/Courses MPhil/Quantum Architecture/UQA_project/guoq/lib/synthetiq/bin/main', 'circ_4394.txt', '-c', '100', '-eps', '1e-10', '-h', '8'], 'resynth_size': 9, 'resynth_t_size': 4, 'resynth_2q_size': 5, 'resynthesized_circuit': 'OPENQASM 2.0;\ninclude "qelib1.inc";\nqreg q[3];\ncx q[0],q[1];\nt q[1];\ncx q[2],q[1];\ntdg q[0];\ncx q[0],q[1];\ncx q[1],q[0];\ntdg q[1];\ncx q[2],q[1];\ntdg q[0];', 'time': 4.506325006484985}
+127.0.0.1 - - [09/Dec/2026 13:22:42] "POST /synthetiq HTTP/1.1" 200 -
+Input file: data/input/circ_933553.txt
+Output folder: data/output/circ_933553/
+Format: txt
+Gate set: data/gates/CliffordT
+Composite gate folder: data/gates/composite_gates
+Number of threads: 8
+Number of circuits to find: 100
+Number of ancillas: 0
+Number of dirty qubits: 0
+Optimal t-count: -1
+Optimal t-depth: -1
+Optimal gate count: -1
+Cost required: -1
+Time allowed: 100
+Start temp base: 0.1
+Epsilon: 1e-10
+Beta: 0.05
+Min factor: 2.5
+Max factor: 3.5
+Pcomp: 0.2
+Pid: 0.3
+Enable permutations: 1
+Do resynth: 1
+Simple cost: 0
+N norm: 80
+Iterations factor: 40
+Update gate scheme: 1
+Save times: 0
+Expand composite: 0
+Qubit independent: 1
+Save all circuits: 0
+Save any circuit: 1
+Times file: data/times.csv
+Optimization number: 12
+Optimize depth: 1
+Inverse independent: 0
+Depth gates: t tdg 
+data/output/circ_933553/ 0.620285 1
+Gates: 80 -> 49
+T-count: 25 -> 7
+T-depth: 16 -> 6
+data/output/circ_933553/ 0.157222 2
+Gates: 64 -> 34
+T-count: 23 -> 5
+T-depth: 13 -> 3
+data/output/circ_933553/ 0.030116 3
+Gates: 43 -> 20
+T-count: 15 -> 5
+T-depth: 9 -> 3
+data/output/circ_933553/ 0.135145 4
+Gates: 76 -> 38
+T-count: 29 -> 5
+T-depth: 17 -> 4
+data/output/circ_933553/ 0.767805 5
+Gates: 43 -> 23
+T-count: 19 -> 5
+T-depth: 11 -> 4
+data/output/circ_933553/ 0.714863 6
+Gates: 30 -> 21
+T-count: 9 -> 5
+T-depth: 6 -> 4
+data/output/circ_933553/ 0.189847 7
+Gates: 46 -> 24
+T-count: 19 -> 5
+T-depth: 9 -> 2
+data/output/circ_933553/ 0.083733 8
+Gates: 29 -> 26
+T-count: 7 -> 5
+T-depth: 5 -> 3
+data/output/circ_933553/ 0.806745 9
+Gates: 52 -> 24
+T-count: 25 -> 5
+T-depth: 10 -> 4
+data/output/circ_933553/ 2.30674 10
+Gates: 44 -> 30
+T-count: 19 -> 7
+T-depth: 11 -> 4
+data/output/circ_933553/ 0.861703 11
+Gates: 50 -> 33
+T-count: 17 -> 7
+T-depth: 11 -> 5
+data/output/circ_933553/ 1.12923 12
+Gates: 48 -> 17
+T-count: 15 -> 5
+T-depth: 7 -> 3
+data/output/circ_933553/ 3.02251 13
+Gates: 44 -> 24
+T-count: 15 -> 5
+T-depth: 11 -> 3
+data/output/circ_933553/ 3.01043 14
+Gates: 39 -> 19
+T-count: 11 -> 5
+T-depth: 8 -> 3
+data/output/circ_933553/ 2.64759 15
+Gates: 36 -> 31
+T-count: 9 -> 5
+T-depth: 6 -> 3
+data/output/circ_933553/ 2.51782 16
+Gates: 45 -> 27
+T-count: 19 -> 7
+T-depth: 10 -> 5
+data/output/circ_933553/ 0.234846 17
+Gates: 48 -> 28
+T-count: 17 -> 5
+T-depth: 9 -> 3
+data/output/circ_933553/ 2.59093 18
+Gates: 41 -> 28
+T-count: 19 -> 7
+T-depth: 9 -> 4
+data/output/circ_933553/ 0.580872 19
+Gates: 40 -> 17
+T-count: 19 -> 5
+T-depth: 8 -> 3
+data/output/circ_933553/ 2.04908 20
+Gates: 39 -> 16
+T-count: 19 -> 5
+T-depth: 11 -> 3
+data/output/circ_933553/ 0.853045 21
+Gates: 38 -> 23
+T-count: 15 -> 5
+T-depth: 6 -> 4
+data/output/circ_933553/ 0.143228 22
+Gates: 41 -> 17
+T-count: 13 -> 5
+T-depth: 9 -> 3
+data/output/circ_933553/ 2.49061 23
+Gates: 38 -> 21
+T-count: 15 -> 7
+T-depth: 9 -> 3
+data/output/circ_933553/ 0.780013 24
+Gates: 44 -> 20
+T-count: 15 -> 5
+T-depth: 8 -> 3
+data/output/circ_933553/ 0.394505 25
+Gates: 40 -> 22
+T-count: 11 -> 5
+T-depth: 8 -> 3
+data/output/circ_933553/ 0.766855 26
+Gates: 34 -> 12
+T-count: 15 -> 5
+T-depth: 10 -> 3
+data/output/circ_933553/ 4.2439 27
+Gates: 33 -> 20
+T-count: 13 -> 7
+T-depth: 7 -> 3
+data/output/circ_933553/ 1.15128 28
+Gates: 28 -> 16
+T-count: 7 -> 5
+T-depth: 4 -> 2
+data/output/circ_933553/ 2.54557 29
+Gates: 31 -> 17
+T-count: 9 -> 5
+T-depth: 6 -> 2
+data/output/circ_933553/ 1.42598 30
+Gates: 23 -> 15
+T-count: 7 -> 5
+T-depth: 4 -> 3
+data/output/circ_933553/ 3.22503 31
+Gates: 24 -> 17
+T-count: 7 -> 5
+T-depth: 7 -> 4
+data/output/circ_933553/ 1.11966 32
+Gates: 28 -> 12
+T-count: 9 -> 5
+T-depth: 6 -> 3
+data/output/circ_933553/ 9.78227 33
+Gates: 25 -> 16
+T-count: 9 -> 5
+T-depth: 5 -> 3
+data/output/circ_933553/ 9.7272 34
+Gates: 28 -> 16
+T-count: 7 -> 5
+T-depth: 5 -> 3
+data/output/circ_933553/ 5.83373 35
+Gates: 29 -> 12
+T-count: 13 -> 5
+T-depth: 6 -> 3
+data/output/circ_933553/ 1.18742 36
+Gates: 23 -> 13
+T-count: 7 -> 5
+T-depth: 5 -> 3
+data/output/circ_933553/ 10.2455 37
+Gates: 27 -> 12
+T-count: 7 -> 5
+T-depth: 5 -> 3
+data/output/circ_933553/ 3.46523 38
+Gates: 23 -> 16
+T-count: 5 -> 5
+T-depth: 4 -> 3
+data/output/circ_933553/ 4.90201 39
+Gates: 21 -> 12
+T-count: 7 -> 5
+T-depth: 4 -> 3

@@ -1,0 +1,24 @@
+$ java --enable-preview -Xss256m -Xmx5g -Dsemantics.pool.size=2 -Dlongrule.reverse=true -Dqalm.greedy=true -cp '/Users/andrei/Documents/Courses MPhil/Quantum Architecture/UQA_project/QSymb/SymbolicOptimizer/target/SymbolicOptimizer-1.0-SNAPSHOT-jar-with-dependencies.jar' Optimizer -b /var/folders/yw/ygvrbg7n2tdfvf3x09vg3wx80000gn/T/inputs_c2tat9qe/adder_8.qasm -r '/Users/andrei/Documents/Courses MPhil/Quantum Architecture/UQA_project/benchmarks/precomputed/clifford_t/rules_clifford_t_q3_5.txt' -lr '/Users/andrei/Documents/Courses MPhil/Quantum Architecture/UQA_project/benchmarks/precomputed/clifford_t/rules_clifford_t_q3_5_reversed.txt' -sr '/Users/andrei/Documents/Courses MPhil/Quantum Architecture/UQA_project/benchmarks/precomputed/clifford_t/anchored_clifford_t_q3.txt' -m SA -opt T -t 600 -symb true -g clifford_t -ilp true -minsymb 5 -maxsymb 20 -o '/Users/andrei/Documents/Courses MPhil/Quantum Architecture/UQA_project/results/clifford_t_20261210_163428_687882/qsymb/adder_8' -q
+
+[ILP] skipped: 1128 gates exceeds ILP_MAX_GATES=300
+[SYMBRULE applied] matrix idx=467 (Cons (T q0) (Cons (SYMB 2) (Cons (T q0) c))) -> (Cons (T q0) (Cons (T q0) (Cons (SYMB 2) c)))
+line 1:0 token recognition error at: '['
+line 1:6 token recognition error at: ']'
+line 1:1 mismatched input 'ERROR' expecting '('
+line 1:12 token recognition error at: ':'
+line 1:18 token recognition error at: ':'
+[ILP] skipped: 943 gates exceeds ILP_MAX_GATES=300
+[SYMBRULE applied] matrix idx=467 (Cons (T q0) (Cons (SYMB 2) (Cons (T q0) c))) -> (Cons (T q0) (Cons (T q0) (Cons (SYMB 2) c)))
+[SYMBRULE applied] matrix idx=107 (Cons (SYMB 2) (Cons (T q0) c)) -> (Cons (T q0) (Cons (SYMB 2) c))
+[SYMBRULE applied] matrix idx=489 (Cons (TDG q1) (Cons (SYMB 2) (Cons (TDG q0) c))) -> (Cons (TDG q1) (Cons (TDG q1) (Cons (SYMB 2) c)))
+[SYMBRULE applied] matrix idx=66 (Cons (SYMB 2) (Cons (CX q0 q1) c)) -> (Cons (CX q0 q1) (Cons (SYMB 2) c))
+[ILP] skipped: 907 gates exceeds ILP_MAX_GATES=300
+[SYMBRULE applied] matrix idx=489 (Cons (TDG q1) (Cons (SYMB 2) (Cons (TDG q0) c))) -> (Cons (TDG q1) (Cons (TDG q1) (Cons (SYMB 2) c)))
+Original Gate Size: 1128
+Original 2q: 409
+Final Gate Size: 904
+Final 2q: 397
+Symbolic rules applied: 6
+Symb stats: attempts=631 skipGates=87 noMatch=538 basisCalls=4333 basisPass=6 basisMs=14789 qiskitCalls=6 qiskitPass=6 qiskitMs=4131 applied=6
+
+[runner] exit=0, wall=601.695s

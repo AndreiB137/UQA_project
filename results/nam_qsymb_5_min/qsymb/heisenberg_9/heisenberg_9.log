@@ -1,0 +1,23 @@
+$ java --enable-preview -Xss256m -Xmx2g -Dsemantics.pool.size=2 -Dlongrule.reverse=true -cp '/Users/andrei/Documents/Courses MPhil/Quantum Architecture/UQA_project/QSymb/SymbolicOptimizer/target/SymbolicOptimizer-1.0-SNAPSHOT-jar-with-dependencies.jar' Optimizer -b /var/folders/yw/ygvrbg7n2tdfvf3x09vg3wx80000gn/T/inputs_a3ewfr8l/heisenberg_9.qasm -r '/Users/andrei/Documents/Courses MPhil/Quantum Architecture/UQA_project/benchmarks/precomputed/nam/rules_nam_q3_5.txt' -lr '/Users/andrei/Documents/Courses MPhil/Quantum Architecture/UQA_project/benchmarks/precomputed/nam/rules_nam_q3_5_reversed.txt' -sr '/Users/andrei/Documents/Courses MPhil/Quantum Architecture/UQA_project/benchmarks/precomputed/nam/anchored_nam_q3.txt' -m SA -opt TWO_Q -t 300 -symb true -g nam -ilp true -minsymb 5 -maxsymb 20 -o '/Users/andrei/Documents/Courses MPhil/Quantum Architecture/UQA_project/results/nam_20261208_184616_403973/qsymb/heisenberg_9' -q
+
+[ILP] skipped: 1281 gates exceeds ILP_MAX_GATES=300
+[SYMBRULE applied] matrix idx=246 (Cons (H q0) (Cons (SYMB 2) (Cons (H q0) c))) -> (Cons (H q0) (Cons (H q0) (Cons (SYMB 2) c)))
+[SYMBRULE applied] matrix idx=236 (Cons (RZ q0 (Real -1.5707963267948966)) (Cons (SYMB 2) (Cons (H q0) (Cons (RZ q0 (Real -1.5707963267948966)) c)))) -> (Cons (RZ q0 (Real -1.5707...
+[SYMBRULE applied] matrix idx=335 (Cons (H q0) (Cons (RZ q0 (Real -1.5707963267948966)) (Cons (SYMB 2) (Cons (RZ q0 (Real -1.5707963267948966)) c)))) -> (Cons (H q0) (Cons (RZ q0 ...
+line 1:0 token recognition error at: '['
+line 1:6 token recognition error at: ']'
+line 1:1 mismatched input 'ERROR' expecting '('
+line 1:12 token recognition error at: ':'
+line 1:18 token recognition error at: ':'
+[ILP] skipped: 885 gates exceeds ILP_MAX_GATES=300
+[SYMBRULE applied] matrix idx=296 (Cons (H q1) (Cons (SYMB 2) (Cons (RZ q0 (Real -1.5707963267948966)) (Cons (RZ q0 (Real -1.5707963267948966)) c)))) -> (Cons (H q1) (Cons (RZ q1 ...
+[SYMBRULE applied] matrix idx=288 (Cons (RZ q1 theta2) (Cons (SYMB 2) (Cons (RZ q0 theta1) c))) -> (Cons (RZ q1 theta2) (Cons (RZ q1 theta1) (Cons (SYMB 2) c)))
+[SYMBRULE applied] matrix idx=273 (Cons (H q0) (Cons (SYMB 2) (Cons (RZ q0 (Real -1.5707963267948966)) (Cons (RZ q0 (Real -1.5707963267948966)) c)))) -> (Cons (H q0) (Cons (RZ q0 ...
+Original Gate Size: 1281
+Original 2q: 144
+Final Gate Size: 689
+Final 2q: 110
+Symbolic rules applied: 6
+Symb stats: attempts=113 skipGates=17 noMatch=90 basisCalls=1003 basisPass=6 basisMs=6101 qiskitCalls=6 qiskitPass=6 qiskitMs=2693 applied=6
+
+[runner] exit=0, wall=301.147s

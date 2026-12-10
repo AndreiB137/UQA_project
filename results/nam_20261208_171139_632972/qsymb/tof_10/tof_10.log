@@ -1,0 +1,55 @@
+$ java --enable-preview -Xss256m -Xmx2g -Dsemantics.pool.size=4 -Dlongrule.reverse=true -cp '/Users/andrei/Documents/Courses MPhil/Quantum Architecture/UQA_project/QSymb/SymbolicOptimizer/target/SymbolicOptimizer-1.0-SNAPSHOT-jar-with-dependencies.jar' Optimizer -b /var/folders/yw/ygvrbg7n2tdfvf3x09vg3wx80000gn/T/inputs_5zfb2tf_/tof_10.qasm -r '/Users/andrei/Documents/Courses MPhil/Quantum Architecture/UQA_project/benchmarks/precomputed/nam/rules_nam_q3_5.txt' -lr '/Users/andrei/Documents/Courses MPhil/Quantum Architecture/UQA_project/benchmarks/precomputed/nam/rules_nam_q3_5_reversed.txt' -sr '/Users/andrei/Documents/Courses MPhil/Quantum Architecture/UQA_project/benchmarks/precomputed/nam/anchored_nam_q3.txt' -m SA -opt TWO_Q -t 300 -symb true -g nam -ilp true -minsymb 5 -maxsymb 20 -o '/Users/andrei/Documents/Courses MPhil/Quantum Architecture/UQA_project/results/nam_20261208_171139_632972/qsymb/tof_10' -q
+
+[ILP] skipped: 323 gates exceeds ILP_MAX_GATES=300
+[SYMBRULE applied] matrix idx=71 (Cons (SYMB 2) (Cons (RZ q0 theta2) c)) -> (Cons (RZ q0 theta2) (Cons (SYMB 2) c))
+[SYMBRULE applied] matrix idx=71 (Cons (SYMB 2) (Cons (RZ q0 theta2) c)) -> (Cons (RZ q0 theta2) (Cons (SYMB 2) c))
+[SYMBRULE applied] matrix idx=288 (Cons (RZ q1 theta2) (Cons (SYMB 2) (Cons (RZ q0 theta1) c))) -> (Cons (RZ q1 theta2) (Cons (RZ q1 theta1) (Cons (SYMB 2) c)))
+ILP compaction failed (exit 1): Traceback (most recent call last):
+  File "/Users/andrei/Documents/Courses MPhil/Quantum Architecture/UQA_project/QSymb/SymbolicOptimizer/scripts/ilp_compact.py", line 106, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/Users/andrei/Documents/Courses MPhil/Quantum Architecture/UQA_project/QSymb/SymbolicOptimizer/scripts/ilp_compact.py", line 84, in main
+    tagged.data[-1].operation.label = "__idx%d__" % idx
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/andrei/anaconda3/envs/QuantumC/lib/python3.12/site-packages/qiskit/circuit/singleton.py", line 310, in __setattr__
+    raise TypeError(
+TypeError: This 'HGate' object is immutable. You can get a mutable version by calling 'to_mutable()'.
+line 1:0 token recognition error at: '['
+line 1:6 token recognition error at: ']'
+line 1:1 mismatched input 'ERROR' expecting '('
+line 1:12 token recognition error at: ':'
+line 1:18 token recognition error at: ':'
+[SYMBRULE applied] matrix idx=282 (Cons (RZ q0 theta2) (Cons (SYMB 2) (Cons (RZ q0 theta1) c))) -> (Cons (RZ q0 theta2) (Cons (RZ q0 theta1) (Cons (SYMB 2) c)))
+line 1:0 token recognition error at: '['
+line 1:6 token recognition error at: ']'
+line 1:1 mismatched input 'ERROR' expecting '('
+line 1:12 token recognition error at: ':'
+line 1:18 token recognition error at: ':'
+Progress 2q: 100 (total 253) at 235.4s
+[SYMBRULE applied] matrix idx=304 (Cons (RZ q0 theta1) (Cons (SYMB 2) (Cons (RZ q0 theta2) c))) -> (Cons (RZ q0 theta1) (Cons (RZ q0 theta2) (Cons (SYMB 2) c)))
+[SYMBRULE applied] matrix idx=304 (Cons (RZ q0 theta1) (Cons (SYMB 2) (Cons (RZ q0 theta2) c))) -> (Cons (RZ q0 theta1) (Cons (RZ q0 theta2) (Cons (SYMB 2) c)))
+line 1:0 token recognition error at: '['
+line 1:6 token recognition error at: ']'
+line 1:1 mismatched input 'ERROR' expecting '('
+line 1:12 token recognition error at: ':'
+line 1:18 token recognition error at: ':'
+Progress 2q: 98 (total 251) at 277.3s
+[SYMBRULE applied] matrix idx=288 (Cons (RZ q1 theta2) (Cons (SYMB 2) (Cons (RZ q0 theta1) c))) -> (Cons (RZ q1 theta2) (Cons (RZ q1 theta1) (Cons (SYMB 2) c)))
+Progress 2q: 96 (total 249) at 288.2s
+[SYMBRULE applied] matrix idx=60 (Cons (SYMB 2) (Cons (RZ q0 theta1) (Cons (RZ q0 theta1) c))) -> (Cons (RZ q0 theta1) (Cons (RZ q0 theta1) (Cons (SYMB 2) c)))
+ILP compaction failed (exit 1): Traceback (most recent call last):
+  File "/Users/andrei/Documents/Courses MPhil/Quantum Architecture/UQA_project/QSymb/SymbolicOptimizer/scripts/ilp_compact.py", line 106, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/Users/andrei/Documents/Courses MPhil/Quantum Architecture/UQA_project/QSymb/SymbolicOptimizer/scripts/ilp_compact.py", line 84, in main
+    tagged.data[-1].operation.label = "__idx%d__" % idx
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/andrei/anaconda3/envs/QuantumC/lib/python3.12/site-packages/qiskit/circuit/singleton.py", line 310, in __setattr__
+    raise TypeError(
+TypeError: This 'HGate' object is immutable. You can get a mutable version by calling 'to_mutable()'.
+Original Gate Size: 323
+Original 2q: 102
+Final Gate Size: 249
+Final 2q: 96
+Symbolic rules applied: 8
+Symb stats: attempts=198 skipGates=71 noMatch=119 basisCalls=340 basisPass=8 basisMs=5981 qiskitCalls=8 qiskitPass=8 qiskitMs=4481 applied=8

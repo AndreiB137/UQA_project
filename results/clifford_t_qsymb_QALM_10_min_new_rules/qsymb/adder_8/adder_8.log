@@ -1,0 +1,22 @@
+$ java --enable-preview -Xss256m -Xmx5g -Dsemantics.pool.size=2 -Dlongrule.reverse=true -Dqalm.greedy=true -cp '/Users/andrei/Documents/Courses MPhil/Quantum Architecture/UQA_project/QSymb/SymbolicOptimizer/target/SymbolicOptimizer-1.0-SNAPSHOT-jar-with-dependencies.jar' Optimizer -b /var/folders/yw/ygvrbg7n2tdfvf3x09vg3wx80000gn/T/inputs_qm3kv7j8/adder_8.qasm -r '/Users/andrei/Documents/Courses MPhil/Quantum Architecture/UQA_project/benchmarks/precomputed/clifford_t/rules_clifford_t_q3_5.txt' -lr '/Users/andrei/Documents/Courses MPhil/Quantum Architecture/UQA_project/benchmarks/precomputed/clifford_t/rules_clifford_t_q3_5_reversed.txt' -sr '/Users/andrei/Documents/Courses MPhil/Quantum Architecture/UQA_project/benchmarks/precomputed/clifford_t/anchored_clifford_t_q3.txt' -m QALM -opt T -t 600 -symb true -g clifford_t -ilp false -minsymb 5 -maxsymb 20 -o '/Users/andrei/Documents/Courses MPhil/Quantum Architecture/UQA_project/results/clifford_t_20261210_164756_028685/qsymb/adder_8' -q
+
+[SYMBRULE applied] matrix idx=467 (Cons (T q0) (Cons (SYMB 2) (Cons (T q0) c))) -> (Cons (T q0) (Cons (T q0) (Cons (SYMB 2) c)))
+[SYMBRULE applied] matrix idx=467 (Cons (T q0) (Cons (SYMB 2) (Cons (T q0) c))) -> (Cons (T q0) (Cons (T q0) (Cons (SYMB 2) c)))
+[SYMBRULE applied] matrix idx=469 (Cons (TDG q0) (Cons (SYMB 2) (Cons (T q0) c))) -> (Cons (TDG q0) (Cons (T q0) (Cons (SYMB 2) c)))
+[SYMBRULE applied] matrix idx=107 (Cons (SYMB 2) (Cons (T q0) c)) -> (Cons (T q0) (Cons (SYMB 2) c))
+[SYMBRULE applied] matrix idx=0 (Cons (CX q0 q1) (Cons (X q1) (Cons (SYMB 2) c))) -> (Cons (SYMB 2) (Cons (CX q0 q1) c))
+[SYMBRULE applied] matrix idx=66 (Cons (SYMB 2) (Cons (CX q0 q1) c)) -> (Cons (CX q0 q1) (Cons (SYMB 2) c))
+[SYMBRULE applied] matrix idx=486 (Cons (TDG q0) (Cons (SYMB 2) (Cons (TDG q0) c))) -> (Cons (TDG q0) (Cons (TDG q0) (Cons (SYMB 2) c)))
+[SYMBRULE applied] matrix idx=272 (Cons (CX q0 q1) (Cons (SYMB 2) (Cons (CX q0 q1) c))) -> (Cons (CX q0 q1) (Cons (CX q0 q1) (Cons (SYMB 2) c)))
+[SYMBRULE applied] matrix idx=467 (Cons (T q0) (Cons (SYMB 2) (Cons (T q0) c))) -> (Cons (T q0) (Cons (T q0) (Cons (SYMB 2) c)))
+[SYMBRULE applied] matrix idx=107 (Cons (SYMB 2) (Cons (T q0) c)) -> (Cons (T q0) (Cons (SYMB 2) c))
+[SYMBRULE applied] matrix idx=467 (Cons (T q0) (Cons (SYMB 2) (Cons (T q0) c))) -> (Cons (T q0) (Cons (T q0) (Cons (SYMB 2) c)))
+[SYMBRULE applied] matrix idx=486 (Cons (TDG q0) (Cons (SYMB 2) (Cons (TDG q0) c))) -> (Cons (TDG q0) (Cons (TDG q0) (Cons (SYMB 2) c)))
+Original Gate Size: 1128
+Original 2q: 409
+Final Gate Size: 885
+Final 2q: 399
+Symbolic rules applied: 12
+Symb stats: attempts=1399 skipGates=214 noMatch=1173 basisCalls=8563 basisPass=12 basisMs=24522 qiskitCalls=12 qiskitPass=12 qiskitMs=10459 applied=12
+
+[runner] exit=0, wall=601.343s

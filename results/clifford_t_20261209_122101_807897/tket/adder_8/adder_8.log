@@ -1,0 +1,16 @@
+$ /Users/andrei/anaconda3/envs/QuantumC/bin/python '/Users/andrei/Documents/Courses MPhil/Quantum Architecture/UQA_project/benchmarks/run_optimizers.py' --_worker tket /var/folders/yw/ygvrbg7n2tdfvf3x09vg3wx80000gn/T/inputs_yvf3fy16/adder_8.qasm '/Users/andrei/Documents/Courses MPhil/Quantum Architecture/UQA_project/results/clifford_t_20261209_122101_807897/tket/adder_8/adder_8_optimized.qasm' '{"gateset": "clifford_t", "seed": 0, "qiskit_level": 3, "tket_level": 2}'
+
+[tket] loading /var/folders/yw/ygvrbg7n2tdfvf3x09vg3wx80000gn/T/inputs_yvf3fy16/adder_8.qasm
+Traceback (most recent call last):
+  File "/Users/andrei/Documents/Courses MPhil/Quantum Architecture/UQA_project/benchmarks/run_optimizers.py", line 806, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/andrei/Documents/Courses MPhil/Quantum Architecture/UQA_project/benchmarks/run_optimizers.py", line 472, in main
+    return worker_main(sys.argv[2:])
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/andrei/Documents/Courses MPhil/Quantum Architecture/UQA_project/benchmarks/run_optimizers.py", line 158, in worker_main
+    rebase = AutoRebase(_tket_gateset(cfg["gateset"]))
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: No known decomposition from TK1 to available gateset.
+
+[runner] exit=1, wall=2.918s
