@@ -1,0 +1,2 @@
+gateset,max_qubits,concrete_size,concrete_rules,concrete_time_s,concrete_exit,symb_size,symb_rules,symb_time_s,symb_exit,anchored_rules,anchor_time_s,anchor_exit
+clifford_t,3,4,103,0.0,0,3,1329,0.0,0,2254,2.1,0

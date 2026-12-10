@@ -1,0 +1,2 @@
+gateset,max_qubits,concrete_size,concrete_rules,concrete_time_s,concrete_exit,symb_size,symb_rules,symb_time_s,symb_exit,anchored_rules,anchor_time_s,anchor_exit
+nam,3,5,194,0.0,0,3,139,0.0,0,484,1.0,0
