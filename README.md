@@ -14,6 +14,7 @@ Java 17 and Maven are required for the Java optimizers.
 
 QSymb rule synthesis also requires the `egglog-experimental` executable on
 `PATH`; QSymb's [setup notes](QSymb/README.md) specify the required version.
+For the current work, egglog-experimental 3.0.0 was used without any issues.
 
 ## External tools
 
@@ -40,7 +41,7 @@ for platform-specific native dependencies.
 
 `benchmarks/run_optimizers.py` takes a benchmark manifest: one QASM path per
 line, or `name<TAB>path`. Paths may be relative to the repository root.
-Generate QSymb rules first; this also builds the Java JAR if needed:
+Generate QSymb rules first.
 
 ```bash
 python benchmarks/test_qsymb.py --precompute-only
