@@ -1,0 +1,7 @@
+optimizer,logical_qubits,t_states,liblsqecc_instructions,slices,magic_state_requests,peak_requests_per_slice,disttime,total_volume_cell_slices,distillation_volume_cell_slices,distillation_volume_percent,unused_routing_volume_cell_slices,unused_routing_volume_percent,dead_volume_cell_slices,dead_volume_percent,other_active_volume_cell_slices,other_active_volume_percent,patch_computation_seconds,layout,pipeline,compilation_mode,s_gate_mode,staggered_distillation
+GUOQ,24,241,7028,948,241,4,1,160043,10643,6.65009,99193,61.979,0,0.0,50207,31.3709,0.179542,EDPC,wave,local,catalytic,False
+Qiskit,24,361,8754,1013,361,4,1,171028,11089,6.48373,103296,60.3971,0,0.0,56643,33.1191,0.219778,EDPC,wave,local,catalytic,False
+QSymb QALM,24,393,9130,1028,393,5,1,173563,11187,6.4455,104383,60.1413,0,0.0,57993,33.4132,0.223058,EDPC,wave,local,catalytic,False
+QSymb SA,24,391,9212,1009,391,4,1,170352,10955,6.4308,102080,59.923,0,0.0,57317,33.6462,0.214315,EDPC,wave,local,catalytic,False
+Queso,24,241,7134,889,241,3,1,150072,9949,6.62948,92466,61.6144,0,0.0,47657,31.7561,0.177726,EDPC,wave,local,catalytic,False
+tket,24,361,57240,6574,361,3,1,1110837,77907,7.01336,693077,62.3923,0,0.0,339853,30.5943,1.174,EDPC,wave,local,catalytic,False

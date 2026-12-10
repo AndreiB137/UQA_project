@@ -1,0 +1,8 @@
+LS Instructions read  9212
+Slices 1009
+Made patch computation. Took 0.214315s.
+Total volume: 170352
+Distillation volume: 10955 (6.4308%)
+Unused routing volume: 102080 (59.923%)
+Dead volume: 0 (0%)
+Other active volume: 57317 (33.6462%)

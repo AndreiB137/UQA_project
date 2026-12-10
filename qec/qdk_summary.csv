@@ -1,0 +1,7 @@
+optimizer,data_code_distance,status,physical_qubits,physical_compute_qubits,physical_factory_qubits,physical_memory_qubits,logical_compute_qubits,logical_memory_qubits,algorithm_compute_qubits,algorithm_memory_qubits,runtime_ns,modeled_error,evaluation_time_ns,t_states_per_rotation,factories,trace_count,isa_count,candidate_jobs,successful_estimates,pareto_results
+GUOQ,11,ok,33663,15183,18480,0,63,0,24,0,4599485,0.0004663350000000002,2322000,6,T:4 copies/62 runs (error=4.5e-08),32,7,192,44,1
+Queso,11,ok,33663,15183,18480,0,63,0,24,0,4599485,0.0004663350000000002,444000,11,T:4 copies/62 runs (error=4.5e-08),32,7,192,37,1
+Qiskit,11,ok,33663,15183,18480,0,63,0,24,0,6889685,0.0006985350000000002,423000,6,T:4 copies/93 runs (error=4.5e-08),32,7,192,33,1
+tket,11,ok,33663,15183,18480,0,63,0,24,0,6889685,0.0006985350000000002,1900000,5,T:4 copies/93 runs (error=4.5e-08),32,7,192,46,1
+QSymb SA,11,ok,33663,15183,18480,0,63,0,24,0,7462235,0.0007565850000000003,420000,18,T:4 copies/100 runs (error=4.5e-08),32,7,192,35,1
+QSymb QALM,11,ok,33663,15183,18480,0,63,0,24,0,7500405,0.0007604550000000004,453000,5,T:4 copies/101 runs (error=4.5e-08),32,7,192,37,1

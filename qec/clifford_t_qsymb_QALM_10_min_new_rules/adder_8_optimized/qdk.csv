@@ -1,0 +1,2 @@
+data_code_distance,status,physical_qubits,physical_compute_qubits,physical_factory_qubits,physical_memory_qubits,logical_compute_qubits,logical_memory_qubits,algorithm_compute_qubits,algorithm_memory_qubits,runtime_ns,modeled_error,evaluation_time_ns,t_states_per_rotation,factories,trace_count,isa_count,candidate_jobs,successful_estimates,pareto_results
+11,ok,33663,15183,18480,0,63,0,24,0,7500405,0.0007604550000000004,453000,5,T:4 copies/101 runs (error=4.5e-08),32,7,192,37,1

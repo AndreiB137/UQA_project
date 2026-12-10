@@ -1,0 +1,22 @@
+[
+  "/Users/andrei/Documents/Courses MPhil/Quantum Architecture/UQA_project/liblsqecc/build-macos/lsqecc_slicer",
+  "-I",
+  "qasm",
+  "-i",
+  "/Users/andrei/Documents/Courses MPhil/Quantum Architecture/UQA_project/results/clifford_t_tket/tket/adder_8/adder_8_optimized.qasm",
+  "-L",
+  "edpc",
+  "--disttime",
+  "1",
+  "--nostagger",
+  "--notwists",
+  "--local",
+  "-P",
+  "wave",
+  "--printlli",
+  "sliced",
+  "-o",
+  "/Users/andrei/Documents/Courses MPhil/Quantum Architecture/UQA_project/qec/clifford_t_tket/adder_8_optimized/slicer_disttime_1/scheduled.lli",
+  "-f",
+  "stats"
+]

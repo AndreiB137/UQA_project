@@ -1,0 +1,159 @@
+{
+  "input": "/Users/andrei/Documents/Courses MPhil/Quantum Architecture/UQA_project/results/clifford_t_qsymb_QALM_10_min_new_rules/qsymb/adder_8/adder_8_optimized.qasm",
+  "logical_qubits": 24,
+  "gate_counts": {
+    "cx": 399,
+    "t": 223,
+    "tdg": 170,
+    "h": 76,
+    "x": 12,
+    "s": 3,
+    "sdg": 2
+  },
+  "t_count_including_tdg": 393,
+  "qdk_settings": {
+    "version": "1.34.0",
+    "qiskit_version": "2.6.2",
+    "distances": [
+      11
+    ],
+    "architecture": "RepresentativeSuperconducting",
+    "magic_state_factory": "Litinski19Factory",
+    "physical_gate_profile": {
+      "i": {
+        "error": 1e-05,
+        "time_ns": 0
+      },
+      "x": {
+        "error": 0.0001,
+        "time_ns": 25
+      },
+      "y": {
+        "error": 0.0001,
+        "time_ns": 25
+      },
+      "z": {
+        "error": 0.0001,
+        "time_ns": 25
+      },
+      "h": {
+        "error": 0.0002,
+        "time_ns": 35
+      },
+      "sx": {
+        "error": 0.0001,
+        "time_ns": 25
+      },
+      "sxdg": {
+        "error": 0.0001,
+        "time_ns": 25
+      },
+      "sy": {
+        "error": 0.0001,
+        "time_ns": 25
+      },
+      "sydg": {
+        "error": 0.0001,
+        "time_ns": 25
+      },
+      "s": {
+        "error": 0.0001,
+        "time_ns": 40
+      },
+      "sdg": {
+        "error": 0.0001,
+        "time_ns": 40
+      },
+      "sxsx": {
+        "error": 0.0001,
+        "time_ns": 50
+      },
+      "sxsxdg": {
+        "error": 0.0001,
+        "time_ns": 50
+      },
+      "sysy": {
+        "error": 0.0001,
+        "time_ns": 50
+      },
+      "sysydg": {
+        "error": 0.0001,
+        "time_ns": 50
+      },
+      "t": {
+        "error": 0.0002,
+        "time_ns": 40
+      },
+      "tdg": {
+        "error": 0.0002,
+        "time_ns": 40
+      },
+      "rx": {
+        "error": 0.0002,
+        "time_ns": 35
+      },
+      "ry": {
+        "error": 0.0002,
+        "time_ns": 35
+      },
+      "rz": {
+        "error": 0.0002,
+        "time_ns": 35
+      },
+      "measure_x": {
+        "error": 0.001,
+        "time_ns": 500
+      },
+      "measure_y": {
+        "error": 0.001,
+        "time_ns": 500
+      },
+      "measure_z": {
+        "error": 0.001,
+        "time_ns": 500
+      },
+      "cx": {
+        "error": 0.001,
+        "time_ns": 300
+      },
+      "cz": {
+        "error": 0.001,
+        "time_ns": 300
+      }
+    },
+    "architecture_assumptions": [
+      "Representative superconducting-transmon profile; not a device calibration.",
+      "Independent per-operation error probabilities are used.",
+      "No connectivity, crosstalk, leakage, drift, or correlated noise is modeled.",
+      "Litinski (2019) precomputed magic-state distillation protocol table.",
+      "Physical H, CNOT, and Z-measurement error rates are at most 1e-3.",
+      "Physical T-gate error rate is at most 1e-2; table selection uses the modeled rates."
+    ],
+    "factory_assumptions": [
+      "Litinski (2019) precomputed magic-state distillation protocol table.",
+      "Physical H, CNOT, and Z-measurement error rates are at most 1e-3.",
+      "Physical T-gate error rate is at most 1e-2; table selection uses the modeled rates."
+    ],
+    "max_error": 0.01
+  },
+  "slicer_runs": [
+    {
+      "disttime": 1,
+      "liblsqecc_instruction_count": 9130,
+      "patch_computation_seconds": 0.223058,
+      "total_volume": 173563,
+      "distillation_volume": 11187,
+      "distillation_volume_percent": 6.4455,
+      "unused_routing_volume": 104383,
+      "unused_routing_volume_percent": 60.1413,
+      "dead_volume": 0,
+      "dead_volume_percent": 0.0,
+      "other_active_volume": 57993,
+      "other_active_volume_percent": 33.4132,
+      "sliced_lli_lines": 1028,
+      "magic_state_requests": 393,
+      "peak_requests_per_slice": 5
+    }
+  ],
+  "errors": {}
+}
