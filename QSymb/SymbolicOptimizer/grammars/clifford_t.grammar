@@ -1,0 +1,11 @@
+# Clifford + T grammar
+[gates]
+x
+h
+cx
+s
+sdg
+t
+tdg
+
+[symbAngles]
