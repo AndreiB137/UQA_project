@@ -1,0 +1,8 @@
+.DS_Store
+optimized_benchmarks
+target
+
+__pycache__
+.idea
+.vscode
+*.iml
